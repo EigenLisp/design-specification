@@ -28,7 +28,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | surveyed |
 | 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed |
 | 8 | [08-webassembly](08-webassembly/) | WebAssembly | surveyed |
-| 9 | [09-numerical-libraries](09-numerical-libraries/) | Numerical libraries and uLisp | pending |
+| 9 | [09-numerical-libraries](09-numerical-libraries/) | Numerical libraries and uLisp | surveyed |
 | 11 | [11-licenses](11-licenses/) | License audit | pending |
 
 Item 10 of the scope (governance and the minimal set of primitives) is a set of decisions, not research. Its documents, together with the glossary, reside outside this directory.
@@ -53,3 +53,4 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | The primitives used by the Butterfly Common Lisp layer, and its interface to the Scheme runtime | [butterfly-lisp.md](01-butterfly/butterfly-lisp.md) | VLM primitive specification (end of Phase 0); layers of EigenLisp Core (Phase 3) |
 | The mapping of Common Lisp control operators and dynamic binding onto WebAssembly (exceptions or CPS conversion), with costs | [design-questions.md](08-webassembly/design-questions.md) | WebAssembly target of the VLM (Phase 2) |
 | The AMDGPU and WGSL targets | [gpu-interfaces.md](05-gpu/gpu-interfaces.md) | GPU backends for AMD and WebGPU (Phase 5) |
+| Petalisp | [numerical-libraries.md](09-numerical-libraries/numerical-libraries.md) | Parallel array computation in EigenLisp Libraries (Phase 4) |
