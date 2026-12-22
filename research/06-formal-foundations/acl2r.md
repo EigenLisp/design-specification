@@ -22,6 +22,8 @@ ACL2(r), the variant of ACL2 that supports the real and complex numbers by non-s
 1. The plan's probabilistic class in Phase 6 is stated with exact rational transition probabilities and finite words, which ACL2 supports directly. ACL2(r) is needed only for statements that require real numbers or measures on infinite sequences.
 2. The extension to infinite-state ε-machines, recorded as out of scope, would probably require ACL2(r) or a different formal setting (plan, section 10).
 
+*Note, 2026-12-22.* The probabilistic class and the infinite-state extension were deferred to the review of Phase 7 ([plan](../../plan/phases/7-quantum-extensions.md)); ACL2(r) is not required by the classical phases.
+
 ## Open Questions
 
 1. Whether ACL2(r) supports the measure theory needed for probabilities on infinite sequences is not determined by this survey. It matters only if the out-of-scope topic is taken up.

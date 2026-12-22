@@ -30,6 +30,8 @@ Groundwork for the formal definitions of *metamachine* and *automata-generator*,
 8. Descriptions are ACL2 data (lists of symbols, integers and rationals). Each interpretation ⟦·⟧_C is given by a total, clocked run function that takes a description, an input and a step count, and returns a result and a flag recording whether the computation halted within the count. Transition probabilities are exact rationals; statements concern the probabilities of finite words.
 9. A metamachine is encoded as a description in some class *C′*, interpreted by the run function of *C′*, whose output is a description in *D_C*.
 
+*Note, 2026-12-22.* The probabilistic class and stochastic process equivalence were removed from Phase 6 and deferred to the review of Phase 7. Items 1 and 2 now apply to the non-probabilistic classes only, with language equivalence (or equality of input-output relations, for transducers) as ≈_C, and descriptions need no rational probabilities.
+
 ## Relevance to EigenLisp
 
 1. The candidate definitions make precise two observations of the research: Schorre's generative and analytic metamachines correspond to the generator *G* and to a recognizer of descriptions, and the Metamachine of Phase 1 corresponds to *M* with *C* the class of instruction-set processors.
