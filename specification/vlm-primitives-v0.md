@@ -231,7 +231,18 @@ The GPU backends of Phase 5 use these primitives.
 
 Streams are defined in EigenLisp Core over the file and socket primitives.
 
-**Proposed.** On Linux, the VLM provides the groups above, other than interrupts and images, through one primitive, `%system-call`: a call of the host with up to six arguments, each a fixnum, `nil`, a vector of octets (passed as the address of its octets) or a simple vector of vectors of octets (passed as a null-terminated array of their addresses). Core holds the interface to the operating system: the numbers of the calls and the layout of their structures. A host without such calls, such as Windows, provides the groups as primitives of their own.
+**Proposed.** Each group above is a set of primitives of its own, which take and return Lisp objects: integers, strings and paths as vectors of octets, and vectors of them. The primitives reach the host only through the routines of an *operating-system layer*, a description added to the description of the VLM for each host: the layer for Linux makes system calls, and the layer for Windows calls the functions of its system libraries. The primitives of the proof of concept:
+
+| Group | Primitives |
+|---|---|
+| files | `open-file`, `close-file`, `read-octets`, `write-octets`, `file-seek`, `file-status` (kind, size, time of modification), `delete-file`, `rename-file` |
+| directories | `make-directory`, `remove-directory`, `open-directory`, `read-directory`, `close-directory`, `current-directory`, `change-directory` |
+| time | `clock` (real or monotonic, in nanoseconds), `sleep` |
+| environment | `process-argument-count`, `process-argument`, `environment-count`, `environment-entry`, `host-system`, and `halt` for the exit of the process |
+| processes | `make-pipe`, `spawn` (a program, its arguments and environment, and the descriptors of its standard streams), `wait-process` |
+| sockets | `socket-connect`, `socket-listen`, `socket-accept`, `socket-local-port` for TCP; `udp-socket`, `send-to` and `receive` for UDP |
+
+The resolution of host names is defined in EigenLisp Core: on Linux, from `/etc/hosts` and by queries over UDP to the name servers of `/etc/resolv.conf`.
 
 ### 7.9 Code Installation
 
