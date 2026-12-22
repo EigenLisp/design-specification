@@ -22,7 +22,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 |---|---|---|---|
 | 1 | [01-butterfly](01-butterfly/) | Butterfly Common Lisp and Butterfly Scheme | pending |
 | 2 | [02-vm-kernel-designs](02-vm-kernel-designs/) | Virtual machine and kernel designs | pending |
-| 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | pending |
+| 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | surveyed |
 | 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | pending |
 | 5 | [05-gpu](05-gpu/) | GPU interfaces | pending |
 | 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | pending |
@@ -35,6 +35,11 @@ Item 10 of the scope (governance and the minimal set of primitives) is a set of 
 
 ## Insufficient Depth
 
-Subjects for which a survey is insufficient are listed here as they are identified.
+Subjects for which a survey is insufficient are listed here as they are identified, with the decision that requires more depth.
 
-(None yet.)
+| Subject | Document | Needed for |
+|---|---|---|
+| Affix grammars and other restricted two-level formalisms | [algol-68-definition.md](03-metamachine-prior-art/algol-68-definition.md) | Choice of the parametrization mechanism of the Metamachine description language (Phase 1) |
+| CGEN's register transfer language, in detail | [cgen.md](03-metamachine-prior-art/cgen.md) | Design of the semantics of the Metamachine description language (Phase 1) |
+| nML's attribute-grammar semantics, in detail | [nml-lisa-archc.md](03-metamachine-prior-art/nml-lisa-archc.md) | Structure of the Metamachine description language (Phase 1) |
+| The intermediate language of the Eigen Compiler Suite | [eigen-compiler-suite.md](03-metamachine-prior-art/eigen-compiler-suite.md) | Comparison with the VLM bytecode (Phases 1 and 2) |
