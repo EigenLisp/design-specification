@@ -225,6 +225,7 @@ The GPU backends of Phase 5 use these primitives.
 | sockets | TCP connections, as the Quicklisp client requires |
 | time | real time, run time, and sleep |
 | environment | command-line arguments, environment variables, and the exit of the process |
+| processes | launching a program with arguments, waiting for its exit status, and pipes to its standard input, output and error |
 | interrupts | delivery of host signals and of interrupts between threads to Lisp handlers at safe points |
 | images | saving and loading an image; loading a FASL file |
 
