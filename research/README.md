@@ -26,7 +26,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | surveyed |
 | 5 | [05-gpu](05-gpu/) | GPU interfaces | surveyed |
 | 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | surveyed |
-| 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed |
+| 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed; deferred to Phase 7 |
 | 8 | [08-webassembly](08-webassembly/) | WebAssembly | surveyed |
 | 9 | [09-numerical-libraries](09-numerical-libraries/) | Numerical libraries and uLisp | surveyed |
 | 11 | [11-licenses](11-licenses/) | License audit | surveyed |

@@ -2,6 +2,8 @@
 
 Item 7 of the scope of [Phase 0](../../plan/phases/0-research.md).
 
+**Status.** Deferred. On 2026-12-22 the material on computational mechanics, with the probabilistic class of automata, was removed from the classical phases and deferred to the review of quantum metamachines in [Phase 7](../../plan/phases/7-quantum-extensions.md). These documents are kept as the record of the survey; their statements of relevance to Phase 6 no longer apply.
+
 ## Documents
 
 | Document | Subject |
