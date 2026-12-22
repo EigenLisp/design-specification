@@ -57,4 +57,12 @@ The following premises were checked on 2026-11-30 unless another date is given.
 
 **Status.** Verified. Apple deprecated OpenCL in macOS 10.14 in favor of Metal. Android 16 corresponds to Vulkan 1.4; devices that launch with Android 13 or later should support Vulkan 1.3.
 
-**Consequence.** The GPU backends are Metal (Apple platforms), Vulkan with SPIR-V (Android, Linux and Windows) and CUDA with PTX (NVIDIA). AMD (HIP and ROCm) follows later.
+**Consequence.** The GPU backends are Metal (Apple platforms), Vulkan (Android, Linux and Windows) and CUDA (NVIDIA). AMD (HIP and ROCm) follows later. Each is reached through the foreign-function interface (see [Phase 5](phases/5-gpu.md)).
+
+## 4.10 Intermediate Representations of GPU Frameworks
+
+Added 2026-12-22.
+
+**Status.** Verified 2026-12-22 (see [Phase 0 research](../research/05-gpu/gpu-interfaces.md)). SPIR-V and PTX are documented. Metal's intermediate representation (AIR) has no public specification.
+
+**Consequence.** No GPU intermediate representation is described by the Metamachine. Kernels are emitted as source in each framework's language and compiled by the framework's run-time compiler through the FFI (decided 2026-12-22).
