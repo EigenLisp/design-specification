@@ -23,7 +23,7 @@ The bytecode virtual machine of GNU CLISP, and, for comparison, the bytecode mac
    - inlined functions (`NOT`, `EQ`, `CAR`, `CDR`, `CONS`, `SYMBOL-FUNCTION`, `SVREF`, `SVSET`, `LIST`, `LIST*`);
    - combined instructions, fixed sequences such as `LOAD&PUSH` and `CALL1&JMPIF` (58 in the table), and shortcut instructions, one-byte forms of `LOAD`, `CONST` and `STORE` with small operands.
 
-   The table lists about 157 distinct instructions before the shortcut forms (counted 2026-12-22; the notes give no total).
+   The notes give no total. An approximate count of the rows of the table, made 2026-12-22 from a summary of the page and not checked by hand, gives about 157 distinct instructions before the shortcut forms.
 5. **CLISP's design rationale.** Section 37.7 treats the addition of an instruction as a question of speed: an operation earns its own instruction when it is speed-critical, or when an instruction removes consing (for example, `restart-case` as a binding of the active restarts, which have dynamic extent). `JMPTAIL` exists because it shortens the bytecode and simplifies the compiler's management of the stack (source 1).
 6. **Clasp.** Clasp, a Common Lisp implementation based on LLVM, added a bytecode virtual machine and compiler between its interpreter and its optimizing native compiler. Source 2 positions the bytecode compiler as a simpler, faster-compiling tier.
 
