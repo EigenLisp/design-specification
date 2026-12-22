@@ -29,7 +29,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed |
 | 8 | [08-webassembly](08-webassembly/) | WebAssembly | surveyed |
 | 9 | [09-numerical-libraries](09-numerical-libraries/) | Numerical libraries and uLisp | surveyed |
-| 11 | [11-licenses](11-licenses/) | License audit | pending |
+| 11 | [11-licenses](11-licenses/) | License audit | surveyed |
 
 Item 10 of the scope (governance and the minimal set of primitives) is a set of decisions, not research. Its documents, together with the glossary, reside outside this directory.
 
