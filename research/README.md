@@ -44,7 +44,6 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | nML's attribute-grammar semantics, in detail | [nml-lisa-archc.md](03-metamachine-prior-art/nml-lisa-archc.md) | Structure of the Metamachine description language (Phase 1) |
 | The intermediate language of the Eigen Compiler Suite | [eigen-compiler-suite.md](03-metamachine-prior-art/eigen-compiler-suite.md) | Comparison with the VLM bytecode (Phases 1 and 2) |
 | Formal statement of the candidate definitions, with the metamachine restricted to finite-state transducers (decided 2026-12-22) | [candidate-definitions.md](06-formal-foundations/candidate-definitions.md) | Statement and mechanization of the equivalence theorem (Phase 6) |
-| The ECL bytecode instruction set | [ecl.md](02-vm-kernel-designs/ecl.md) | Acceptance of the VLM primitive specification; the sources are on gitlab.com, which the research environment could not reach |
 | The CADR and I-Machine macroinstruction sets | [lisp-machine-macrocode.md](02-vm-kernel-designs/lisp-machine-macrocode.md) | Acceptance of the VLM primitive specification |
 | The MIT Scheme microcode (object representation, garbage collector) | [cscheme-microcode.md](02-vm-kernel-designs/cscheme-microcode.md) | Core runtime of the VLM (Phase 2) |
 | SBCL register allocation and storage classes | [sbcl.md](02-vm-kernel-designs/sbcl.md) | Native backends (Phase 3) |
