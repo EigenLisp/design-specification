@@ -20,7 +20,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 
 | Item | Directory | Subject | Status |
 |---|---|---|---|
-| 1 | [01-butterfly](01-butterfly/) | Butterfly Common Lisp and Butterfly Scheme | pending |
+| 1 | [01-butterfly](01-butterfly/) | Butterfly Common Lisp and Butterfly Scheme | surveyed |
 | 2 | [02-vm-kernel-designs](02-vm-kernel-designs/) | Virtual machine and kernel designs | surveyed |
 | 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | surveyed |
 | 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | pending |
@@ -50,3 +50,4 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | The MIT Scheme microcode (object representation, garbage collector) | [cscheme-microcode.md](02-vm-kernel-designs/cscheme-microcode.md) | Core runtime of the VLM (Phase 2) |
 | SBCL register allocation and storage classes | [sbcl.md](02-vm-kernel-designs/sbcl.md) | Native backends (Phase 3) |
 | Mezzano compiler backend and garbage collector | [mezzano.md](02-vm-kernel-designs/mezzano.md) | Native backends (Phase 3) and core runtime (Phase 2) |
+| The primitives used by the Butterfly Common Lisp layer, and its interface to the Scheme runtime | [butterfly-lisp.md](01-butterfly/butterfly-lisp.md) | VLM primitive specification (end of Phase 0); layers of EigenLisp Core (Phase 3) |
