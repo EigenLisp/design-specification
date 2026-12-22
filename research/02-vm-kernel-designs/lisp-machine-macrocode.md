@@ -27,4 +27,4 @@ The macroinstruction sets ("macrocode") of the MIT Lisp Machine (CADR) and of th
 
 ## Open Questions
 
-1. Neither macroinstruction set has been read in full. A comparison of the CADR and I-Machine instruction sets with the planned VLM bytecode is advisable before the VLM primitive specification is completed. See [Insufficient Depth](../README.md#insufficient-depth).
+1. Neither macroinstruction set has been read in full. A secondary summary of the I-Machine instruction set reports 211 instructions in 14 categories, including list functions, predicates and subprimitives (P. Nelson, "I-Machine Instruction Set", notes at pqnelson.github.io, read 2026-12-22; not checked against source 4). The first draft of the VLM primitive specification relies on CLISP and Butterfly instead; a comparison with the macroinstruction sets remains advisable before that specification is accepted. See [Insufficient Depth](../README.md#insufficient-depth).
