@@ -23,7 +23,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | 1 | [01-butterfly](01-butterfly/) | Butterfly Common Lisp and Butterfly Scheme | surveyed |
 | 2 | [02-vm-kernel-designs](02-vm-kernel-designs/) | Virtual machine and kernel designs | surveyed |
 | 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | surveyed |
-| 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | pending |
+| 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | surveyed |
 | 5 | [05-gpu](05-gpu/) | GPU interfaces | pending |
 | 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | surveyed |
 | 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed |
