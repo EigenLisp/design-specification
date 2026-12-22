@@ -4,7 +4,7 @@ EigenLisp Core is the implementation of the ANSI Common Lisp language on the ker
 
 ## Layers
 
-The language is built up from the primitives in the following layers, ending in a self-hosting compiler:
+The layering is inspired by BBN Butterfly Common Lisp, which built Common Lisp as a layer over a runtime and a microcode of primitives, including primitives specific to Common Lisp (see [Phase 0 research](../../research/01-butterfly/butterfly-lisp.md)); its source code is not used. The language is built up from the primitives in the following layers, ending in a self-hosting compiler:
 
 1. special forms
 2. macros
