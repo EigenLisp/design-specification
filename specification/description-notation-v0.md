@@ -21,7 +21,7 @@ The notation combines three precedents surveyed in Phase 0:
 ## 3. Descriptions as Data
 
 1. **Proposed.** A description is a file of S-expressions. It is read by the Common Lisp reader with `*read-eval*` bound to false, into a package reserved for descriptions, and is processed by ordinary functions. A description defines no macros and evaluates no code.
-2. **Proposed.** Every form of a description is a list whose first element names its kind: `description`, `type`, `affix`, `storage`, `field`, `rule`, `alternatives`, `routine`, or, in a target description, `register`, `convention` and `template`.
+2. **Proposed.** Every form of a description is a list whose first element names its kind: `description`, `type`, `affix`, `storage`, `field`, `data`, `rule`, `alternatives`, `routine`, or, in a target description, `register`, `convention` and `template`.
 3. Names are symbols, compared by name.
 
 ## 4. Finiteness
@@ -57,10 +57,12 @@ Expanding a valid description, by substituting every combination of affix values
 ### 5.3 Storage
 
 ```lisp
-(storage acc   :kind :register :mode w64)
-(storage stack :kind :stack    :mode w64)
-(storage heap  :kind :memory   :mode w8)
+(storage acc   :kind :register        :mode w64)
+(storage stack :kind :stack           :mode w64)
+(storage pc    :kind :program-counter :mode w64)
 ```
+
+The kinds are `:register`, a register of the machine; `:stack`, a register that holds the address of the top of a stack growing toward lower addresses; and `:program-counter`, the register that holds the address of the current instruction. A machine has one program counter.
 
 ### 5.4 Fields
 
@@ -70,36 +72,45 @@ A field is a named part of an instruction's encoding, given as a width in bits:
 (field opcode 8)
 ```
 
-### 5.5 Rules
+The first field of every instruction is its opcode, eight bits wide: the kernel dispatches on it. **Proposed.** Every field is a whole number of octets, stored least significant octet first.
+
+### 5.5 Data
+
+Static data of the kernel: constant octets, or space reserved and filled with zeros:
+
+```lisp
+(data banner :bytes "EigenLisp")
+(data heap :reserve 1048576)
+```
+
+### 5.6 Rules
 
 **Proposed.** A rule corresponds to an AND-rule of nML. It has a name, parameters, and the attributes `:syntax`, `:image` and `:action`:
 
 ```lisp
 (rule push-constant ((k index16))
-  :syntax ("push-constant" k)
   :image  ((opcode #x01) (k 16))
   :action (push stack (constant w64 k)))
 ```
 
-1. `:syntax` lists the elements of the assembler form, a string for a fixed word and a parameter for its value.
+1. The mnemonic of the instruction is its name. `:syntax`, which may be omitted, lists its operands in the order of the assembler form; by default they follow the order of the parameters.
 2. `:image` lists the fields of the encoding in order: a field with a constant, or a parameter with its width.
-3. `:action` is a semantic expression (section 6). Within it, a parameter stands for its value, or, when the parameter names a rule, for that rule's action.
+3. `:action` is a semantic expression (section 6). Within it, a parameter stands for its value. In this draft every parameter is typed by a type; parameters typed by rules or alternatives, as in nML, are reserved for Phase 1.
 
-### 5.6 Affix Substitution
+### 5.7 Affix Substitution
 
 **Proposed.** A rule parametrized by affixes names them in a `:for` clause. Each affix variable, written with a leading `?`, is replaced consistently by each value of its domain, giving one rule for each combination. Affix variables may occur in the rule's name, written as a list:
 
 ```lisp
 (rule (?op fixnum) ()
   :for ((?op binary-operation))
-  :syntax (?op "-fixnum")
   :image  ((opcode (+ #x20 (position ?op binary-operation))))
   :action (set acc (?op w64 acc (pop stack))))
 ```
 
 This rule stands for five rules, `add-fixnum` to `xor-fixnum`. In `:image`, the expression `(position ?op binary-operation)` is evaluated during expansion; it is the only computation permitted there, and yields the index of a value in its domain.
 
-### 5.7 Alternatives
+### 5.8 Alternatives
 
 An alternatives form corresponds to an OR-rule of nML:
 
@@ -107,7 +118,7 @@ An alternatives form corresponds to an OR-rule of nML:
 (alternatives instruction (push-constant (?op fixnum) ...))
 ```
 
-### 5.8 Routines
+### 5.9 Routines
 
 **Proposed.** A routine is a named semantic expression with parameters, used for the parts of a kernel that are not instructions (allocation, garbage collection, system calls):
 
@@ -123,10 +134,10 @@ Routines may call routines; the call graph of routines is not required to be acy
 **Proposed.** Semantic expressions follow CGEN's RTL, with explicit modes.
 
 1. **Modes.** `w8`, `w16`, `w32`, `w64` (bit patterns of each width), `f64` (IEEE 754 double), and `void`. Signedness belongs to operations, not to modes.
-2. **Values.** `(constant mode n)`, a storage name, a parameter, `(load mode address)`, `(pop stack)`, `(peek stack n)`.
-3. **Effects.** `(set location value)`, `(store mode address value)`, `(push stack value)`, `(seq expression ...)`, `(if condition then [else])`, `(loop expression ...)` with `(exit)`, `(call routine argument ...)`, `(return [value])`.
+2. **Values.** `(constant mode n)`, a storage name, a parameter, a local, `(load mode address)`, `(address data)`, `(pop stack)`, `(peek stack n)` (the word n places below the top).
+3. **Effects.** `(let ((name value) ...) expression ...)`, which binds locals in sequence; `(set location value)`, `(store mode address value)`, `(push stack value)`, `(seq expression ...)`, `(if condition then [else])`, `(loop expression ...)` with `(exit)`, `(call routine argument ...)`, `(return [value])`.
 4. **Operations.** `(add mode a b)`, `sub`, `mul`, `and`, `or`, `xor`, `not`; shifts `shl`, `shr` (logical), `sar` (arithmetic); `div-s`, `rem-s`, `div-u`, `rem-u`; comparisons `eq`, `ne`, `lt-s`, `le-s`, `lt-u`, `le-u`, yielding `w64` 0 or 1; conversions `(sext mode from-mode value)`, `(zext mode from-mode value)`, `(trunc mode value)`; `(add-overflow-p mode a b)` and its counterparts for `sub` and `mul`.
-5. **Control of the interpreter.** `(next)` continues with the next instruction; `(jump offset)` continues at a relative offset in the bytecode; `(trap name value ...)` transfers to a named routine of the kernel.
+5. **Control of the interpreter.** `(next)` continues with the next instruction; `(jump offset)` continues at an offset relative to the end of the current instruction; `(dispatch)` executes the instruction at the program counter; `(trap name value ...)` calls a named routine of the kernel. The action of an instruction that does not end in `(next)`, `(jump ...)` or `(dispatch)` is followed by `(next)`.
 6. **System.** `(system-call number argument ...)` performs a call of the host operating system and yields its result.
 
 Escapes to code in another language, such as CGEN's `c-code`, are not provided: every semantic expression must be translatable to every target.
@@ -136,24 +147,18 @@ Escapes to code in another language, such as CGEN's `c-code`, are not provided: 
 **Proposed.** A target description gives what the Metamachine needs to translate semantic expressions into the target's assembly language:
 
 ```lisp
-(description x86-64-linux
-  :kind :target
-  :word-size 64
-  :byte-order :little
-  :assembler :gnu-as)
-
-(register rax :mode w64)
-(convention :vm-registers ((acc rbx) (stack-pointer r12) (pc r13)))
-(convention :system-call (:number rax :arguments (rdi rsi rdx r10 r8 r9) :result rax))
-
-(template (add w64 ?a ?b)
-  :result ?a
-  :emit (("addq" ?b ?a)))
+(register rsi :low32 "%esi" :low16 "%si" :low8 "%sil")
+(convention :storage-registers (rbx r12 r13 r14 r15))
+(convention :scratch (rsi rdi r8 r9 r10 r11))
+(template (add w64 ?a (constant w64 ?k)) :where ((?k :imm32)) :result ?a
+  :emit (("addq" ("$" ?k) ?a)))
+(template :dispatch :emit (...))
 ```
 
-1. **Registers** name the target's registers and their modes.
-2. **Conventions** assign the machine's storage to target registers, and describe the target's calls of the operating system.
-3. **Templates** map patterns of semantic expressions to sequences of target instructions. Instruction selection matches templates against each expression, largest pattern first.
+1. **Registers** name the target's registers and the names of their parts.
+2. **Conventions** assign registers to the machine's storage and to temporaries, and give the registers of results and of calls of the operating system.
+3. **Pattern templates** map patterns of semantic expressions to target instructions. A variable of a pattern binds a subexpression, which is computed into a temporary first, or an integer, subject to the constraints of `:where`. `:result` names the variable whose register holds the result. The first template whose pattern matches is used.
+4. **Named templates** give the target's instructions for the operations of the translation itself: moves, constants, labels, branches, frames, calls, system calls, and the advance and dispatch of the interpreter.
 
 ## 8. Generated Products
 
@@ -165,7 +170,7 @@ From a machine description and a target description, the Metamachine generates:
 
 ## 9. Open Questions
 
-1. Whether `:image` admits computations beyond `position` (section 5.6).
+1. Whether `:image` admits computations beyond `position` (section 5.7).
 2. Representation of encodings that are not a concatenation of fields.
 3. Whether instruction selection by templates suffices for targets other than x86-64, or a more general selector is required (Phase 1).
 4. Floating-point modes beyond `f64`.
