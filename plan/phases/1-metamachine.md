@@ -13,6 +13,8 @@ The description language is hosted in Lisp. One description is written for each 
 - formal semantics, as expressions in the manner of register-transfer languages
 - optionally, pipeline and timing models
 
+Open question for Phase 0: whether the description language separates a meta level from an object level, in the manner of the M-expressions and S-expressions of McCarthy and of the two levels of the ALGOL 68 grammar (see [Phase 0](0-research.md), item 3).
+
 ## Generators
 
 The following are generated from a single description:
