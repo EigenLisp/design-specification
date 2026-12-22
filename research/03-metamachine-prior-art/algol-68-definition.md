@@ -23,11 +23,11 @@ The method of definition of ALGOL 68: two-level (van Wijngaarden) grammars, the 
 ## Relevance to EigenLisp
 
 1. **A grammar that generates grammars.** A two-level grammar is the counterpart, in grammars, of the Metamachine: a finite description at the meta level from which an object-level description is generated. Consistent substitution is a precise model of instantiating a family of instruction descriptions (for example one rule per register class or operand width) from one parametrized description.
-2. **Equivalence proofs.** Two-level grammars reach the recursively enumerable class, so they belong to the last non-probabilistic class of Phase 6, and are a candidate formalism for the automata-generator side of the proof.
+2. **Equivalence proofs.** Two-level grammars reach the recursively enumerable class. Since the metamachine and the automata-generator of Phase 6 are restricted to finite-state transducers, only the finite-domain form is used (decided 2026-12-22).
 3. **Representation.** The separation of a strict language from its representations bears on the Metamachine description language (abstract descriptions, with concrete assembler syntax as one representation) and on the relation between EigenLisp's internal forms and their printed representations.
 4. **Readability.** Two-level grammars are widely regarded as hard to read (unverified as a measured claim). A description language that uses consistent substitution would need a notation more accessible than the Report's.
 
 ## Open Questions
 
 1. Whether consistent substitution, or a restricted form of it, should be the parametrization mechanism of the Metamachine description language. This is a design question for Phase 1.
-2. The restricted two-level formalisms that followed (for example affix grammars and extended affix grammars) are not surveyed here. A survey of them is advisable before the decision in question 1; see [Insufficient Depth](../README.md#insufficient-depth).
+2. The restricted two-level formalisms that followed are surveyed in [Affix Grammars](affix-grammars.md). Question 1 is decided in favour of the finite-domain form (see [Phase 1](../../plan/phases/1-metamachine.md)); extended affix grammars are not surveyed.
