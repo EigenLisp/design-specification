@@ -87,7 +87,7 @@ Decided 2026-12-22, when the proof-of-concept pass succeeded. Phases 1 to 3 are 
 
 1. **Core.** EigenLisp Core is completed to the whole of ANSI Common Lisp, chapter by chapter, with tests for each section of the standard it implements.
 2. **Conformance.** Core is tested against the standard and against the community ansi-test suite. Full conformance to ansi-test is the goal. Where a test of ansi-test disagrees with the standard, Core follows the standard, and the disagreement is recorded with the test results.
-3. **System primitives.** For the work below, the VLM provides the launching of processes and TCP sockets (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 7.8).
+3. **System primitives.** For the work below, the VLM provides the launching of processes and TCP sockets (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 7.8). Each group of system primitives is a set of instructions of its own; the instructions call the routines of an operating-system layer, described separately for each host, so that the same instructions run on Linux and on Windows.
 4. **Metamachine.** When Core is complete, the EigenLisp Metamachine is loaded into Core and generates the VLM kernel of every target architecture, each from a description of the target. Core assembles and links each kernel by launching the host's assembler and linker. The kernel for x86-64 Linux generated on Core must be identical to the one generated on SBCL.
 5. **Optimization.** Optimization passes are added to the compiler after Core is complete, as profiling of the implementation shows where they are needed.
 6. **Defects.** Defects found in any of the three components along the way are corrected in the component's own repository.

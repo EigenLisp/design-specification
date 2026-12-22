@@ -28,8 +28,8 @@ The floating-point environment; SIMD; threads and futures; the foreign-function 
 ## Order of Platform Bring-Up
 
 1. x86-64 Linux
-2. RISC-V Linux
-3. x86-64 Windows
+2. x86-64 Windows (moved ahead of RISC-V Linux on 2026-12-22)
+3. RISC-V Linux
 4. AArch64 Linux
 5. AArch64 macOS
 6. AArch64 Android
