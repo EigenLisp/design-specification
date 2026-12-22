@@ -242,7 +242,9 @@ Streams are defined in EigenLisp Core over the file and socket primitives.
 | processes | `make-pipe`, `spawn` (a program, its arguments and environment, and the descriptors of its standard streams), `wait-process` |
 | sockets | `socket-connect`, `socket-listen`, `socket-accept`, `socket-local-port` for TCP; `udp-socket`, `send-to` and `receive` for UDP |
 
-The resolution of host names is defined in EigenLisp Core: on Linux, from `/etc/hosts` and by queries over UDP to the name servers of `/etc/resolv.conf`.
+The layer for Windows calls functions of kernel32, shell32 and ws2_32, and converts strings between UTF-8 and UTF-16. Its descriptors are handles, except that 0, 1 and 2 stand for the standard streams of the process, and a socket is its handle plus one, which the low bit tells from a file. The identifier of a process is a handle of the process. A program that cannot be started is an error of `spawn` on Windows, where on Linux it is a child that exits with status 127.
+
+The resolution of host names is defined in EigenLisp Core: on Linux, from `/etc/hosts` and by queries over UDP to the name servers of `/etc/resolv.conf`. On Windows, only dotted addresses and `localhost` are resolved yet; the hosts file and the name servers of Windows are an open item.
 
 ### 7.9 Code Installation
 

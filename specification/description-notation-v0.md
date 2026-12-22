@@ -138,7 +138,7 @@ Routines may call routines; the call graph of routines is not required to be acy
 3. **Effects.** `(let ((name value) ...) expression ...)`, which binds locals in sequence; `(set location value)`, `(store mode address value)`, `(push stack value)`, `(seq expression ...)`, `(if condition then [else])`, `(loop expression ...)` with `(exit)`, `(call routine argument ...)`, `(return [value])`.
 4. **Operations.** `(add mode a b)`, `sub`, `mul`, `and`, `or`, `xor`, `not`; shifts `shl`, `shr` (logical), `sar` (arithmetic); `div-s`, `rem-s`, `div-u`, `rem-u`; comparisons `eq`, `ne`, `lt-s`, `le-s`, `lt-u`, `le-u`, yielding `w64` 0 or 1; conversions `(sext mode from-mode value)`, `(zext mode from-mode value)`, `(trunc mode value)`; `(add-overflow-p mode a b)` and its counterparts for `sub` and `mul`.
 5. **Control of the interpreter.** `(next)` continues with the next instruction; `(jump offset)` continues at an offset relative to the end of the current instruction; `(dispatch)` executes the instruction at the program counter; `(trap name value ...)` calls a named routine of the kernel. The action of an instruction that does not end in `(next)`, `(jump ...)` or `(dispatch)` is followed by `(next)`.
-6. **System.** `(system-call number argument ...)` performs a call of the host operating system and yields its result. `(system-call-block number block)` does the same with a number that is a value, and with the arguments that the host passes in registers taken from consecutive words at the address `block`. A description of kind `:layer` holds forms added to a machine description, such as the routines of an operating-system layer.
+6. **System.** `(system-call number argument ...)` performs a call of the host operating system and yields its result. `(system-call-block number block)` does the same with a number that is a value, and with the arguments that the host passes in registers taken from consecutive words at the address `block`. `(host-call name argument ...)` calls the function `name` of the host's system libraries, a string, through the host's calling convention, and yields its result; the arguments are evaluated one at a time into an area of the machine stack, so a call may take more arguments than the target has scratch registers. A description of kind `:layer` holds forms added to a machine description, such as the routines of an operating-system layer.
 
 Escapes to code in another language, such as CGEN's `c-code`, are not provided: every semantic expression must be translatable to every target.
 
@@ -156,9 +156,9 @@ Escapes to code in another language, such as CGEN's `c-code`, are not provided: 
 ```
 
 1. **Registers** name the target's registers and the names of their parts.
-2. **Conventions** assign registers to the machine's storage and to temporaries, and give the registers of results and of calls of the operating system.
+2. **Conventions** assign registers to the machine's storage and to temporaries, and give the registers of results and of calls of the operating system. The conventions `:assembler`, `:linker` and `:libraries` give the commands that assemble and link the kernel, by default the GNU assembler and linker of the host, and `:executable-suffix` ends the name of the executable, such as `.exe` for Windows.
 3. **Pattern templates** map patterns of semantic expressions to target instructions. A variable of a pattern binds a subexpression, which is computed into a temporary first, or an integer, subject to the constraints of `:where`. `:result` names the variable whose register holds the result. The first template whose pattern matches is used.
-4. **Named templates** give the target's instructions for the operations of the translation itself: moves, constants, labels, branches, frames, calls, system calls, and the advance and dispatch of the interpreter.
+4. **Named templates** give the target's instructions for the operations of the translation itself: moves, constants, labels, branches, frames, calls, system calls, calls of functions of the host (`:host-frame`, `:host-argument`, `:host-call`), and the advance and dispatch of the interpreter.
 
 ## 8. Generated Products
 
