@@ -43,14 +43,12 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | CGEN's register transfer language, in detail | [cgen.md](03-metamachine-prior-art/cgen.md) | Design of the semantics of the Metamachine description language (Phase 1) |
 | nML's attribute-grammar semantics, in detail | [nml-lisa-archc.md](03-metamachine-prior-art/nml-lisa-archc.md) | Structure of the Metamachine description language (Phase 1) |
 | The intermediate language of the Eigen Compiler Suite | [eigen-compiler-suite.md](03-metamachine-prior-art/eigen-compiler-suite.md) | Comparison with the VLM bytecode (Phases 1 and 2) |
-| Formal statement of the candidate definitions; choice of the class of the metamachine itself | [candidate-definitions.md](06-formal-foundations/candidate-definitions.md) | Statement and mechanization of the equivalence theorem (Phase 6); requires a decision of the orchestrator |
-| The CLISP instruction set and design rationale (sections 37.5 and 37.7) | [clisp-and-clasp-bytecode.md](02-vm-kernel-designs/clisp-and-clasp-bytecode.md) | VLM primitive specification (end of Phase 0) |
-| The ECL bytecode instruction set | [ecl.md](02-vm-kernel-designs/ecl.md) | VLM primitive specification (end of Phase 0) |
-| The CADR and I-Machine macroinstruction sets | [lisp-machine-macrocode.md](02-vm-kernel-designs/lisp-machine-macrocode.md) | VLM primitive specification (end of Phase 0) |
+| Formal statement of the candidate definitions, with the metamachine restricted to finite-state transducers (decided 2026-12-22) | [candidate-definitions.md](06-formal-foundations/candidate-definitions.md) | Statement and mechanization of the equivalence theorem (Phase 6) |
+| The ECL bytecode instruction set | [ecl.md](02-vm-kernel-designs/ecl.md) | Acceptance of the VLM primitive specification; the sources are on gitlab.com, which the research environment could not reach |
+| The CADR and I-Machine macroinstruction sets | [lisp-machine-macrocode.md](02-vm-kernel-designs/lisp-machine-macrocode.md) | Acceptance of the VLM primitive specification |
 | The MIT Scheme microcode (object representation, garbage collector) | [cscheme-microcode.md](02-vm-kernel-designs/cscheme-microcode.md) | Core runtime of the VLM (Phase 2) |
 | SBCL register allocation and storage classes | [sbcl.md](02-vm-kernel-designs/sbcl.md) | Native backends (Phase 3) |
 | Mezzano compiler backend and garbage collector | [mezzano.md](02-vm-kernel-designs/mezzano.md) | Native backends (Phase 3) and core runtime (Phase 2) |
-| The primitives used by the Butterfly Common Lisp layer, and its interface to the Scheme runtime | [butterfly-lisp.md](01-butterfly/butterfly-lisp.md) | VLM primitive specification (end of Phase 0); layers of EigenLisp Core (Phase 3) |
 | The mapping of Common Lisp control operators and dynamic binding onto WebAssembly (exceptions or CPS conversion), with costs | [design-questions.md](08-webassembly/design-questions.md) | WebAssembly target of the VLM (Phase 2) |
 | The AMDGPU and WGSL targets | [gpu-interfaces.md](05-gpu/gpu-interfaces.md) | GPU backends for AMD and WebGPU (Phase 5) |
 | Petalisp | [numerical-libraries.md](09-numerical-libraries/numerical-libraries.md) | Parallel array computation in EigenLisp Libraries (Phase 4) |
