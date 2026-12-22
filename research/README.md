@@ -27,7 +27,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | 5 | [05-gpu](05-gpu/) | GPU interfaces | pending |
 | 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | surveyed |
 | 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed |
-| 8 | [08-webassembly](08-webassembly/) | WebAssembly | pending |
+| 8 | [08-webassembly](08-webassembly/) | WebAssembly | surveyed |
 | 9 | [09-numerical-libraries](09-numerical-libraries/) | Numerical libraries and uLisp | pending |
 | 11 | [11-licenses](11-licenses/) | License audit | pending |
 
@@ -51,3 +51,4 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | SBCL register allocation and storage classes | [sbcl.md](02-vm-kernel-designs/sbcl.md) | Native backends (Phase 3) |
 | Mezzano compiler backend and garbage collector | [mezzano.md](02-vm-kernel-designs/mezzano.md) | Native backends (Phase 3) and core runtime (Phase 2) |
 | The primitives used by the Butterfly Common Lisp layer, and its interface to the Scheme runtime | [butterfly-lisp.md](01-butterfly/butterfly-lisp.md) | VLM primitive specification (end of Phase 0); layers of EigenLisp Core (Phase 3) |
+| The mapping of Common Lisp control operators and dynamic binding onto WebAssembly (exceptions or CPS conversion), with costs | [design-questions.md](08-webassembly/design-questions.md) | WebAssembly target of the VLM (Phase 2) |
