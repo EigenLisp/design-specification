@@ -39,9 +39,6 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 
 | Subject | Document | Needed for |
 |---|---|---|
-| Affix grammars and other restricted two-level formalisms | [algol-68-definition.md](03-metamachine-prior-art/algol-68-definition.md) | Choice of the parametrization mechanism of the Metamachine description language (Phase 1) |
-| CGEN's register transfer language, in detail | [cgen.md](03-metamachine-prior-art/cgen.md) | Design of the semantics of the Metamachine description language (Phase 1) |
-| nML's attribute-grammar semantics, in detail | [nml-lisa-archc.md](03-metamachine-prior-art/nml-lisa-archc.md) | Structure of the Metamachine description language (Phase 1) |
 | The intermediate language of the Eigen Compiler Suite | [eigen-compiler-suite.md](03-metamachine-prior-art/eigen-compiler-suite.md) | Comparison with the VLM bytecode (Phases 1 and 2) |
 | Formal statement of the candidate definitions, with the metamachine restricted to finite-state transducers (decided 2026-12-22) | [candidate-definitions.md](06-formal-foundations/candidate-definitions.md) | Statement and mechanization of the equivalence theorem (Phase 6) |
 | The CADR and I-Machine macroinstruction sets | [lisp-machine-macrocode.md](02-vm-kernel-designs/lisp-machine-macrocode.md) | Acceptance of the VLM primitive specification |
