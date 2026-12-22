@@ -1,0 +1,269 @@
+# EigenLisp VLM: Object Representation and Primitives
+
+Draft 0, 2026-12-22.
+
+## 1. Status and Conventions
+
+1. This document is a draft. It is not normative until it is accepted under the project's decision procedure (see [Decisions](../plan/02-decisions.md), 2.6).
+2. Every design choice is marked **Proposed**. A choice so marked has not been decided. Where a choice depends on a fact that has not been verified, the fact is marked *unverified*.
+3. Terms are used as defined in the [Glossary](glossary.md) and in the ANSI Common Lisp standard.
+4. The words *word*, *host* and *thread* have the following meanings. A *word* is the natural pointer-sized unit of the host: 64 bits on 64-bit hosts, and 32 bits on 32-bit hosts, which include the targets of the MCU profile. The *host* is the platform on which the VLM runs. A *thread* is a thread of the host that runs Lisp code.
+
+## 2. Scope
+
+This document specifies:
+
+1. the representation of Lisp objects in memory (section 3);
+2. the areas of memory, including the code space (section 4);
+3. the stacks, the calling convention and the return of values (section 5);
+4. the dynamic environment (section 6);
+5. the primitives (section 7);
+6. the differences between profiles (section 8).
+
+It does not specify the encoding of the bytecode, which is generated from the VLM's description in the Metamachine (Phase 1), or the garbage collector, beyond the interface that the primitives require.
+
+## 3. Object Representation
+
+### 3.1 Tagged Words
+
+**Proposed.** Every Lisp object is represented by one tagged word. The low bits of the word are the *low tag*:
+
+| Host | Alignment of heap objects | Low-tag width |
+|---|---|---|
+| 64-bit | 16 bytes (two words) | 4 bits |
+| 32-bit | 8 bytes (two words) | 3 bits |
+
+Since every heap object is aligned to two words, the low tag of a pointer can be removed by subtracting a constant, which can be folded into the displacement of each memory access.
+
+**Rationale.** A high-bit type code, as in Butterfly Common Lisp (an 8-bit type code above a 24-bit address; see [the Butterfly research](../research/01-butterfly/butterfly-lisp.md), finding 6), limits the address range or requires masking before each memory access. A low tag leaves the full address range to the host.
+
+### 3.2 Low Tags
+
+**Proposed.** The low tags are assigned as follows.
+
+| Tag class | 64-bit pattern | 32-bit pattern | Objects |
+|---|---|---|---|
+| fixnum | `xxx0` | `x00` | fixnums |
+| cons pointer | `0011` | `011` | conses |
+| function pointer | `0101` | `101` | functions |
+| instance pointer | `0111` | `111` | instances of standard and structure classes |
+| other pointer | `1001` | `001` | every other heap object, which begins with a header word |
+| immediate | `1011` | `010` | characters, the unbound marker, and (64-bit only) single floats |
+| reserved | `0001`, `1101`, `1111` | `110` | reserved |
+
+**Consequences.** Fixnums are 63 bits wide on 64-bit hosts and 30 bits wide on 32-bit hosts. Fixnum addition and subtraction need no untagging. Both widths satisfy the standard's requirement for `most-positive-fixnum`.
+
+### 3.3 Headers
+
+**Proposed.** An object reached through an *other pointer* begins with a header word. The low 8 bits of the header are the *widetag*, which identifies the type of the object; the remaining bits hold its length, in elements or in words, or flags, as the widetag determines.
+
+The widetags distinguish at least: symbols; bignums; double floats; single floats on 32-bit hosts; ratios and complex numbers; simple vectors; specialized vectors of each supported element type, including bit vectors, strings of base characters and of characters, and vectors of `(unsigned-byte 8)`, `(signed-byte 64)`, `single-float`, `double-float` and `(complex double-float)`; array headers for arrays that are not simple vectors; code objects; weak objects; and foreign pointers.
+
+### 3.4 Particular Objects
+
+1. **`nil`.** **Proposed.** `nil` is a symbol at a fixed address in static space, reached through an *other pointer*. Whether `car` and `cdr` of `nil` are served by the layout of `nil` itself or by a test in the primitives is an open question (section 9).
+2. **Symbols.** **Proposed.** A symbol holds its name, its package, its property list, its global value, and its function. Thread-local values of special variables are held in the binding stack (section 6), not in the symbol.
+3. **Characters.** **Proposed.** A character is immediate, with its code in the high bits of the word: 21 bits are required for every Unicode code point.
+4. **Floats.** **Proposed.** On 64-bit hosts a single float is immediate, in the high 32 bits of the word; a double float is boxed. On 32-bit hosts both are boxed.
+
+## 4. Memory
+
+**Proposed.** The memory of the VLM is divided into the following areas.
+
+| Area | Contents | Collected |
+|---|---|---|
+| static space | `nil`, `t`, and objects of the seed that never move | no |
+| read-only space | constant data of a loaded image | no |
+| dynamic space | the heap | yes |
+| code space | native code generated at run time | yes |
+| stacks | the stacks of each thread (section 5) | scanned |
+| foreign memory | memory allocated by foreign code or for it | no |
+
+### 4.1 Code Space
+
+1. **Proposed.** The code space is one contiguous region per process, reserved at startup and managed by the VLM's own allocator. **Reason.** On macOS, a process with the JIT entitlement may create only one region with `MAP_JIT` (see [the macOS research](../research/04-code-loading/macos-hardened-runtime.md), finding 1).
+2. **Proposed.** Code in the code space is never writable and executable at the same time, on every host (see section 7.9).
+3. On the delivery-only platforms, and in processes where dynamic code is blocked (for example by Windows Arbitrary Code Guard), the code space is empty and every function loaded at run time is executed as bytecode.
+
+## 5. Stacks, Calling Convention and Values
+
+### 5.1 Stacks
+
+**Proposed.** Each thread has three stacks:
+
+1. the *object stack*, which holds only tagged words: arguments, local variables and spilled values. The garbage collector scans it precisely;
+2. the *control stack*, which holds return addresses, saved frame pointers and other untagged data; on hosts that run native code, it is the host's own stack;
+3. the *binding stack*, which records the bindings of special variables and the frames of the dynamic environment (section 6).
+
+**Rationale.** CLISP separates a stack of objects from a stack of other data, so that the former can be scanned precisely ([CLISP research](../research/02-vm-kernel-designs/clisp-and-clasp-bytecode.md), finding 2); ECL keeps a separate binding stack for shallow binding ([ECL research](../research/02-vm-kernel-designs/ecl.md), finding 5).
+
+### 5.2 Calling Convention
+
+**Proposed.**
+
+1. The caller pushes the arguments on the object stack in order, and passes their number in a register of the VLM.
+2. The callee parses its own lambda list: it checks the number of arguments, supplies defaults for optional parameters, and builds rest lists and keyword parameters. Primitives for parsing lambda lists are provided (section 7.4).
+3. A tail call reuses the caller's frame. Tail calls are required of the VLM, not left to the compiler's discretion, so that the WebAssembly target, whose tail calls are general, and the native targets behave alike.
+4. `call-arguments-limit` and `lambda-parameters-limit` are at least 50, as the standard requires ([`call-arguments-limit`](https://www.lispworks.com/documentation/HyperSpec/Body/v_call_a.htm)); their exact values are bounded by the size of the object stack.
+
+### 5.3 Values
+
+**Proposed.**
+
+1. The primary value is returned in a register of the VLM, together with the number of values.
+2. Values beyond the first are held in a per-thread *values area*, which is valid only until the next call or the next garbage collection, in the manner of CLISP's `values` structure.
+3. `multiple-values-limit` is at least 20, as the standard requires ([`multiple-values-limit`](https://www.lispworks.com/documentation/HyperSpec/Body/v_multip.htm)); the size of the values area determines its exact value.
+
+## 6. The Dynamic Environment
+
+**Proposed.**
+
+1. **Special variables** use shallow binding. A binding pushes the symbol and its previous thread-local value on the binding stack; unbinding restores it. A symbol with no thread-local binding has its global value.
+2. **Exit points.** `block`, `tagbody` and `catch` that may be the target of a non-local transfer push a *frame* on the binding stack, which records the object-stack and control-stack pointers, the binding-stack pointer and a tag.
+3. **Unwinding.** A non-local transfer of control (`throw`, `return-from`, `go`) unwinds to its target frame. Unwinding restores special bindings and runs the cleanup forms of each intervening `unwind-protect` frame, in order, before control reaches the target.
+4. **Conditions.** `handler-bind` and `restart-bind` are implemented in EigenLisp Core as bindings of special variables; the VLM provides no primitive for them. Handlers run before any unwinding, so they need no support beyond the special bindings and the unwinding primitive.
+
+**Rationale.** Butterfly Common Lisp built `catch` from Scheme control points and its dynamic binding from Scheme's fluid binding ([Butterfly research](../research/01-butterfly/butterfly-lisp.md), finding 8). The VLM has no first-class continuations; frames on the binding stack provide the exits that Common Lisp requires, with dynamic extent. CLISP provides an instruction for `handler-bind` for speed ([CLISP research](../research/02-vm-kernel-designs/clisp-and-clasp-bytecode.md), finding 4); whether the VLM should do likewise is to be decided by measurement, by CLISP's own criterion (finding 5).
+
+## 7. Primitives
+
+### 7.1 Selection
+
+**Proposed.** An operation is a primitive of the VLM when at least one of the following holds:
+
+1. it cannot be expressed in terms of other primitives (for example, access to a slot of an object at a given offset);
+2. it requires access to the host (memory protection, threads, files, the foreign-function interface);
+3. it must be atomic with respect to the garbage collector or to other threads;
+4. it is speed-critical, and measurement shows that expressing it in terms of other primitives is too slow.
+
+Operations that meet none of these criteria are defined in EigenLisp Core. Superinstructions are not primitives (see the [Glossary](glossary.md)).
+
+**Consequence.** Generic arithmetic over the numeric tower, streams, packages, the reader and the printer are defined in EigenLisp Core. Butterfly Common Lisp placed these in the microcode, which accounts for most of its 205 primitives specific to Common Lisp ([Butterfly research](../research/01-butterfly/butterfly-lisp.md), finding 7); the VLM places in its primitives only what criteria 1 to 3 require, together with the arithmetic of section 7.3, which criterion 4 is expected to require.
+
+### 7.2 Objects
+
+| Primitive | Description |
+|---|---|
+| `%tag-of` | the low tag of an object |
+| `%widetag-of` | the widetag of an object with a header |
+| `%header-data` | the bits of the header above the widetag |
+| `%eq` | identity of two objects |
+| `%make-cons`, `%car`, `%cdr`, `%set-car`, `%set-cdr` | conses |
+| `%allocate-object` | a new object with a header, given its widetag and length |
+| `%object-ref`, `%object-set` | the tagged word at a given index of an object |
+| `%raw-ref`, `%raw-set` | an untagged datum of a given size at a given offset of an object (for specialized vectors and boxed numbers) |
+| `%compare-and-swap` | an atomic exchange of a tagged word in a cons, a symbol's value, or an element of a simple vector, if its current value is `eq` to a given object |
+
+**Proposed.** The stores `%set-car`, `%set-cdr`, `%object-set` and `%compare-and-swap` apply the write barrier that the garbage collector requires.
+
+### 7.3 Arithmetic
+
+| Group | Primitives |
+|---|---|
+| fixnums | addition, subtraction and multiplication with overflow detection; division with quotient and remainder; comparison; logical operations; shifts |
+| words | unsigned and signed arithmetic on full words; addition with carry; multiplication to a double-word result; division of a double word by a word; count of leading zeros and of set bits |
+| floats | IEEE 754 operations on single and double floats: arithmetic, square root, fused multiply-add, comparison, conversion to and from integers, decomposition into sign, exponent and significand, and construction from them |
+| floating-point environment | reading and setting the rounding mode and the trap enables, and reading and clearing the accrued exceptions |
+
+Bignums, ratios, complex numbers and generic arithmetic are defined in EigenLisp Core in terms of these primitives.
+
+### 7.4 Functions and Control
+
+| Primitive | Description |
+|---|---|
+| `%call`, `%tail-call` | calls a function with the arguments on the object stack (section 5.2) |
+| `%apply` | calls a function with arguments spread from a list |
+| `%return` | returns values (section 5.3) |
+| `%argument-count`, `%parse-optional`, `%parse-rest`, `%parse-keys` | parsing of lambda lists by the callee |
+| `%values`, `%values-count`, `%value-ref` | access to the values area |
+| `%make-closure`, `%closure-ref` | closures over a vector of closed-over values |
+| `%bind`, `%unbind` | shallow binding of a special variable (section 6) |
+| `%symbol-value`, `%set-symbol-value`, `%boundp` | the current value of a special variable, thread-local or global |
+| `%push-exit-frame`, `%pop-exit-frame` | establish and disestablish an exit point |
+| `%push-cleanup-frame`, `%pop-cleanup-frame` | establish and disestablish an `unwind-protect` cleanup |
+| `%unwind-to` | transfer control to an exit point, unwinding as in section 6 |
+
+### 7.5 Memory Management
+
+| Primitive | Description |
+|---|---|
+| `%collect-garbage` | requests a collection |
+| `%make-weak-pointer`, `%weak-pointer-value` | weak references |
+| `%finalize`, `%cancel-finalization` | finalizers |
+| `%pin`, `%unpin` | prevents an object from moving while foreign code refers to it |
+| `%room` | statistics of each area |
+
+### 7.6 Threads and Futures
+
+| Primitive | Description |
+|---|---|
+| `%make-thread`, `%join-thread`, `%current-thread` | threads |
+| `%make-mutex`, `%acquire-mutex`, `%release-mutex` | mutual exclusion |
+| `%make-condition-variable`, `%condition-wait`, `%condition-notify` | condition variables |
+| `%memory-barrier` | memory ordering |
+| `%make-future`, `%future-p`, `%touch` | futures: a future is replaced by its value when touched |
+
+**Proposed.** Futures follow Butterfly Lisp: a future is an object that stands for a value being computed, and every operation that needs the value *touches* it, waiting until it is determined ([Butterfly research](../research/01-butterfly/butterfly-lisp.md), *Layers*). Whether primitives other than `%touch` touch their arguments implicitly, as Butterfly's compiler arranged with its `touchify` pass, is an open question (section 9).
+
+### 7.7 Foreign-Function Interface
+
+| Primitive | Description |
+|---|---|
+| `%foreign-call` | calls a foreign function with the C calling convention of the host, given its address and a description of its signature |
+| `%make-callback` | an entry point callable from foreign code, which calls a Lisp function |
+| `%foreign-ref`, `%foreign-set` | reads and writes data of a given type at a foreign address |
+| `%foreign-allocate`, `%foreign-free` | foreign memory |
+| `%load-shared-object`, `%foreign-symbol-address` | dynamic loading and lookup; on iOS, lookup only, in the statically linked application |
+
+The GPU backends of Phase 5 use these primitives.
+
+### 7.8 System
+
+| Group | Primitives |
+|---|---|
+| files | opening, closing, reading and writing bytes, positioning, and file attributes, at the level of the host's file descriptors or handles |
+| sockets | TCP connections, as the Quicklisp client requires |
+| time | real time, run time, and sleep |
+| environment | command-line arguments, environment variables, and the exit of the process |
+| interrupts | delivery of host signals and of interrupts between threads to Lisp handlers at safe points |
+| images | saving and loading an image; loading a FASL file |
+
+Streams are defined in EigenLisp Core over the file and socket primitives.
+
+### 7.9 Code Installation
+
+**Proposed.** One primitive, `%install-code`, makes generated native code executable. Given a code object built in dynamic space, it:
+
+1. allocates space in the code space;
+2. makes the space writable for the calling thread only, where the host allows it (on macOS, `pthread_jit_write_protect_np`), and otherwise for the process;
+3. copies the code and applies its relocations;
+4. makes the space executable and not writable;
+5. invalidates the instruction cache for the range;
+6. on Windows with Control Flow Guard, registers only the entry points of the code as valid call targets;
+7. returns the installed code object, or signals that native code is unavailable, in which case the caller uses the bytecode.
+
+**Rationale.** These steps follow the code-loading research ([macOS](../research/04-code-loading/macos-hardened-runtime.md), relevance 2 to 4; [Windows](../research/04-code-loading/windows.md), relevance 2 to 4). Confining every write to the code space to one primitive also keeps open the use of macOS JIT allow-lists, under which all writes to the JIT region go through a fixed set of callbacks.
+
+## 8. Profiles
+
+**Proposed.**
+
+| Primitives | Full | Delivered | MCU |
+|---|---|---|---|
+| objects, arithmetic, functions and control, memory management | yes | yes | yes |
+| floating-point environment | yes | yes | as the hardware provides |
+| threads and futures | yes | yes | to be decided (the RP2350 has two cores) |
+| foreign-function interface | yes | yes | calls to statically linked functions only |
+| files and sockets | yes | yes | to be decided |
+| code installation | where the host permits | no | no |
+| images (saving) | yes | no | no |
+
+## 9. Open Questions
+
+1. The layout of `nil` (section 3.4).
+2. Whether primitives touch futures implicitly (section 7.6).
+3. Whether the VLM provides instructions for `handler-bind` and `restart-case`, as CLISP does (section 6).
+4. A comparison of the proposed tagging with those of SBCL and MIT Scheme, which have not been surveyed in detail (see [Insufficient Depth](../research/README.md#insufficient-depth)).
+5. A comparison of the proposed primitives with the ECL instruction set and the Lisp Machine macroinstruction sets, required before this draft is accepted (see [Insufficient Depth](../research/README.md#insufficient-depth)).
+6. The representation of the heap on the WebAssembly target: in linear memory, as in this document, or with WebAssembly's garbage-collected types (Phase 0, item 8).
+7. The garbage collector, and the write barrier it requires (Phase 2).
