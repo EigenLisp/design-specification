@@ -32,13 +32,21 @@ The sources (source 1, directory `mach`) are divided into the following layers.
 4. **Native compiler** (`zcomp`, Scheme). A compiler in the structure of the MIT Scheme compiler: flow-graph generation and optimization (`fggen`, `fgopt`), RTL generation, optimization and base (`rtlgen`, `rtlopt`, `rtlbase`), a back end (`back`), and a machine description for the Butterfly's processor (`machines/butterfly`), including an assembler and disassembler. A separate pass, `touchify`, inserts the touches that futures require.
 5. **Common Lisp** (`cl`, Scheme). Common Lisp is built on top of a Butterfly Scheme band: the build file is titled "Build from Butterfly Scheme to Butterfly Commonlisp". The Common Lisp layer is written in Scheme, about 118 source files: a kernel and error bootstrap, packages, the reader and printer (as interfaces to the Scheme reader and unparser), `format`, special forms, `defun` and macros, `typep`, `subtypep` and type-specifier normalization, sequences, arrays, `defstruct`, `proclaim`, multiple values, and files named after the chapters of *Common Lisp: the Language*. Parallel extensions are drawn from Scheme and exported to the system package (`parallel.scm`).
 
+### Primitives of the Common Lisp Layer
+
+The following was determined from the microcode sources (source 1, `mach/uc`) on 2026-12-22.
+
+6. **Objects.** An object is a 32-bit word: an 8-bit type code in the high bits and a 24-bit datum, which is an address or an immediate value. Fixnums use the datum less one bit (`object.h`, `types.h`). The type codes include separate codes for interned and uninterned symbols, character strings, vectors, non-marked vectors (raw data), fixnums and big fixnums, flonums, procedures and primitives, control points, environments, and a broken-heart code used by the garbage collector.
+7. **Count.** The microcode defines 457 primitives with `Define_Primitive`. Of these, 205 are in the files specific to Common Lisp: arithmetic (15: decoding of floats, `ash`, `integer-length`, parsing and printing of numbers), generic arithmetic (57: complex numbers and ratios, comparison, the arithmetic and transcendental functions over the numeric tower), arrays (32: creation, access, fill pointers, displacement, adjustment), streams (61, covering every stream type of the language and character and byte I/O), packages (10: symbol tables, interning, package names), symbols (11), files (8), and time and system access (11). Futures and parallel operations account for 41 more (`future.c`, `ffuture.c`, `parallel.c`).
+8. **Multiple values and non-local exits.** Multiple values are three microcode primitives, `VALUES`, `VALUES-LIST` and `WITH-VALUES`, used directly by the Common Lisp layer (`cl/values.scm`). Common Lisp's `catch` is built from Scheme control points: the receiver runs inside a primitive that saves the fluid (dynamic) bindings, the dynamic state is captured and restored around the control point, and a continuation used once is marked as used so that a second use signals an error (`cl/values.scm`). Dynamic binding is thereby Scheme's fluid binding.
+
 ### Images and Memory
 
-6. Each processor's Lisp runs in a memory divided into stack, constant space, code space and heap, the heap being divided into per-processor shares. Systems are saved and restored as bands; band names mark interpretive systems (prefix `i`) and systems that include the compiler (suffix `-c`) (source 1, `how-to-rebuild`).
+9. Each processor's Lisp runs in a memory divided into stack, constant space, code space and heap, the heap being divided into per-processor shares. Systems are saved and restored as bands; band names mark interpretive systems (prefix `i`) and systems that include the compiler (suffix `-c`) (source 1, `how-to-rebuild`).
 
 ### Terms of Distribution
 
-7. Two notices apply (source 1, `COPYRIGHT`):
+10. Two notices apply (source 1, `COPYRIGHT`):
    - BBN Systems and Technologies (1992): permission to use, copy, modify and distribute without fee, provided the copyright notice and permission notice appear in all copies and supporting documentation, and BBN's name is not used in advertising without permission; no warranty.
    - Massachusetts Institute of Technology (1987, 1988), for the parts derived from MIT C Scheme: permission to copy, redistribute and use for any purpose, subject to conditions, including that every copy carry the notice, that users make their best efforts to return improvements to the MIT Scheme project and to inform MIT of noteworthy uses, that resulting materials acknowledge the use, and that MIT's name not be used in advertising.
 
@@ -52,5 +60,5 @@ The sources (source 1, directory `mach`) are divided into the following layers.
 
 ## Open Questions
 
-1. The exact set of microcode primitives used by the Common Lisp layer, and the interface between the Common Lisp layer and the Scheme runtime (for example how Common Lisp's dynamic binding and multiple values map onto Scheme's), are not surveyed in detail. Both are needed for the VLM primitive specification and for Phase 3. See [Insufficient Depth](../README.md#insufficient-depth).
+1. The primitives were counted and grouped (findings 6 to 8), and the mapping of multiple values, `catch` and dynamic binding onto the Scheme runtime was read. The remaining interface between the Common Lisp layer and the Scheme runtime (for example `unwind-protect`, the condition system and `defstruct`) is not surveyed; it bears on Phase 3, not on the VLM primitive specification.
 2. The papers of sources 3 and 4 have not been read beyond their abstracts and citations.
