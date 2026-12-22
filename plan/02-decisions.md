@@ -70,3 +70,13 @@ Decided 2026-12-22.
 ## 2.7 Name
 
 The name of the project is EigenLisp, abbreviated *eigl*. Every component is named with the prefix "EigenLisp"; identifiers in code use the prefix `eigl` (see [Naming and Identifiers](08-naming-and-identifiers.md)).
+
+## 2.8 Proof-of-Concept Pass
+
+Decided 2026-12-22. Before the full Phases 1 to 3, a proof-of-concept pass builds one instance of each of the Metamachine, the VLM and EigenLisp Core, each committed in its own repository.
+
+1. **Metamachine.** The Metamachine generates a VLM for a target architecture from a description of the VLM and a description of the target, in the [provisional notation](../specification/description-notation-v0.md). The target of the pass is the host of the development environment: x86-64 Linux.
+2. **VLM.** The kernel is generated in x86-64 assembly language (GNU assembler syntax), without C. It follows the [VLM draft 0](../specification/vlm-primitives-v0.md), except for threads, the foreign-function interface and sockets.
+3. **Core.** The scope is representative of Common Lisp, so that the pass cannot succeed with semantics that Common Lisp would later contradict: all 25 special operators; macros, including `defmacro`, `macrolet`, `symbol-macrolet` and `setf`; full ordinary lambda lists; packages; integers, including bignums, double floats, characters, strings, vectors, conses and symbols; the condition system with restarts; a minimal CLOS, with `defclass`, `defgeneric` and `defmethod` under standard method combination, without the metaobject protocol; a reader and printer; `eval`; and a REPL running on the kernel.
+4. **Bootstrap.** There is no cross-compilation. The seed, a reader and evaluator written in VLM assembly language, is assembled into the kernel. It loads the source of Core, including Core's optimizing compiler, which then compiles itself and the rest of Core on the kernel.
+5. **Images.** Decided 2026-12-22. The boot from source is done once, and its result is saved as an image (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 7.10), from which the kernel then starts. In the pass, the image is a separate file named on the command line. In the full version, the image is appended to the executable of the kernel.

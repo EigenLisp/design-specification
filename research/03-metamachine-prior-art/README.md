@@ -10,6 +10,7 @@ Item 3 of the scope of [Phase 0](../../plan/phases/0-research.md).
 | [schorre-meta.md](schorre-meta.md) | The META metacompilers and the metamachines of D. V. Schorre |
 | [mccarthy-m-and-s-expressions.md](mccarthy-m-and-s-expressions.md) | M-expressions, S-expressions and the universal function `apply` |
 | [algol-68-definition.md](algol-68-definition.md) | Two-level grammars and the method of definition of ALGOL 68 |
+| [affix-grammars.md](affix-grammars.md) | Affix grammars, the restricted two-level formalisms |
 | [isp.md](isp.md) | ISP and ISPS |
 | [gcc-machine-descriptions.md](gcc-machine-descriptions.md) | GCC machine descriptions and pipeline automata |
 | [cgen.md](cgen.md) | CGEN, the Cpu tools GENerator |
