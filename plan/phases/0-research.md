@@ -12,6 +12,8 @@
    - Mezzano
    - Lisp Machine macrocode
 3. **Prior art for the Metamachine.** Survey:
+   - the syntax machine of A. E. Glennie: "On the Syntax Machine and the Construction of a Universal Compiler", Technical Report No. 2, Carnegie Institute of Technology, 1960-07-10. The TREE-META documentation attributes the concept of the metamachine to Glennie.
+   - the META family of metacompilers of D. V. Schorre: META I (1963), META II (1964) and their successors, including TREE-META (SRI, 1967). According to the TREE-META documentation, Schorre described two metamachines, one generative and one analytic, and wrote his original interpreters and metamachines in a pseudo-machine language. Sources: D. V. Schorre, "META II: A Syntax-Oriented Compiler Writing Language", *Proceedings of the 19th ACM National Conference* (1964), pp. 41.301–41.3011; "TREE META: A Meta Compiler System for the SDS 940", working draft, Stanford Research Institute, 1967-12-29 (authorship not checked). The paper that describes META I (ACM National Conference, Denver, 1963) is recorded as unavailable.
    - ISP notation and formalizations of instruction-set processors
    - GCC machine descriptions, including `define_automaton` pipeline automata
    - CGEN
