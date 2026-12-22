@@ -9,7 +9,7 @@ The following premises were checked on 2026-11-30 unless another date is given.
 1. *Metacompilers.* The TREE-META documentation (1967) records that D. V. Schorre described two metamachines, one generative and one analytic, from which the META metacompilers developed, and attributes the concept of the metamachine to A. E. Glennie's syntax machine (1960) (see [Phase 0](phases/0-research.md), item 3). Verified 2026-12-22. A generative machine and an analytic machine for the same language correspond to a generator and an acceptor of that language, which resembles the equivalence of automata-generators and metamachines in Phase 6. Whether contemporaries described the pair in those terms, informally or otherwise, is unverified.
 2. *Computational mechanics.* Crutchfield and Görnerup use *meta-machine* for a set of ε-machines closed under composition, which is a different concept.
 
-**Consequence.** The term is defined in the project glossary, which records both earlier uses. The closest prior art is instruction-set description languages and processor and virtual-machine generators (see [Phase 1](phases/1-metamachine.md)). The intended meaning is connected to the work of Görnerup and Crutchfield, so the formal definition relates the two senses, and Phase 6 includes ε-machine transducers as a class of automata in its proofs.
+**Consequence.** The term is defined in the project glossary, which records both earlier uses. The closest prior art is instruction-set description languages and processor and virtual-machine generators (see [Phase 1](phases/1-metamachine.md)). The relation of the intended meaning to the work of Görnerup and Crutchfield is deferred to the review of quantum metamachines (see [Phase 7](phases/7-quantum-extensions.md), *Material Deferred to the Review*; decided 2026-12-22).
 
 ## 4.2 Native Code in the FASL Format
 
@@ -57,4 +57,12 @@ The following premises were checked on 2026-11-30 unless another date is given.
 
 **Status.** Verified. Apple deprecated OpenCL in macOS 10.14 in favor of Metal. Android 16 corresponds to Vulkan 1.4; devices that launch with Android 13 or later should support Vulkan 1.3.
 
-**Consequence.** The GPU backends are Metal (Apple platforms), Vulkan with SPIR-V (Android, Linux and Windows) and CUDA with PTX (NVIDIA). AMD (HIP and ROCm) follows later.
+**Consequence.** The GPU backends are Metal (Apple platforms), Vulkan (Android, Linux and Windows) and CUDA (NVIDIA). AMD (HIP and ROCm) follows later. Each is reached through the foreign-function interface (see [Phase 5](phases/5-gpu.md)).
+
+## 4.10 Intermediate Representations of GPU Frameworks
+
+Added 2026-12-22.
+
+**Status.** Verified 2026-12-22 (see [Phase 0 research](../research/05-gpu/gpu-interfaces.md)). SPIR-V and PTX are documented. Metal's intermediate representation (AIR) has no public specification.
+
+**Consequence.** No GPU intermediate representation is described by the Metamachine. Kernels are emitted as source in each framework's language and compiled by the framework's run-time compiler through the FFI (decided 2026-12-22).

@@ -54,3 +54,11 @@ The current status of each is to be checked during the review:
 
 - "Quantum Common Lisp" would be abbreviated QCL, which is the name of Ömer's language.
 - The working names in this phase do not yet follow the rule that every component carries the prefix "EigenLisp".
+
+## Material Deferred to the Review
+
+The following material was removed from the classical phases on 2026-12-22, and is to be reconsidered in the review of quantum metamachines:
+
+1. **Computational mechanics.** ε-machines and ε-transducers, and the meta-machines of Görnerup and Crutchfield (sets of ε-machines closed under composition), with the relation of that notion to the EigenLisp metamachine. The survey of Phase 0 is kept in [research/07-computational-mechanics](../../research/07-computational-mechanics/).
+2. **Probabilistic automata in the equivalence proofs.** The probabilistic class of automata, and stochastic process equivalence as the notion of equivalence, formerly part of [Phase 6](6-validation.md), *Formal Foundations*.
+3. **Infinite-state ε-machines.** Extending the equivalence proofs to ε-machines with countably or uncountably infinite sets of causal states, and to measures on infinite sequences, formerly recorded as out of scope. Such an extension would probably require real analysis in the proof assistant (for example ACL2(r)) or a different formal setting.

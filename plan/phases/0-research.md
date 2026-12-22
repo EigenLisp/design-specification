@@ -30,7 +30,7 @@
 4. **Code-loading rules.** Confirm the rules for loading code under the macOS Hardened Runtime and on Windows. The rules for iOS and Android are settled: both are delivery targets with code compiled ahead of time.
 5. **GPU interfaces.** Survey SPIR-V, the Metal Shading Language and Metal IR, PTX, AMDGPU and WGSL (WebGPU), together with existing GPU work in Lisp.
 6. **Formal foundations.** Prepare the equivalence proofs of Phase 6 (in ACL2): formal definitions of *metamachine* and *automata-generator*, and an encoding of each class of automata.
-7. **Computational mechanics.** Survey Shalizi and Crutchfield on causal states and ε-machines, and Görnerup and Crutchfield on ε-machines as transducers and on meta-machines (sets of ε-machines closed under composition).
+7. **Computational mechanics.** Survey Shalizi and Crutchfield on causal states and ε-machines, and Görnerup and Crutchfield on ε-machines as transducers and on meta-machines (sets of ε-machines closed under composition). Surveyed; deferred to the review of Phase 7 (decided 2026-12-22).
 8. **WebAssembly.** Decide the following questions:
    - WebAssembly garbage collection, or an EigenLisp-managed heap in linear memory
    - how non-local exits, `unwind-protect` and the condition system map onto WebAssembly exception handling

@@ -28,3 +28,5 @@
      - the NAS Parallel Benchmarks (NPB), which include Fortran versions; useful for parallel performance
      - kernels specific to the project, where the suites do not cover its workloads
    - **Hardware.** The machines on which the ratio is measured.
+8. **Conduct reporting contact.** Deferred until the first maintainer other than the lead is accepted into the maintainer body (see [Decisions](02-decisions.md), 2.6).
+9. **Alternatives to finite-state transducers** as the fixed class of the metamachine, should that class prove insufficient (see [Phase 1](phases/1-metamachine.md)).
