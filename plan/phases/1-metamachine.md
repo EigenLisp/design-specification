@@ -24,7 +24,11 @@ The following are generated from a single description:
 - the VLM bytecode interpreter loop for each host instruction-set architecture, with superinstructions in the manner of vmgen
 - an instruction-level simulator, together with semantic test vectors
 
-The bytecode of the VLM is described as one more automaton, so the interpreter and the native backends are produced by the same machinery. GPU intermediate representations (SPIR-V and PTX) are described in the same way, and feed Phase 5.
+The bytecode of the VLM is described as one more automaton, so the interpreter and the native backends are produced by the same machinery. GPU instruction sets and intermediate representations are not described; the GPU backends use the foreign-function interface (see [Phase 5](5-gpu.md)).
+
+## Restriction of the Description Language
+
+The description language is restricted to a fixed, weak class, independent of the class of the automata it describes, so that the equivalence proofs of Phase 6 are not reduced to mutual simulation by Turing-complete machines. The fixed class is the finite-state transducers (decided 2026-12-22; alternatives are to be considered if it proves insufficient). If the description language adopts the notation of two-level grammars (consistent substitution of metanotions into hyper-rules), its metanotions range over finite domains only: every description then expands to a finite set of rules, a computation within the fixed class. Unrestricted two-level grammars generate every recursively enumerable set and are excluded.
 
 ## Implementation
 
