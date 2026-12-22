@@ -244,6 +244,17 @@ Streams are defined in EigenLisp Core over the file and socket primitives.
 
 **Rationale.** These steps follow the code-loading research ([macOS](../research/04-code-loading/macos-hardened-runtime.md), relevance 2 to 4; [Windows](../research/04-code-loading/windows.md), relevance 2 to 4). Confining every write to the code space to one primitive also keeps open the use of macOS JIT allow-lists, under which all writes to the JIT region go through a fixed set of callbacks.
 
+### 7.10 Images
+
+**Proposed.** An *image* is the heap of a running VLM saved so that a kernel can start from it, in place of loading and compiling Core from source.
+
+1. **Saving.** One primitive, `%save-image`, collects garbage and writes the heap, the slots of `nil` and `t`, the globals, and a function to call on starting. It is called with no special bindings in effect; the stacks are not saved, and the function begins afresh.
+2. **Relocation.** Pointers are saved as they were, with the addresses of the heap, `nil` and `t` at the time of saving. On loading, the loader walks the heap object by object, as the collector does, and relocates each pointer, so raw data is never taken for a pointer. An image therefore does not depend on the addresses at which a kernel places its memory.
+3. **Compatibility.** An image records a version of its format and a key of the kernel that saved it: a hash of the description from which the kernel was generated. A kernel starts only from images with its own key and a version it reads.
+4. **Delivery.** In the proof of concept, an image is a separate file, named by the first argument of the kernel; without an argument, the kernel starts from its seed. In the full version, the image is appended to the executable of the kernel, so that a program is delivered as one file.
+
+The format of the proof of concept is documented in the VLM description of the [virtual-lisp-machine](https://github.com/EigenLisp/virtual-lisp-machine) repository.
+
 ## 8. Profiles
 
 **Proposed.**
