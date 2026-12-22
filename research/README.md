@@ -1,0 +1,40 @@
+# EigenLisp Phase 0 Research
+
+This directory contains the research of Phase 0 of the [project plan](../plan/phases/0-research.md). Each subdirectory corresponds to an item of the scope of Phase 0, and carries the number of that item.
+
+## Method
+
+Each subject is surveyed at a depth sufficient to identify its relevance to EigenLisp. Where a survey is insufficient for a decision in a later phase, the document says so under *Open Questions*, and the subject is listed under [Insufficient Depth](#insufficient-depth) below.
+
+Each document contains the following sections:
+
+1. **Subject.** What is surveyed.
+2. **Sources.** The sources consulted. Each is marked *verified* (consulted directly, with the date) or *unverified* (known only from a secondary source). For an arXiv preprint, the version consulted, its version history and any journal reference are given, and differences from the published version are noted or stated to be undetermined.
+3. **Findings.** A summary of the subject, in paraphrase. Text from sources is not reproduced beyond short quotations.
+4. **Relevance to EigenLisp.** The bearing of the findings on the phases of the plan.
+5. **Open Questions.** Questions that the survey does not settle.
+
+Sources distributed under licenses incompatible with the MIT License (for example the GNU GPL) are studied for their design only; no code from them enters the project's repositories.
+
+## Contents
+
+| Item | Directory | Subject | Status |
+|---|---|---|---|
+| 1 | [01-butterfly](01-butterfly/) | Butterfly Common Lisp and Butterfly Scheme | pending |
+| 2 | [02-vm-kernel-designs](02-vm-kernel-designs/) | Virtual machine and kernel designs | pending |
+| 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | pending |
+| 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | pending |
+| 5 | [05-gpu](05-gpu/) | GPU interfaces | pending |
+| 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | pending |
+| 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | pending |
+| 8 | [08-webassembly](08-webassembly/) | WebAssembly | pending |
+| 9 | [09-numerical-libraries](09-numerical-libraries/) | Numerical libraries and uLisp | pending |
+| 11 | [11-licenses](11-licenses/) | License audit | pending |
+
+Item 10 of the scope (governance and the minimal set of primitives) is a set of decisions, not research. Its documents, together with the glossary, reside outside this directory.
+
+## Insufficient Depth
+
+Subjects for which a survey is insufficient are listed here as they are identified.
+
+(None yet.)
