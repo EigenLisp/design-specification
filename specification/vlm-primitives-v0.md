@@ -231,6 +231,8 @@ The GPU backends of Phase 5 use these primitives.
 
 Streams are defined in EigenLisp Core over the file and socket primitives.
 
+**Proposed.** On Linux, the VLM provides the groups above, other than interrupts and images, through one primitive, `%system-call`: a call of the host with up to six arguments, each a fixnum, `nil`, a vector of octets (passed as the address of its octets) or a simple vector of vectors of octets (passed as a null-terminated array of their addresses). Core holds the interface to the operating system: the numbers of the calls and the layout of their structures. A host without such calls, such as Windows, provides the groups as primitives of their own.
+
 ### 7.9 Code Installation
 
 **Proposed.** One primitive, `%install-code`, makes generated native code executable. Given a code object built in dynamic space, it:
