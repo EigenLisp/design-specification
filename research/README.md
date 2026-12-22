@@ -24,7 +24,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | 2 | [02-vm-kernel-designs](02-vm-kernel-designs/) | Virtual machine and kernel designs | surveyed |
 | 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | surveyed |
 | 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | surveyed |
-| 5 | [05-gpu](05-gpu/) | GPU interfaces | pending |
+| 5 | [05-gpu](05-gpu/) | GPU interfaces | surveyed |
 | 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | surveyed |
 | 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed |
 | 8 | [08-webassembly](08-webassembly/) | WebAssembly | surveyed |
@@ -52,3 +52,4 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | Mezzano compiler backend and garbage collector | [mezzano.md](02-vm-kernel-designs/mezzano.md) | Native backends (Phase 3) and core runtime (Phase 2) |
 | The primitives used by the Butterfly Common Lisp layer, and its interface to the Scheme runtime | [butterfly-lisp.md](01-butterfly/butterfly-lisp.md) | VLM primitive specification (end of Phase 0); layers of EigenLisp Core (Phase 3) |
 | The mapping of Common Lisp control operators and dynamic binding onto WebAssembly (exceptions or CPS conversion), with costs | [design-questions.md](08-webassembly/design-questions.md) | WebAssembly target of the VLM (Phase 2) |
+| The AMDGPU and WGSL targets | [gpu-interfaces.md](05-gpu/gpu-interfaces.md) | GPU backends for AMD and WebGPU (Phase 5) |
