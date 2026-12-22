@@ -21,7 +21,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | Item | Directory | Subject | Status |
 |---|---|---|---|
 | 1 | [01-butterfly](01-butterfly/) | Butterfly Common Lisp and Butterfly Scheme | pending |
-| 2 | [02-vm-kernel-designs](02-vm-kernel-designs/) | Virtual machine and kernel designs | pending |
+| 2 | [02-vm-kernel-designs](02-vm-kernel-designs/) | Virtual machine and kernel designs | surveyed |
 | 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | surveyed |
 | 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | pending |
 | 5 | [05-gpu](05-gpu/) | GPU interfaces | pending |
@@ -44,3 +44,9 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | nML's attribute-grammar semantics, in detail | [nml-lisa-archc.md](03-metamachine-prior-art/nml-lisa-archc.md) | Structure of the Metamachine description language (Phase 1) |
 | The intermediate language of the Eigen Compiler Suite | [eigen-compiler-suite.md](03-metamachine-prior-art/eigen-compiler-suite.md) | Comparison with the VLM bytecode (Phases 1 and 2) |
 | Formal statement of the candidate definitions; choice of the class of the metamachine itself | [candidate-definitions.md](06-formal-foundations/candidate-definitions.md) | Statement and mechanization of the equivalence theorem (Phase 6); requires a decision of the orchestrator |
+| The CLISP instruction set and design rationale (sections 37.5 and 37.7) | [clisp-and-clasp-bytecode.md](02-vm-kernel-designs/clisp-and-clasp-bytecode.md) | VLM primitive specification (end of Phase 0) |
+| The ECL bytecode instruction set | [ecl.md](02-vm-kernel-designs/ecl.md) | VLM primitive specification (end of Phase 0) |
+| The CADR and I-Machine macroinstruction sets | [lisp-machine-macrocode.md](02-vm-kernel-designs/lisp-machine-macrocode.md) | VLM primitive specification (end of Phase 0) |
+| The MIT Scheme microcode (object representation, garbage collector) | [cscheme-microcode.md](02-vm-kernel-designs/cscheme-microcode.md) | Core runtime of the VLM (Phase 2) |
+| SBCL register allocation and storage classes | [sbcl.md](02-vm-kernel-designs/sbcl.md) | Native backends (Phase 3) |
+| Mezzano compiler backend and garbage collector | [mezzano.md](02-vm-kernel-designs/mezzano.md) | Native backends (Phase 3) and core runtime (Phase 2) |
