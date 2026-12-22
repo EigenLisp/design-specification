@@ -102,7 +102,7 @@ The widetags distinguish at least: symbols; bignums; double floats; single float
 **Proposed.**
 
 1. The caller pushes the arguments on the object stack in order, and passes their number in a register of the VLM.
-2. The callee parses its own lambda list: it checks the number of arguments, supplies defaults for optional parameters, and builds rest lists and keyword parameters. Primitives for parsing lambda lists are provided (section 7.4).
+2. The callee parses its own lambda list: it checks the number of arguments, supplies defaults for optional parameters, and builds rest lists and keyword parameters. Primitives for parsing lambda lists are provided (section 7.4). CLISP and ECL both parse lambda lists in the callee ([CLISP research](../research/02-vm-kernel-designs/clisp-and-clasp-bytecode.md), finding 4; [ECL research](../research/02-vm-kernel-designs/ecl.md), finding 6).
 3. A tail call reuses the caller's frame. Tail calls are required of the VLM, not left to the compiler's discretion, so that the WebAssembly target, whose tail calls are general, and the native targets behave alike.
 4. `call-arguments-limit` and `lambda-parameters-limit` are at least 50, as the standard requires ([`call-arguments-limit`](https://www.lispworks.com/documentation/HyperSpec/Body/v_call_a.htm)); their exact values are bounded by the size of the object stack.
 
@@ -264,6 +264,6 @@ Streams are defined in EigenLisp Core over the file and socket primitives.
 2. Whether primitives touch futures implicitly (section 7.6).
 3. Whether the VLM provides instructions for `handler-bind` and `restart-case`, as CLISP does (section 6).
 4. A comparison of the proposed tagging with those of SBCL and MIT Scheme, which have not been surveyed in detail (see [Insufficient Depth](../research/README.md#insufficient-depth)).
-5. A comparison of the proposed primitives with the ECL instruction set and the Lisp Machine macroinstruction sets, required before this draft is accepted (see [Insufficient Depth](../research/README.md#insufficient-depth)).
+5. A comparison of the proposed primitives with the Lisp Machine macroinstruction sets, required before this draft is accepted (see [Insufficient Depth](../research/README.md#insufficient-depth)).
 6. The representation of the heap on the WebAssembly target: in linear memory, as in this document, or with WebAssembly's garbage-collected types (Phase 0, item 8).
 7. The garbage collector, and the write barrier it requires (Phase 2).
