@@ -25,7 +25,7 @@ Sources distributed under licenses incompatible with the MIT License (for exampl
 | 3 | [03-metamachine-prior-art](03-metamachine-prior-art/) | Prior art for the Metamachine | surveyed |
 | 4 | [04-code-loading](04-code-loading/) | Code-loading rules (macOS, Windows) | pending |
 | 5 | [05-gpu](05-gpu/) | GPU interfaces | pending |
-| 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | pending |
+| 6 | [06-formal-foundations](06-formal-foundations/) | Groundwork for the equivalence proofs | surveyed |
 | 7 | [07-computational-mechanics](07-computational-mechanics/) | Computational mechanics | surveyed |
 | 8 | [08-webassembly](08-webassembly/) | WebAssembly | pending |
 | 9 | [09-numerical-libraries](09-numerical-libraries/) | Numerical libraries and uLisp | pending |
@@ -43,3 +43,4 @@ Subjects for which a survey is insufficient are listed here as they are identifi
 | CGEN's register transfer language, in detail | [cgen.md](03-metamachine-prior-art/cgen.md) | Design of the semantics of the Metamachine description language (Phase 1) |
 | nML's attribute-grammar semantics, in detail | [nml-lisa-archc.md](03-metamachine-prior-art/nml-lisa-archc.md) | Structure of the Metamachine description language (Phase 1) |
 | The intermediate language of the Eigen Compiler Suite | [eigen-compiler-suite.md](03-metamachine-prior-art/eigen-compiler-suite.md) | Comparison with the VLM bytecode (Phases 1 and 2) |
+| Formal statement of the candidate definitions; choice of the class of the metamachine itself | [candidate-definitions.md](06-formal-foundations/candidate-definitions.md) | Statement and mechanization of the equivalence theorem (Phase 6); requires a decision of the orchestrator |
