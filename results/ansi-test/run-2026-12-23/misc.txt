@@ -1,0 +1,273 @@
+MISC.2 fail
+MISC.5 fail
+MISC.18 fail
+MISC.19 fail
+MISC.21 fail
+MISC.23 fail
+MISC.25 fail
+MISC.26 fail
+MISC.27 fail
+MISC.28 fail
+MISC.31 fail
+MISC.33 fail
+MISC.34 fail
+MISC.35 fail
+MISC.38 fail
+MISC.39 fail
+MISC.40 fail
+MISC.41 fail
+MISC.42 fail
+MISC.47 fail
+MISC.48 fail
+MISC.49 fail
+MISC.54 fail
+MISC.55 fail
+MISC.58 fail
+MISC.64 fail
+MISC.65 fail
+MISC.68 fail
+MISC.72 fail
+MISC.76 fail
+MISC.80 fail
+MISC.82 fail
+MISC.83 fail
+MISC.84 fail
+MISC.85 fail
+MISC.89A fail
+MISC.92 fail
+MISC.99 fail
+MISC.100 fail
+MISC.103 fail
+MISC.104 fail
+MISC.110A fail
+MISC.111 fail
+MISC.113 fail
+MISC.114 fail
+MISC.115 fail
+MISC.131 fail
+MISC.134 fail
+MISC.140 fail
+MISC.144 fail
+MISC.150A fail
+MISC.153 fail
+MISC.156 fail
+MISC.158 fail
+MISC.161 fail
+MISC.162 fail
+MISC.166 fail
+MISC.167 fail
+MISC.168 fail
+MISC.170 fail
+MISC.170A fail
+MISC.172 fail
+MISC.175 fail
+MISC.175B fail
+MISC.178 fail
+MISC.180 fail
+MISC.181 fail
+MISC.181A fail
+MISC.182 fail
+MISC.186 fail
+MISC.193 fail
+MISC.196 fail
+MISC.197 fail
+MISC.201 fail
+MISC.206 fail
+MISC.215 fail
+MISC.215A fail
+MISC.228B fail
+MISC.234 fail
+MISC.241 fail
+MISC.253 fail
+MISC.253A fail
+MISC.262 fail
+MISC.263 fail
+MISC.264 fail
+MISC.269 fail
+MISC.274A fail
+MISC.275 fail
+MISC.275A fail
+MISC.280 fail
+MISC.281 fail
+MISC.282 fail
+MISC.284 fail
+MISC.289 fail
+MISC.290 fail
+MISC.290A fail
+MISC.292 fail
+MISC.292A fail
+MISC.293 fail
+MISC.293A fail
+MISC.293B fail
+MISC.295 fail
+MISC.296 fail
+MISC.298 fail
+MISC.299 fail
+MISC.300 fail
+MISC.301 fail
+MISC.305 fail
+MISC.308 fail
+MISC.309 fail
+MISC.310 fail
+MISC.311 fail
+MISC.313 fail
+MISC.319 fail
+MISC.322 fail
+MISC.326 fail
+MISC.328 fail
+MISC.330 fail
+MISC.337 fail
+MISC.338 fail
+MISC.341 fail
+MISC.342 fail
+MISC.343 fail
+MISC.345A fail
+MISC.347 fail
+MISC.348 fail
+MISC.350 fail
+MISC.351 fail
+MISC.358 fail
+MISC.363 fail
+MISC.366 fail
+MISC.367 fail
+MISC.368 fail
+MISC.374 fail
+MISC.375 fail
+MISC.380 fail
+MISC.381 fail
+MISC.382 fail
+MISC.383 fail
+MISC.390 fail
+MISC.394 fail
+MISC.395 fail
+MISC.396 fail
+MISC.398 fail
+MISC.400 fail
+MISC.401 fail
+MISC.402 fail
+MISC.412 fail
+MISC.414 fail
+MISC.416 fail
+MISC.417 fail
+MISC.419 fail
+MISC.421 fail
+MISC.425 fail
+MISC.429 fail
+MISC.436 fail
+MISC.437 fail
+MISC.438 fail
+MISC.441 fail
+MISC.446 fail
+MISC.457 fail
+MISC.458 fail
+MISC.477 fail
+MISC.479 fail
+MISC.480 fail
+MISC.481 fail
+MISC.482 fail
+MISC.483 fail
+MISC.484 fail
+MISC.485 fail
+MISC.486 fail
+MISC.487 fail
+MISC.488 fail
+MISC.489 fail
+MISC.490 fail
+MISC.491 fail
+MISC.492 fail
+MISC.494 fail
+MISC.498 fail
+MISC.508 fail
+MISC.512 fail
+MISC.517 fail
+MISC.518 fail
+MISC.519 fail
+MISC.520 fail
+MISC.521 fail
+MISC.523 fail
+MISC.524 fail
+MISC.525 fail
+MISC.526 fail
+MISC.527 fail
+MISC.528 fail
+MISC.529 fail
+MISC.530 fail
+MISC.532 fail
+MISC.534 fail
+MISC.541 fail
+MISC.544 fail
+MISC.552 fail
+MISC.554 fail
+MISC.558 fail
+MISC.561 fail
+MISC.567 fail
+MISC.572 fail
+MISC.573 fail
+MISC.574 fail
+MISC.578 fail
+MISC.584 fail
+MISC.591 fail
+MISC.595 fail
+MISC.598 fail
+MISC.599 fail
+MISC.601 fail
+MISC.614 fail
+MISC.617 fail
+MISC.618 fail
+MISC.619 fail
+MISC.622 fail
+MISC.626 fail
+MISC.628 fail
+MISC.633 fail
+MISC.634 fail
+MISC.637 fail
+MISC.642 fail
+MISC.643 fail
+MISC.646 fail
+MISC.648 fail
+CMUCL-TYPE-PROP.2 fail
+CMUCL-TYPE-PROP.4 fail
+CMUCL-TYPE-PROP.5 fail
+CMUCL-TYPE-PROP.6 fail
+CMUCL-TYPE-PROP.8 fail
+CMUCL-TYPE-PROP.9 fail
+CMUCL-TYPE-PROP.10 fail
+CMUCL-TYPE-PROP.11 fail
+CMUCL-TYPE-PROP.12 fail
+CMUCL-TYPE-PROP.30 fail
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded misc/misc-cmucl-type-prop.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded misc/misc-cmucl-type-prop.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C

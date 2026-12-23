@@ -1,0 +1,149 @@
+DO.ERROR.1 fail
+DO*.ERROR.1 fail
+DOLIST.17 fail
+DOLIST.ERROR.1 fail
+DOTIMES.8 fail
+DOTIMES.ERROR.1 fail
+LOOP.ERROR.1 fail
+LOOP-FINISH.ERROR.1 fail
+LOOP.1.6 fail
+LOOP.1.17 fail
+LOOP.1.19 fail
+LOOP.1.21 fail
+LOOP.1.30 fail
+LOOP.1.31 fail
+LOOP.1.32 fail
+LOOP.1.40 fail
+LOOP.1.41 fail
+LOOP.1.42 fail
+LOOP.1.43 fail
+LOOP.1.50 fail
+LOOP.1.51 fail
+LOOP.1.52 fail
+LOOP.1.53 fail
+LOOP.1.54 fail
+LOOP.1.55 fail
+LOOP.1.56 fail
+LOOP.1.60 fail
+LOOP.1.61 fail
+LOOP.2.3 fail
+LOOP.2.14 fail
+LOOP.2.15 fail
+LOOP.3.14 fail
+LOOP.3.15 fail
+LOOP.4.6 fail
+LOOP.4.7 fail
+LOOP.4.8 fail
+LOOP.5.30 fail
+LOOP.5.32 fail
+LOOP.5.36 fail
+LOOP.5.37 fail
+LOOP.5.38 fail
+LOOP.5.39 fail
+LOOP.5.43 fail
+LOOP.5.ERROR.1 fail
+LOOP.5.ERROR.2 fail
+LOOP.5.ERROR.3 fail
+LOOP.5.ERROR.4 fail
+LOOP.6.31 fail
+LOOP.6.32 fail
+LOOP.6.33 fail
+LOOP.6.34 fail
+LOOP.6.ERROR.1 fail
+LOOP.6.ERROR.2 fail
+LOOP.6.ERROR.3 fail
+LOOP.6.ERROR.4 fail
+LOOP.6.ERROR.5 fail
+LOOP.7.1 fail
+LOOP.7.2 fail
+LOOP.7.3 fail
+LOOP.7.4 fail
+LOOP.7.5 fail
+LOOP.7.6 fail
+LOOP.7.7 fail
+LOOP.7.8 fail
+LOOP.7.9 fail
+LOOP.7.10 fail
+LOOP.7.11 fail
+LOOP.7.12 fail
+LOOP.7.13 fail
+LOOP.7.14 fail
+LOOP.7.15 fail
+LOOP.7.16 fail
+LOOP.7.17 fail
+LOOP.7.18 fail
+LOOP.7.19 fail
+LOOP.7.20 fail
+LOOP.7.30 fail
+LOOP.7.31 fail
+LOOP.7.32 fail
+LOOP.7.33 fail
+LOOP.7.34 fail
+LOOP.7.35 fail
+LOOP.8.7 fail
+LOOP.8.8 fail
+LOOP.8.12 fail
+LOOP.8.16 fail
+LOOP.8.ERROR.1 fail
+LOOP.8.ERROR.2 fail
+LOOP.9.10 fail
+LOOP.9.11 fail
+LOOP.9.27 fail
+LOOP.9.28 fail
+LOOP.9.37 fail
+LOOP.9.38 fail
+LOOP.10.8 fail
+LOOP.10.9 fail
+LOOP.10.10 fail
+LOOP.10.24 fail
+LOOP.10.31 fail
+LOOP.10.32 fail
+LOOP.10.37 fail
+LOOP.10.38 fail
+LOOP.10.44 fail
+LOOP.10.51 fail
+LOOP.10.57 fail
+LOOP.10.58 fail
+LOOP.10.72 fail
+LOOP.10.77 fail
+LOOP.10.85 fail
+LOOP.10.86 fail
+LOOP.10.88 fail
+LOOP.10.89 fail
+LOOP.10.91 fail
+LOOP.10.101 fail
+LOOP.10.102 fail
+LOOP.10.103 fail
+LOOP.10.104 fail
+LOOP.12.ERROR.50 fail
+LOOP.12.ERROR.50A fail
+LOOP.12.ERROR.51 fail
+LOOP.12.ERROR.51A fail
+LOOP.12.ERROR.52 fail
+LOOP.12.ERROR.52A fail
+LOOP.13.8 fail
+LOOP.14.29 fail
+LOOP.15.71 fail
+LOOP.15.72 fail
+LOOP.15.73 fail
+LOOP.15.74 fail
+LOOP.15.75 fail
+LOOP.16.71 fail
+LOOP.16.72 fail
+LOOP.16.73 fail
+LOOP.16.74 fail
+LOOP.16.75 fail
+not-loaded iteration/loop1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded iteration/loop1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded iteration/loop1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded iteration/loop1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded iteration/loop1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded iteration/loop1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded iteration/loop5.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded iteration/loop5.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded iteration/loop5.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded iteration/loop5.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded iteration/loop5.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded iteration/loop5.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded iteration/loop10.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+not-loaded iteration/loop10.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C

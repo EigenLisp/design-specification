@@ -225,10 +225,26 @@ The GPU backends of Phase 5 use these primitives.
 | sockets | TCP connections, as the Quicklisp client requires |
 | time | real time, run time, and sleep |
 | environment | command-line arguments, environment variables, and the exit of the process |
+| processes | launching a program with arguments, waiting for its exit status, and pipes to its standard input, output and error |
 | interrupts | delivery of host signals and of interrupts between threads to Lisp handlers at safe points |
 | images | saving and loading an image; loading a FASL file |
 
 Streams are defined in EigenLisp Core over the file and socket primitives.
+
+**Proposed.** Each group above is a set of primitives of its own, which take and return Lisp objects: integers, strings and paths as vectors of octets, and vectors of them. The primitives reach the host only through the routines of an *operating-system layer*, a description added to the description of the VLM for each host: the layer for Linux makes system calls, and the layer for Windows calls the functions of its system libraries. The primitives of the proof of concept:
+
+| Group | Primitives |
+|---|---|
+| files | `open-file`, `close-file`, `read-octets`, `write-octets`, `file-seek`, `file-status` (kind, size, time of modification), `delete-file`, `rename-file` |
+| directories | `make-directory`, `remove-directory`, `open-directory`, `read-directory`, `close-directory`, `current-directory`, `change-directory` |
+| time | `clock` (real or monotonic, in nanoseconds), `sleep` |
+| environment | `process-argument-count`, `process-argument`, `environment-count`, `environment-entry`, `host-system`, `name-server`, and `halt` for the exit of the process |
+| processes | `make-pipe`, `spawn` (a program, its arguments and environment, and the descriptors of its standard streams), `wait-process` |
+| sockets | `socket-connect`, `socket-listen`, `socket-accept`, `socket-local-port` for TCP; `udp-socket`, `send-to` and `receive` for UDP |
+
+The layer for Windows calls functions of kernel32, shell32 and ws2_32, and converts strings between UTF-8 and UTF-16. Its descriptors are handles, except that 0, 1 and 2 stand for the standard streams of the process, and a socket is its handle plus one, which the low bit tells from a file. The identifier of a process is a handle of the process. A program that cannot be started is an error of `spawn` on Windows, where on Linux it is a child that exits with status 127.
+
+The resolution of host names is defined in EigenLisp Core: on Linux, from `/etc/hosts` and by queries over UDP to the name servers of `/etc/resolv.conf`. On Windows, from the hosts file in the directory of the system, and by queries to the first name server that `name-server` reports, which the layer for Windows reads with `GetNetworkParams`; the layer for Linux has none, and `name-server` fails there.
 
 ### 7.9 Code Installation
 

@@ -1,0 +1,1163 @@
+AREF.5 fail
+AREF.7 fail
+SETF-AREF.1 fail
+SETF-AREF.4 fail
+SETF-AREF.ORDER.1 fail
+AREF.SPECIAL-INTEGER.1 fail
+AREF.SPECIAL-STRINGS.1 fail
+AREF.ERROR.1 fail
+AREF.ERROR.2 fail
+ARRAY.3.1 fail
+ARRAY.3.4 fail
+ARRAY.3.5 fail
+ARRAY.5.1 fail
+ARRAY.5.4 fail
+ARRAY.5.5 fail
+ARRAY.7.1 fail
+ARRAY.7.4 fail
+ARRAY.7.5 fail
+ARRAY.8.1 fail
+ARRAY.8.4 fail
+ARRAY.8.7 fail
+ARRAY.8.11 fail
+ARRAY.8.14 fail
+ARRAY.9.1 fail
+ARRAY.9.2 fail
+ARRAY.9.3 fail
+ARRAY.9.4 fail
+ARRAY.9.5 fail
+ARRAY.9.6 fail
+ARRAY-T.2.5 fail
+ARRAY-T.3.1 fail
+ARRAY-T.3.4 fail
+ARRAY-T.3.5 fail
+ARRAY-T.4.5 fail
+ARRAY-T.5.1 fail
+ARRAY-T.5.4 fail
+ARRAY-T.5.5 fail
+ARRAY-T.6.5 fail
+ARRAY-T.7.1 fail
+ARRAY-T.7.4 fail
+ARRAY-T.7.5 fail
+ARRAY-T.8.1 fail
+ARRAY-T.8.4 fail
+ARRAY-T.8.7 fail
+ARRAY-T.8.11 fail
+ARRAY-T.8.12 fail
+ARRAY-T.8.13 fail
+ARRAY-T.8.14 fail
+ARRAY-T.9.1 fail
+ARRAY-T.9.2 fail
+ARRAY-T.9.3 fail
+ARRAY-T.9.4 fail
+ARRAY-T.9.5 fail
+ARRAY-T.9.6 fail
+ARRAY-AS-CLASS.1 fail
+ARRAY-AS-CLASS.2 fail
+ARRAY-AS-CLASS.5 fail
+ARRAY-AS-CLASS.7 fail
+ARRAY-AS-CLASS.8 fail
+ARRAY-AS-CLASS.9 fail
+ARRAY-AS-CLASS.10 fail
+ARRAY-AS-CLASS.11 fail
+ARRAY-AS-CLASS.12 fail
+ARRAY-AS-CLASS.13 fail
+ARRAY-AS-CLASS.14 fail
+ARRAY-AS-CLASS.15 fail
+SIMPLE-ARRAY.3.1 fail
+SIMPLE-ARRAY.3.4 fail
+SIMPLE-ARRAY.3.5 fail
+SIMPLE-ARRAY.5.1 fail
+SIMPLE-ARRAY.5.4 fail
+SIMPLE-ARRAY.5.5 fail
+SIMPLE-ARRAY.7.1 fail
+SIMPLE-ARRAY.7.4 fail
+SIMPLE-ARRAY.7.5 fail
+SIMPLE-ARRAY.8.1 fail
+SIMPLE-ARRAY.8.4 fail
+SIMPLE-ARRAY.8.7 fail
+SIMPLE-ARRAY.8.11 fail
+SIMPLE-ARRAY.8.14 fail
+SIMPLE-ARRAY.9.1 fail
+SIMPLE-ARRAY.9.2 fail
+SIMPLE-ARRAY.9.3 fail
+SIMPLE-ARRAY.9.4 fail
+SIMPLE-ARRAY.9.5 fail
+SIMPLE-ARRAY.9.6 fail
+SIMPLE-ARRAY-T.2.5 fail
+SIMPLE-ARRAY-T.3.1 fail
+SIMPLE-ARRAY-T.3.4 fail
+SIMPLE-ARRAY-T.3.5 fail
+SIMPLE-ARRAY-T.4.5 fail
+SIMPLE-ARRAY-T.5.1 fail
+SIMPLE-ARRAY-T.5.4 fail
+SIMPLE-ARRAY-T.5.5 fail
+SIMPLE-ARRAY-T.6.5 fail
+SIMPLE-ARRAY-T.7.1 fail
+SIMPLE-ARRAY-T.7.4 fail
+SIMPLE-ARRAY-T.7.5 fail
+SIMPLE-ARRAY-T.8.1 fail
+SIMPLE-ARRAY-T.8.4 fail
+SIMPLE-ARRAY-T.8.7 fail
+SIMPLE-ARRAY-T.8.11 fail
+SIMPLE-ARRAY-T.8.12 fail
+SIMPLE-ARRAY-T.8.13 fail
+SIMPLE-ARRAY-T.8.14 fail
+SIMPLE-ARRAY-T.9.1 fail
+SIMPLE-ARRAY-T.9.2 fail
+SIMPLE-ARRAY-T.9.3 fail
+SIMPLE-ARRAY-T.9.4 fail
+SIMPLE-ARRAY-T.9.5 fail
+SIMPLE-ARRAY-T.9.6 fail
+BIT-VECTOR.1 fail
+BIT-VECTOR.4 fail
+BIT-VECTOR.5 fail
+BIT-VECTOR.6 fail
+BIT-VECTOR.7 fail
+BIT-VECTOR.8 fail
+BIT-VECTOR.9 fail
+BIT-VECTOR.10 fail
+BIT-VECTOR.11 fail
+BIT-VECTOR.CLASS.4 fail
+BIT-VECTOR.CLASS.5 fail
+BIT-VECTOR.CLASS.6 fail
+BIT-VECTOR.CLASS.7 fail
+BIT-VECTOR.CLASS.8 fail
+BIT-VECTOR.CLASS.9 fail
+BIT-VECTOR.CLASS.10 fail
+BIT-VECTOR.CLASS.11 fail
+SIMPLE-BIT-VECTOR.4 fail
+SIMPLE-BIT-VECTOR.5 fail
+SIMPLE-BIT-VECTOR.6 fail
+SIMPLE-BIT-VECTOR.7 fail
+SIMPLE-BIT-VECTOR.8 fail
+SIMPLE-BIT-VECTOR.9 fail
+SIMPLE-BIT-VECTOR.10 fail
+SIMPLE-BIT-VECTOR.11 fail
+MAKE-ARRAY.1 fail
+MAKE-ARRAY.1A fail
+MAKE-ARRAY.2 fail
+MAKE-ARRAY.2A fail
+MAKE-ARRAY.2B fail
+MAKE-ARRAY.2C fail
+MAKE-ARRAY.3 fail
+MAKE-ARRAY.5 fail
+MAKE-ARRAY.5A fail
+MAKE-ARRAY.6 fail
+MAKE-ARRAY.6A fail
+MAKE-ARRAY.6B fail
+MAKE-ARRAY.7 fail
+MAKE-ARRAY.7A fail
+MAKE-ARRAY.7B fail
+MAKE-ARRAY.8 fail
+MAKE-ARRAY.8A fail
+MAKE-ARRAY.8B fail
+MAKE-ARRAY.8C fail
+MAKE-ARRAY.8D fail
+MAKE-ARRAY.8E fail
+MAKE-ARRAY.8F fail
+MAKE-ARRAY.9 fail
+MAKE-ARRAY.12B fail
+MAKE-ARRAY.12C fail
+MAKE-ARRAY.14 fail
+MAKE-ARRAY.16 fail
+MAKE-ARRAY.19 fail
+MAKE-ARRAY.22 fail
+MAKE-ARRAY.23 fail
+MAKE-ARRAY.25 fail
+MAKE-ARRAY.26 fail
+MAKE-ARRAY.27 fail
+MAKE-ARRAY.28 fail
+MAKE-ARRAY.29 fail
+MAKE-ARRAY.30 fail
+MAKE-ARRAY.31 fail
+MAKE-ARRAY.32 fail
+MAKE-ARRAY.33 fail
+MAKE-ARRAY.34 fail
+MAKE-ARRAY.35 fail
+MAKE-ARRAY.36 fail
+MAKE-ARRAY.ADJUSTABLE.1 fail
+MAKE-ARRAY.ADJUSTABLE.2 fail
+MAKE-ARRAY.ADJUSTABLE.6 fail
+MAKE-ARRAY.ADJUSTABLE.7 fail
+MAKE-ARRAY.ADJUSTABLE.7A fail
+MAKE-ARRAY.ADJUSTABLE.7B fail
+MAKE-ARRAY.ADJUSTABLE.7C fail
+MAKE-ARRAY.ADJUSTABLE.8 fail
+MAKE-ARRAY.ADJUSTABLE.9 fail
+MAKE-ARRAY.ADJUSTABLE.11 fail
+MAKE-ARRAY.DISPLACED.1 fail
+MAKE-ARRAY.DISPLACED.2 fail
+MAKE-ARRAY.DISPLACED.3 fail
+MAKE-ARRAY.DISPLACED.4 fail
+MAKE-ARRAY.DISPLACED.5 fail
+MAKE-ARRAY.DISPLACED.6 fail
+MAKE-ARRAY.DISPLACED.7 fail
+MAKE-ARRAY.DISPLACED.11 fail
+MAKE-ARRAY.DISPLACED.12 fail
+MAKE-ARRAY.DISPLACED.13 fail
+MAKE-ARRAY.DISPLACED.14 fail
+MAKE-ARRAY.DISPLACED.15 fail
+MAKE-ARRAY.DISPLACED.16 fail
+MAKE-ARRAY.DISPLACED.17 fail
+MAKE-ARRAY.DISPLACED.18 fail
+MAKE-ARRAY.DISPLACED.20 fail
+MAKE-ARRAY.DISPLACED.22 fail
+MAKE-ARRAY.DISPLACED.23 fail
+MAKE-ARRAY.DISPLACED.24 fail
+MAKE-ARRAY.DISPLACED.25 fail
+MAKE-ARRAY.DISPLACED.26 fail
+MAKE-ARRAY.ALLOW-OTHER-KEYS.1 fail
+MAKE-ARRAY.ALLOW-OTHER-KEYS.2 fail
+MAKE-ARRAY.ALLOW-OTHER-KEYS.3 fail
+MAKE-ARRAY.ALLOW-OTHER-KEYS.4 fail
+MAKE-ARRAY.ALLOW-OTHER-KEYS.5 fail
+MAKE-ARRAY.ALLOW-OTHER-KEYS.6 fail
+MAKE-ARRAY.ALLOW-OTHER-KEYS.7 fail
+MAKE-ARRAY.KEYWORDS.8. fail
+MAKE-ARRAY.ERROR.1 fail
+MAKE-ARRAY.ERROR.2 fail
+MAKE-ARRAY.ERROR.3 fail
+MAKE-ARRAY.ERROR.4 fail
+MAKE-ARRAY.ERROR.5 fail
+MAKE-ARRAY.ERROR.6 fail
+MAKE-ARRAY.ORDER.1 fail
+MAKE-ARRAY.ORDER.2 fail
+ADJUST-ARRAY.1 fail
+ADJUST-ARRAY.2 fail
+ADJUST-ARRAY.3 fail
+ADJUST-ARRAY.4 fail
+ADJUST-ARRAY.5 fail
+ADJUST-ARRAY.6 fail
+ADJUST-ARRAY.7 fail
+ADJUST-ARRAY.8 fail
+ADJUST-ARRAY.9 fail
+ADJUST-ARRAY.10 fail
+ADJUST-ARRAY.11 fail
+ADJUST-ARRAY.12 fail
+ADJUST-ARRAY.13 fail
+ADJUST-ARRAY.14 fail
+ADJUST-ARRAY.15 fail
+ADJUST-ARRAY.16 fail
+ADJUST-ARRAY.24 fail
+ADJUST-ARRAY.25 fail
+ADJUST-ARRAY.26 fail
+ADJUST-ARRAY.27 fail
+ADJUST-ARRAY.28 fail
+ADJUST-ARRAY.29 fail
+ADJUST-ARRAY.30 fail
+ADJUST-ARRAY.31 fail
+ADJUST-ARRAY.32 fail
+ADJUST-ARRAY.33 fail
+ADJUST-ARRAY.34 fail
+ADJUST-ARRAY.35 fail
+ADJUST-ARRAY.36 fail
+ADJUST-ARRAY.37 fail
+ADJUST-ARRAY.ADJUSTABLE.1 fail
+ADJUST-ARRAY.ADJUSTABLE.2 fail
+ADJUST-ARRAY.ADJUSTABLE.3 fail
+ADJUST-ARRAY.ADJUSTABLE.4 fail
+ADJUST-ARRAY.ADJUSTABLE.5 fail
+ADJUST-ARRAY.ADJUSTABLE.6 fail
+ADJUST-ARRAY.ADJUSTABLE.7 fail
+ADJUST-ARRAY.ADJUSTABLE.8 fail
+ADJUST-ARRAY.ADJUSTABLE.9 fail
+ADJUST-ARRAY.ADJUSTABLE.10 fail
+ADJUST-ARRAY.ADJUSTABLE.11 fail
+ADJUST-ARRAY.ADJUSTABLE.12 fail
+ADJUST-ARRAY.ADJUSTABLE.13 fail
+ADJUST-ARRAY.STRING.1 fail
+ADJUST-ARRAY.STRING.2 fail
+ADJUST-ARRAY.STRING.3 fail
+ADJUST-ARRAY.STRING.4 fail
+ADJUST-ARRAY.STRING.5 fail
+ADJUST-ARRAY.STRING.6 fail
+ADJUST-ARRAY.STRING.7 fail
+ADJUST-ARRAY.STRING.8 fail
+ADJUST-ARRAY.STRING.9 fail
+ADJUST-ARRAY.STRING.10 fail
+ADJUST-ARRAY.STRING.11 fail
+ADJUST-ARRAY.STRING.12 fail
+ADJUST-ARRAY.STRING.13 fail
+ADJUST-ARRAY.STRING.14 fail
+ADJUST-ARRAY.STRING.15 fail
+ADJUST-ARRAY.STRING.16 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.1 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.2 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.3 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.4 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.5 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.6 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.7 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.8 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.9 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.10 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.11 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.12 fail
+ADJUST-ARRAY.STRING.ADJUSTABLE.13 fail
+ADJUST-ARRAY.ERROR.1 fail
+ADJUST-ARRAY.ERROR.2 fail
+ADJUST-ARRAY.ERROR.3 fail
+ADJUST-ARRAY.ERROR.4 fail
+ADJUST-ARRAY.ERROR.5 fail
+ADJUST-ARRAY.ERROR.6 fail
+ADJUSTABLE-ARRAY-P.1 fail
+ADJUSTABLE-ARRAY-P.2 fail
+ADJUSTABLE-ARRAY-P.3 fail
+ADJUSTABLE-ARRAY-P.4 fail
+ADJUSTABLE-ARRAY-P.5 fail
+ADJUSTABLE-ARRAY-P.6 fail
+ADJUSTABLE-ARRAY-P.ORDER.1 fail
+ADJUSTABLE-ARRAY-P.ERROR.1 fail
+ADJUSTABLE-ARRAY-P.ERROR.2 fail
+ADJUSTABLE-ARRAY-P.ERROR.3 fail
+ADJUSTABLE-ARRAY-P.ERROR.4 fail
+ADJUSTABLE-ARRAY-P.ERROR.5 fail
+ADJUSTABLE-ARRAY-P.ERROR.6 fail
+ARRAY-DISPLACEMENT.7 fail
+ARRAY-DISPLACEMENT.8 fail
+ARRAY-DISPLACEMENT.9 fail
+ARRAY-DISPLACEMENT.10 fail
+ARRAY-DISPLACEMENT.11 fail
+ARRAY-DISPLACEMENT.12 fail
+ARRAY-DISPLACEMENT.13 fail
+ARRAY-DISPLACEMENT.14 fail
+ARRAY-DISPLACEMENT.15 fail
+ARRAY-DISPLACEMENT.ORDER.1 fail
+ARRAY-DISPLACEMENT.ERROR.1 fail
+ARRAY-DISPLACEMENT.ERROR.2 fail
+ARRAY-DISPLACEMENT.ERROR.3 fail
+ARRAY-DISPLACEMENT.ERROR.4 fail
+ARRAY-DIMENSION.5 fail
+ARRAY-DIMENSION.6 fail
+ARRAY-DIMENSION.ERROR.1 fail
+ARRAY-DIMENSION.ERROR.2 fail
+ARRAY-DIMENSION.ERROR.3 fail
+ARRAY-DIMENSIONS.2 fail
+ARRAY-DIMENSIONS.4 fail
+ARRAY-DIMENSIONS.6 fail
+ARRAY-DIMENSIONS.7 fail
+ARRAY-DIMENSIONS.ERROR.1 fail
+ARRAY-DIMENSIONS.ERROR.2 fail
+ARRAY-DIMENSIONS.ERROR.3 fail
+ARRAY-DIMENSIONS.ERROR.4 fail
+ARRAY-DIMENSIONS.ERROR.5 fail
+ARRAY-ELEMENT-TYPE.ERROR.1 fail
+ARRAY-ELEMENT-TYPE.ERROR.2 fail
+ARRAY-ELEMENT-TYPE.ERROR.3 fail
+ARRAY-ELEMENT-TYPE.ERROR.4 fail
+ARRAY-HAS-FILL-POINTER-P.ORDER.1 fail
+ARRAY-HAS-FILL-POINTER-P.ERROR.1 fail
+ARRAY-HAS-FILL-POINTER-P.ERROR.2 fail
+ARRAY-HAS-FILL-POINTER-P.ERROR.3 fail
+ARRAY-HAS-FILL-POINTER-P.ERROR.4 fail
+ARRAY-IN-BOUNDS-P.1 fail
+ARRAY-IN-BOUNDS-P.2 fail
+ARRAY-IN-BOUNDS-P.3 fail
+ARRAY-IN-BOUNDS-P.5 fail
+ARRAY-IN-BOUNDS-P.6 fail
+ARRAY-IN-BOUNDS-P.7 fail
+ARRAY-IN-BOUNDS-P.11 fail
+ARRAY-IN-BOUNDS-P.12 fail
+ARRAY-IN-BOUNDS-P.13 fail
+ARRAY-IN-BOUNDS-P.14 fail
+ARRAY-IN-BOUNDS-P.15 fail
+ARRAY-IN-BOUNDS-P.16 fail
+ARRAY-IN-BOUNDS-P.17 fail
+ARRAY-IN-BOUNDS-P.18 fail
+ARRAY-IN-BOUNDS-P.19 fail
+ARRAY-IN-BOUNDS-P.20 fail
+ARRAY-IN-BOUNDS-P.21 fail
+ARRAY-IN-BOUNDS-P.22 fail
+ARRAY-IN-BOUNDS-P.23 fail
+ARRAY-IN-BOUNDS-P.24 fail
+ARRAY-IN-BOUNDS-P.25 fail
+ARRAY-IN-BOUNDS-P.ORDER.1 fail
+ARRAY-IN-BOUNDS-P.ERROR.1 fail
+ARRAY-DIMENSION-LIMIT.1 fail
+ARRAY-DIMENSION-LIMIT.2 fail
+ARRAY-TOTAL-SIZE-LIMIT.1 fail
+ARRAY-TOTAL-SIZE-LIMIT.2 fail
+ARRAY-RANK-LIMIT.1 fail
+ARRAY-RANK-LIMIT.2 fail
+ARRAY-RANK.2 fail
+ARRAY-RANK.3 fail
+ARRAY-RANK.ORDER.1 fail
+ARRAY-RANK.ERROR.1 fail
+ARRAY-RANK.ERROR.2 fail
+ARRAY-RANK.ERROR.3 fail
+ARRAY-RANK.ERROR.4 fail
+ARRAY-RANK.ERROR.5 fail
+ARRAY-ROW-MAJOR-INDEX.2 fail
+ARRAY-ROW-MAJOR-INDEX.3 fail
+ARRAY-ROW-MAJOR-INDEX.4 fail
+ARRAY-ROW-MAJOR-INDEX.5 fail
+ARRAY-ROW-MAJOR-INDEX.ORDER.1 fail
+ARRAY-ROW-MAJOR-INDEX.ERROR.1 fail
+ARRAY-TOTAL-SIZE.ERROR.1 fail
+ARRAY-TOTAL-SIZE.ERROR.2 fail
+ARRAY-TOTAL-SIZE.ERROR.3 fail
+ARRAY-TOTAL-SIZE.ERROR.4 stopped
+ARRAY-TOTAL-SIZE.ERROR.5 stopped
+ARRAYP.6 fail
+ARRAYP.ERROR.1 fail
+ARRAYP.ERROR.2 fail
+FILL-POINTER.1 fail
+FILL-POINTER.2 fail
+FILL-POINTER.3 fail
+FILL-POINTER.ORDER.1 fail
+FILL-POINTER.ORDER.2 fail
+FILL-POINTER.ERROR.1 fail
+FILL-POINTER.ERROR.2 fail
+FILL-POINTER.ERROR.3 fail
+FILL-POINTER.ERROR.6 fail
+ROW-MAJOR-AREF.1 fail
+ROW-MAJOR-AREF.5 fail
+ROW-MAJOR-AREF.7 fail
+ROW-MAJOR-AREF.8 fail
+ROW-MAJOR-AREF.10 fail
+ROW-MAJOR-AREF.ORDER.1 fail
+ROW-MAJOR-AREF.ORDER.2 fail
+ROW-MAJOR-AREF.ERROR.1 fail
+SIMPLE-VECTOR-P.1 fail
+SIMPLE-VECTOR-P.9 fail
+SIMPLE-VECTOR-P.12 fail
+SIMPLE-VECTOR-P.ERROR.1 fail
+SIMPLE-VECTOR-P.ERROR.2 fail
+SVREF.2 fail
+SVREF.ORDER.2 fail
+SVREF.ERROR.1 fail
+SVREF.ERROR.2 fail
+SVREF.ERROR.3 fail
+SVREF.ERROR.4 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.1 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.2 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.4 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.5 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.6 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.NIL.1 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.ERROR.1 fail
+UPGRADED-ARRAY-ELEMENT-TYPE.ERROR.2 fail
+VECTOR.TYPE.13 fail
+VECTOR.TYPE.17 fail
+VECTOR.TYPE.18 fail
+VECTOR.TYPE.20 fail
+VECTOR.TYPE.21 fail
+VECTOR.TYPE.24 fail
+VECTOR.TYPE.25 fail
+VECTOR.TYPE.27 fail
+VECTOR.TYPE.28 fail
+VECTOR.TYPE.29 fail
+VECTOR.TYPE.30 fail
+VECTOR.TYPE.33 fail
+VECTOR.TYPE.34 fail
+VECTOR.TYPE.39 fail
+VECTOR.TYPE.40 fail
+VECTOR-AS-CLASS.2 fail
+VECTOR-AS-CLASS.3 fail
+VECTOR-AS-CLASS.4 fail
+VECTOR-AS-CLASS.5 fail
+VECTOR-AS-CLASS.10 fail
+VECTOR-AS-CLASS.11 fail
+VECTOR-AS-CLASS.12 fail
+VECTOR-AS-CLASS.13 fail
+VECTOR-AS-CLASS.14 fail
+VECTOR-AS-CLASS.15 fail
+VECTOR-AS-CLASS.16 fail
+VECTOR-AS-CLASS.17 fail
+VECTOR-AS-CLASS.18 fail
+VECTOR.1 fail
+VECTOR.2 fail
+VECTOR.3 fail
+VECTOR.ORDER.1 fail
+VECTOR-POP.1 fail
+VECTOR-POP.ERROR.1 fail
+VECTOR-POP.ERROR.2 fail
+VECTOR-POP.ERROR.3 fail
+VECTOR-POP.ERROR.4 fail
+VECTOR-PUSH.1 fail
+VECTOR-PUSH.2 fail
+VECTOR-PUSH.3 fail
+VECTOR-PUSH.4 fail
+VECTOR-PUSH.5 fail
+VECTOR-PUSH.6 fail
+VECTOR-PUSH.9 fail
+VECTOR-PUSH.10 fail
+VECTOR-PUSH.11 fail
+VECTOR-PUSH.12 fail
+VECTOR-PUSH.13 fail
+VECTOR-PUSH.14 fail
+VECTOR-PUSH.15 fail
+VECTOR-PUSH.16 fail
+VECTOR-PUSH.17 fail
+VECTOR-PUSH.18 fail
+VECTOR-PUSH.19 fail
+VECTOR-PUSH.20 fail
+VECTOR-PUSH.ERROR.14 fail
+VECTOR-PUSH.ERROR.15 fail
+VECTOR-PUSH.ERROR.16 fail
+VECTOR-PUSH-EXTEND.1 fail
+VECTOR-PUSH-EXTEND.2 fail
+VECTOR-PUSH-EXTEND.3 fail
+VECTOR-PUSH-EXTEND.4 fail
+VECTOR-PUSH-EXTEND.5 fail
+VECTOR-PUSH-EXTEND.6 fail
+VECTOR-PUSH-EXTEND.9 fail
+VECTOR-PUSH-EXTEND.10 fail
+VECTOR-PUSH-EXTEND.11 fail
+VECTOR-PUSH-EXTEND.12 fail
+VECTOR-PUSH-EXTEND.13 fail
+VECTOR-PUSH-EXTEND.14 fail
+VECTOR-PUSH-EXTEND.15 fail
+VECTOR-PUSH-EXTEND.16 fail
+VECTOR-PUSH-EXTEND.17 fail
+VECTOR-PUSH-EXTEND.18 fail
+VECTOR-PUSH-EXTEND.19 fail
+VECTOR-PUSH-EXTEND.20 fail
+VECTOR-PUSH-EXTEND.21 fail
+VECTOR-PUSH-EXTEND.22 fail
+VECTOR-PUSH-EXTEND.23 fail
+VECTOR-PUSH-EXTEND.24 fail
+VECTOR-PUSH-EXTEND.25 fail
+VECTOR-PUSH-EXTEND.26 fail
+VECTOR-PUSH-EXTEND.27 fail
+VECTOR-PUSH-EXTEND.28 fail
+VECTOR-PUSH-EXTEND.29 fail
+VECTOR-PUSH-EXTEND.30 fail
+VECTOR-PUSH-EXTEND.ERROR.14 fail
+VECTOR-PUSH-EXTEND.ERROR.15 fail
+VECTOR-PUSH-EXTEND.ERROR.16 fail
+VECTORP.ERROR.1 fail
+VECTORP.ERROR.2 fail
+BIT.4 fail
+BIT.5 fail
+BIT.6 fail
+BIT.7 fail
+BIT.8 fail
+BIT.ERROR.1 fail
+SBIT.4 fail
+SBIT.5 fail
+SBIT.6 fail
+SBIT.ERROR.1 fail
+BIT-AND.RANDOM.1 fail
+BIT-AND.ERROR.1 fail
+BIT-ANDC1.RANDOM.1 fail
+BIT-ANDC1.ERROR.1 fail
+BIT-ANDC2.RANDOM.1 fail
+BIT-ANDC2.ERROR.1 fail
+BIT-EQV.RANDOM.1 fail
+BIT-EQV.ERROR.1 fail
+BIT-IOR.RANDOM.1 fail
+BIT-IOR.ERROR.1 fail
+BIT-NAND.RANDOM.1 fail
+BIT-NAND.ERROR.1 fail
+BIT-NOR.RANDOM.1 fail
+BIT-NOR.ERROR.1 fail
+BIT-ORC1.RANDOM.1 fail
+BIT-ORC1.ERROR.1 fail
+BIT-ORC2.RANDOM.1 fail
+BIT-ORC2.ERROR.1 fail
+BIT-XOR.RANDOM.1 fail
+BIT-XOR.ERROR.1 fail
+BIT-NOT.ERROR.1 fail
+BIT-VECTOR-P.4 fail
+BIT-VECTOR-P.5 fail
+BIT-VECTOR-P.6 fail
+BIT-VECTOR-P.7 fail
+BIT-VECTOR-P.8 fail
+BIT-VECTOR-P.9 fail
+BIT-VECTOR-P.10 fail
+BIT-VECTOR-P.11 fail
+BIT-VECTOR-P.12 fail
+BIT-VECTOR-P.ORDER.2 fail
+BIT-VECTOR-P.ERROR.1 fail
+SIMPLE-BIT-VECTOR-P.4 fail
+SIMPLE-BIT-VECTOR-P.5 fail
+SIMPLE-BIT-VECTOR-P.6 fail
+SIMPLE-BIT-VECTOR-P.7 fail
+SIMPLE-BIT-VECTOR-P.8 fail
+SIMPLE-BIT-VECTOR-P.9 fail
+SIMPLE-BIT-VECTOR-P.10 fail
+SIMPLE-BIT-VECTOR-P.11 fail
+SIMPLE-BIT-VECTOR-P.12 fail
+SIMPLE-BIT-VECTOR-P.ERROR.1 fail
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-as-class.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-as-class.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-as-class.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/simple-array-t.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/make-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unexpected close parenthesis NIL
+not-loaded arrays/adjust-array.lsp :READ-ERROR Arrays of rank other than 1 are not supported: (2 3)
+not-loaded arrays/adjust-array.lsp :READ-ERROR Arrays of rank other than 1 are not supported: (6 8)
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR The value NIL is not of type NUMBER.
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/adjust-array.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-dimension.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-dimension.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-dimension.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-dimensions.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-dimensions.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-dimensions.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-dimensions.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-has-fill-pointer-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-has-fill-pointer-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-has-fill-pointer-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-has-fill-pointer-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-has-fill-pointer-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-in-bounds-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-in-bounds-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-in-bounds-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-in-bounds-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-rank.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-row-major-index.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-total-size.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/array-total-size.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/array-total-size.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/arrayp.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/arrayp.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/arrayp.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/fill-pointer.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/fill-pointer.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/fill-pointer.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/row-major-aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/row-major-aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/row-major-aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/row-major-aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/row-major-aref.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/vector.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/vector-push.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector-push.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector-push.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector-push.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector-push-extend.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector-push-extend.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector-push-extend.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vector-push-extend.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vectorp.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/vectorp.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/vectorp.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/vectorp.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/sbit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/sbit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/sbit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/sbit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/sbit.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-and.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-andc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-eqv.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-ior.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nand.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-nor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc1.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-orc2.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-xor.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\A
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-not.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+not-loaded arrays/simple-bit-vector-p.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
