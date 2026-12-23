@@ -172,6 +172,7 @@ Bignums, ratios, complex numbers and generic arithmetic are defined in EigenLisp
 | Primitive | Description |
 |---|---|
 | `%call`, `%tail-call` | calls a function with the arguments on the object stack (section 5.2) |
+| `%symbol-function` | the function of a symbol; when the symbol has none, traps with the symbol as its object, so that an undefined function is reported by its name (see the note below) |
 | `%apply` | calls a function with arguments spread from a list |
 | `%return` | returns values (section 5.3) |
 | `%argument-count`, `%parse-optional`, `%parse-rest`, `%parse-keys` | parsing of lambda lists by the callee |
@@ -182,6 +183,15 @@ Bignums, ratios, complex numbers and generic arithmetic are defined in EigenLisp
 | `%push-exit-frame`, `%pop-exit-frame` | establish and disestablish an exit point |
 | `%push-cleanup-frame`, `%pop-cleanup-frame` | establish and disestablish an `unwind-protect` cleanup |
 | `%unwind-to` | transfer control to an exit point, unwinding as in section 6 |
+
+**Note on `%symbol-function` (adopted 2026-12-23).** Core reads every global function through `%symbol-function`, which tests the function slot of the symbol on each read; a symbol without a function holds `nil` there. The alternative, rejected, was a stub in the function slot of every symbol without a function, which traps with its symbol when called, as SBCL's undefined-function trampoline does. The stub needs a closure for each such symbol, and `fboundp`, `fmakunbound` and the saving of images would each have to recognize it.
+
+The effects on portability, to be checked on each target as it is brought up (section 9, question 8):
+
+1. The instruction needs only a load, a test of the low tag and a conditional trap, which every target of plan 2.9 provides.
+2. It costs a test and a branch on every call of a global function. A target on which calls through a stub would be cheaper keeps the cost, unless the compiler calls such functions in another way.
+3. It assumes that a symbol without a function is distinguishable by the value of its function slot. On the WebAssembly target with garbage-collected types (section 9, question 6), the slot would be a nullable reference, and the test a test for null.
+4. The read of the slot is one load of a word, which is atomic on the 64-bit and 32-bit targets alike; threads (section 7.6) add no requirement.
 
 ### 7.5 Memory Management
 
@@ -294,3 +304,4 @@ The format of the proof of concept is documented in the VLM description of the [
 5. A comparison of the proposed primitives with the Lisp Machine macroinstruction sets, required before this draft is accepted (see [Insufficient Depth](../research/README.md#insufficient-depth)).
 6. The representation of the heap on the WebAssembly target: in linear memory, as in this document, or with WebAssembly's garbage-collected types (Phase 0, item 8).
 7. The garbage collector, and the write barrier it requires (Phase 2).
+8. Whether `%symbol-function` (section 7.4) is suitable on every target, or whether a target needs calls through a stub instead.
