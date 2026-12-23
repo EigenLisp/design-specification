@@ -91,3 +91,11 @@ Decided 2026-12-22, when the proof-of-concept pass succeeded. Phases 1 to 3 are 
 4. **Metamachine.** When Core is complete, the EigenLisp Metamachine is loaded into Core and generates the VLM kernel of every target architecture, each from a description of the target. Core assembles and links each kernel by launching the host's assembler and linker. The kernel for x86-64 Linux generated on Core must be identical to the one generated on SBCL.
 5. **Optimization.** Optimization passes are added to the compiler after Core is complete, as profiling of the implementation shows where they are needed.
 6. **Defects.** Defects found in any of the three components along the way are corrected in the component's own repository.
+
+## 2.10 Random Numbers
+
+Decided 2026-12-23. The standard requires of `random` only an approximately uniform choice of a number below its limit, of the limit's type ([CLHS, RANDOM](https://www.lispworks.com/documentation/HyperSpec/Body/f_random.htm)), and of a random state that it can be printed and read back by the same implementation ([CLHS, RANDOM-STATE](https://www.lispworks.com/documentation/HyperSpec/Body/t_rnd_st.htm)). Within those requirements, Core follows the preferences of scientific computing: speed and strong statistical quality, not cryptographic strength.
+
+1. **Generator.** The generator of `random` is xoshiro256++, the default generator of Julia, with a state of four 64-bit words, seeded through SplitMix64.
+2. **Seeding.** `(make-random-state t)` seeds a state from the entropy of the operating system, through a primitive of the VLM (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 7.8). The initial `*random-state*` is seeded from a fixed value, so that a fresh Core gives the same sequence.
+3. **Printing.** A random state prints as `#S(random-state :state #(w0 w1 w2 w3))` and is read back by `#S`.
