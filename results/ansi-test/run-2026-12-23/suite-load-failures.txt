@@ -1,0 +1,17 @@
+universe.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\C
+universe.lsp (DEFPARAMETER CL-TEST::*NUMBERS*) The variable *COMPLEXES* is unbound.
+universe.lsp (DEFPARAMETER CL-TEST::*STRINGS*) Unknown keyword argument: :DISPLACED-TO
+universe.lsp (DEFPARAMETER CL-TEST::*CL-TEST-SYMBOLS*) Undefined function: (SETF SUBSEQ)
+universe.lsp (DEFPARAMETER CL-TEST::*SYMBOLS*) The variable *CL-TEST-SYMBOLS* is unbound.
+universe.lsp (DEFPARAMETER CL-TEST::*ARRAY-DIMENSIONS*) The variable ARRAY-RANK-LIMIT is unbound.
+universe.lsp :READ-ERROR Reader error: unsupported dispatching macro character #\*
+universe.lsp (DEFPARAMETER CL-TEST::*READTABLES*) The variable *READTABLE* is unbound.
+universe.lsp (DEFPARAMETER CL-TEST::*METHODS*) The function NIL is undefined.
+universe.lsp (DEFPARAMETER CL-TEST::*RANDOM-STATES*) The function NIL is undefined.
+universe.lsp (DEFPARAMETER CL-TEST:*UNIVERSE*) The variable *SYMBOLS* is unbound.
+universe.lsp (DEFPARAMETER CL-TEST:*MINI-UNIVERSE*) The variable *SYMBOLS* is unbound.
+universe.lsp (DEFPARAMETER CL-TEST::*CLASSES*) The variable *UNIVERSE* is unbound.
+universe.lsp (DEFPARAMETER CL-TEST::*BUILT-IN-CLASSES*) The variable *CLASSES* is unbound.
+auxiliary/random-aux.lsp (DEFINE-METHOD-COMBINATION CL-TEST::RANDOMIZED) Illegal function call: ((METHOD-LIST POSITIVE-INTEGER-QUALIFIER-P))
+auxiliary/ansi-aux.lsp (DEFMETHOD CL-TEST::IS-SIMILAR*) No class named RANDOM-STATE
+auxiliary/ansi-aux.lsp (DEFMETHOD CL-TEST::IS-SIMILAR*) No class named PATHNAME
