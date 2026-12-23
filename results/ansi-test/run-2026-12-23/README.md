@@ -5,7 +5,7 @@ The first complete run of the test suite ansi-test on EigenLisp Core. It follows
 ## Versions
 
 - **ansi-test:** commit `941290a6151b1c0e5ede819739fe5f46d4b3d6b6` (2026-11-06).
-- **EigenLisp Core:** common-lisp-core at `8b964b8` for the sources of Core; the harness at `78a250d`, and at `b4908cb` for the chapter *conditions* (see Method, item 5).
+- **EigenLisp Core:** common-lisp-core at `8b964b8` for the sources of Core; the harness at `78a250d` for the chapters *symbols* to *reader*, and with the change of `b4908cb` (an `abort` restart for each test) for *printer* to *misc* and for the second run of *conditions* (see Method, item 5). The change can only let more tests run; no test that ran without it would behave differently.
 - **VLM:** virtual-lisp-machine at `5734170`; **Metamachine:** metamachine at `6fd3708`.
 - **Kernel:** x86-64 Linux, the seeded kernel of the VLM, with the image of Core.
 
