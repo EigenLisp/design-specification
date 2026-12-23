@@ -1,0 +1,30 @@
+MAKE-ARRAY.16 fail Actual value: NIL
+MAKE-ARRAY.22 fail Actual value: NIL
+MAKE-ARRAY.23 fail Actual value: NIL
+MAKE-ARRAY.28 fail Actual value: NIL
+MAKE-ARRAY.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MAKE-ARRAY.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MAKE-ARRAY.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MAKE-ARRAY.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:BAD)]
+MAKE-ARRAY.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+ADJUST-ARRAY.6 fail Actual value: #<TYPE-ERROR> [The value #(A B C D) is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value #(A B C D) is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.STRING.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.STRING.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BASEST.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BASEST.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BIT-VECTOR.6 fail Actual value: #<TYPE-ERROR> [The value #*0110 is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BIT-VECTOR.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value #*0001 is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+ADJUST-ARRAY.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:INITIAL-ELEMENT)]
+ADJUST-ARRAY.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+UPGRADED-ARRAY-ELEMENT-TYPE.6 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+UPGRADED-ARRAY-ELEMENT-TYPE.NIL.1 fail Actual value: (NIL T :A :B :|| :|a| :|1234| #:NIL #:T #:FOO #:|| |a| || ^@ |^@^@^@a^@^@^@^@^@^@| |^@^@^@^@a^@^@^@^@^@| |^@^@^@^@a^@^@b^@^@| COMMON-LISP-USER::FOO COMMON-LISP-USER::X CONS LAMBDA *PRINT-READABLY* PUSH 0 4611686018427387898 4611686018427387899 461168601
+VECTOR.3 fail Actual value: #<UNBOUND-VARIABLE> [The variable CALL-ARGUMENTS-LIMIT is unbound.]
+BIT-ANDC1.RANDOM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGANDC1 is undefined.]
+BIT-ANDC2.RANDOM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGANDC2 is undefined.]
+BIT-EQV.RANDOM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGEQV is undefined.]
+BIT-NAND.RANDOM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGNAND is undefined.]
+BIT-NOR.RANDOM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGNOR is undefined.]
+BIT-ORC1.RANDOM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGORC1 is undefined.]
+BIT-ORC2.RANDOM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGORC2 is undefined.]

@@ -1,0 +1,50 @@
+DIRECTORY.6 fail Actual values: NIL (#P"/home/claude/common-lisp-core/temp.dat" #P"/home/claude/common-lisp-core/file-that-was-renamed.txt" #P"/home/claude/common-lisp-core/foo.txt" #P"/home/claude/common-lisp-core/find-class-in-environment.fasl" #P"/home/c
+DIRECTORY.7 fail Actual value: (#P"/home/claude/common-lisp-core/temp.dat" #P"/home/claude/common-lisp-core/file-that-was-renamed.txt" #P"/home/claude/common-lisp-core/foo.txt" #P"/home/claude/common-lisp-core/find-class-in-environment.fasl" #P"/home/claude
+DIRECTORY.8 fail Actual value: 0
+PROBE-FILE.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.ERROR.3 fail Actual values: NIL NIL
+PROBE-FILE.ERROR.4 fail Actual values: NIL NIL
+ENSURE-DIRECTORIES-EXIST.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.7 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.8 fail Actual values: 2 NIL T T ""
+ENSURE-DIRECTORIES-EXIST.9 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: :WILD]
+TRUENAME.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function TRANSLATE-LOGICAL-PATHNAME is undefined.]
+TRUENAME.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.ERROR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+FILE-AUTHOR.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-AUTHOR.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-AUTHOR.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-AUTHOR.ERROR.3 fail Actual values: NIL NIL
+FILE-AUTHOR.ERROR.4 fail Actual values: NIL NIL
+FILE-WRITE-DATE.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-WRITE-DATE.4 fail Actual value: ((#P"/home/claude/common-lisp-core/temp.dat" 1798046189621562771 4007043688) (#P"/home/claude/common-lisp-core/file-that-was-renamed.txt" 1798045899057545499 4007043688) (#P"/home/claude/common-lisp-core/foo.txt" 1798046183657
+FILE-WRITE-DATE.ERROR.3 fail Actual values: NIL NIL
+FILE-WRITE-DATE.ERROR.4 fail Actual values: NIL NIL
+RENAME-FILE.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.5 fail Actual value: #<SIMPLE-ERROR> [The assertion (TYPEP (PATHNAME PN1) 'LOGICAL-PATHNAME) failed.]
+RENAME-FILE.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.7 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+DELETE-FILE.3 fail Actual value: #<SIMPLE-ERROR> [The assertion (TYPEP (PATHNAME PN) 'LOGICAL-PATHNAME) failed.]
+DELETE-FILE.4 fail Actual value: #<SIMPLE-ERROR> [The assertion (TYPEP (PATHNAME PN) 'LOGICAL-PATHNAME) failed.]
+FILE-ERROR.1 fail Actual value: NIL
+FILE-ERROR-PATHNAME.2 fail Actual values: T T NIL
+FILE-ERROR-PATHNAME.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+FILE-ERROR-PATHNAME.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-ERROR-PATHNAME.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-ERROR-PATHNAME.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Too few arguments to the generic function FILE-ERROR-PATHNAME]
