@@ -238,13 +238,13 @@ Streams are defined in EigenLisp Core over the file and socket primitives.
 | files | `open-file`, `close-file`, `read-octets`, `write-octets`, `file-seek`, `file-status` (kind, size, time of modification), `delete-file`, `rename-file` |
 | directories | `make-directory`, `remove-directory`, `open-directory`, `read-directory`, `close-directory`, `current-directory`, `change-directory` |
 | time | `clock` (real or monotonic, in nanoseconds), `sleep` |
-| environment | `process-argument-count`, `process-argument`, `environment-count`, `environment-entry`, `host-system`, and `halt` for the exit of the process |
+| environment | `process-argument-count`, `process-argument`, `environment-count`, `environment-entry`, `host-system`, `name-server`, and `halt` for the exit of the process |
 | processes | `make-pipe`, `spawn` (a program, its arguments and environment, and the descriptors of its standard streams), `wait-process` |
 | sockets | `socket-connect`, `socket-listen`, `socket-accept`, `socket-local-port` for TCP; `udp-socket`, `send-to` and `receive` for UDP |
 
 The layer for Windows calls functions of kernel32, shell32 and ws2_32, and converts strings between UTF-8 and UTF-16. Its descriptors are handles, except that 0, 1 and 2 stand for the standard streams of the process, and a socket is its handle plus one, which the low bit tells from a file. The identifier of a process is a handle of the process. A program that cannot be started is an error of `spawn` on Windows, where on Linux it is a child that exits with status 127.
 
-The resolution of host names is defined in EigenLisp Core: on Linux, from `/etc/hosts` and by queries over UDP to the name servers of `/etc/resolv.conf`. On Windows, only dotted addresses and `localhost` are resolved yet; the hosts file and the name servers of Windows are an open item.
+The resolution of host names is defined in EigenLisp Core: on Linux, from `/etc/hosts` and by queries over UDP to the name servers of `/etc/resolv.conf`. On Windows, from the hosts file in the directory of the system, and by queries to the first name server that `name-server` reports, which the layer for Windows reads with `GetNetworkParams`; the layer for Linux has none, and `name-server` fails there.
 
 ### 7.9 Code Installation
 
