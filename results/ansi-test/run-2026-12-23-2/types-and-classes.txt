@@ -1,0 +1,333 @@
+TYPES.3 fail Actual value: ((((SUBTYPEP 'BOOLEAN 'SYMBOL) :==> NIL NIL)) (((SUBTYPEP 'COMPILED-FUNCTION 'FUNCTION) :==> NIL NIL)) (((SUBTYPEP 'CLASS 'STANDARD-OBJECT) :==> NIL T)) (((SUBTYPEP 'METHOD 'STANDARD-OBJECT) :==> NIL T)) (((SUBTYPEP 'SHORT-FLO
+TYPES.6 fail Actual value: ((((SUBTYPEP 'NULL 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'SYMBOL 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'BOOLEAN 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'STANDARD-OBJECT 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'FUNCTION 'ATOM) :==> NIL NIL)) (((SU
+TYPES.8 fail Actual value: 13
+TYPES.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function TYPES.9-BODY is undefined.]
+TYPES.9A fail Actual value: NIL
+ALL-STANDARD-CLASSES-ARE-SUBTYPES-OF-STANDARD-OBJECT fail Actual value: (FLOATING-POINT-INEXACT UNDEFINED-FUNCTION WARNING STYLE-WARNING ARITHMETIC-ERROR SIMPLE-CONDITION SIMPLE-WARNING FILE-ERROR PARSE-ERROR SIMPLE-ERROR ERROR CELL-ERROR TYPE-ERROR PACKAGE-ERROR STREAM-ERROR CONTROL-ERROR PROGRAM
+ALL-STANDARD-CLASSES-ARE-SUBTYPES-OF-STANDARD-OBJECT.2 fail Actual value: (#<ARITHMETIC-ERROR> #<CELL-ERROR> #<CONDITION> #<CONTROL-ERROR> #<DIVISION-BY-ZERO> #<END-OF-FILE> #<ERROR> #<FILE-ERROR> #<FLOATING-POINT-INEXACT> #<FLOATING-POINT-INVALID-OPERATION> #<FLOATING-POINT-UNDERFLOW> #<FLOATING-PO
+ALL-STRUCTURE-CLASSES-ARE-SUBTYPES-OF-STRUCTURE-OBJECT fail Actual value: (STRUCTURE-OBJECT)
+ALL-STRUCTURE-CLASSES-ARE-SUBTYPES-OF-STRUCTURE-OBJECT.2 fail Actual value: (#S(FOO-STRUCTURE :X 1 :Y A :Z NIL) #S(FOO-STRUCTURE :X 1 :Y A :Z NIL) #S(BAR-STRUCTURE :X 1 :Y A :Z NIL))
+ALL-STANDARD-GENERIC-FUNCTIONS-ARE-INSTANCES-OF-THAT-CLASS fail Actual value: ((ADD-METHOD NIL) (ALLOCATE-INSTANCE #<FUNCTION>) (CHANGE-CLASS NIL) (CLASS-NAME #<FUNCTION>) (COMPUTE-APPLICABLE-METHODS NIL) (DESCRIBE-OBJECT NIL) (DOCUMENTATION NIL) (FIND-METHOD #<FUNCTION>) (FUNCTION-KEYWORDS NIL) (MAKE-I
+TYPE-ERROR-DATUM.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Too few arguments to the generic function TYPE-ERROR-DATUM]
+TYPE-ERROR-DATUM.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPE-ERROR-EXPECTED-TYPE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Too few arguments to the generic function TYPE-ERROR-EXPECTED-TYPE]
+TYPE-ERROR-EXPECTED-TYPE.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+UNIVERSE-ELEMENTS-IN-AT-MOST-ONE-DISJOINT-TYPE fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: RESTART]
+COERCE.3 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+COERCE.11 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+COERCE.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+COERCE.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+COERCE.ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+COERCE.ERROR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+COERCE.ERROR.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+COERCE.ERROR.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+COERCE.ERROR.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+SIMPLE-BASE-STRING-IS-SEQUENCE fail Actual values: NIL NIL
+SUBTYPE.ENV.1 fail Actual value: (NIL NIL)
+SUBTYPE.ENV.2 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPE.ENV.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPE.ENV.4 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPE.ENV.5 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPEP.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+SUBTYPEP.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+SUBTYPEP.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+KEYWORD-IS-SUBTYPE-OF-ATOM fail Actual values: NIL NIL
+RATIO-IS-SUBTYPE-OF-ATOM fail Actual values: NIL NIL
+EXTENDED-CHAR-IS-SUBTYPE-OF-ATOM fail Actual values: NIL NIL
+BASE-STRING-IS-NOT-SIMPLE-VECTOR fail Actual values: NIL NIL
+SIMPLE-STRING-IS-NOT-SIMPLE-VECTOR fail Actual values: NIL NIL
+SIMPLE-BASE-STRING-IS-NOT-SIMPLE-VECTOR fail Actual values: NIL NIL
+SIMPLE-BIT-VECTOR-IS-NOT-SIMPLE-VECTOR fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.1 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.2 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.3 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.3A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.3B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.3C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.4 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.4A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.4B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.4C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.5 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.5A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.5B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.5C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.6 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.6A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.6B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.6C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.7 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.7A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.7B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.7C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.8 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.8A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.8B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.8C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.9 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.9A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.9B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.9C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.10 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.10A fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.10B fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.10C fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.11 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.12 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.13 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.14 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.15 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.16 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.17 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.18 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.19 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.20 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.21 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.22 fail Actual values: NIL NIL
+SUBTYPEP.INTEGER.REAL.4 fail Actual value: ((INTEGER (REAL)) (INTEGER (REAL *)) (INTEGER (REAL * *)) ((INTEGER) REAL) ((INTEGER) (REAL)) ((INTEGER) (REAL *)) ((INTEGER) (REAL * *)) ((INTEGER *) REAL) ((INTEGER *) (REAL)) ((INTEGER *) (REAL *)) ((INTEGER *) (REAL * *)) (
+SUBTYPEP.INTEGER.REAL.5 fail Actual value: (((INTEGER 10) REAL) ((INTEGER 10) (REAL)) ((INTEGER 10) (REAL *)) ((INTEGER 10) (REAL * *)) ((INTEGER 10) (REAL 10.0d0)) ((INTEGER 10) (REAL 10.0d0 *)) ((INTEGER 10) (REAL 10)) ((INTEGER 10) (REAL 10 *)) ((INTEGER 10 *) REAL)
+SUBTYPEP.INTEGER.REAL.6 fail Actual value: (((INTEGER * 10) REAL) ((INTEGER * 10) (REAL)) ((INTEGER * 10) (REAL *)) ((INTEGER * 10) (REAL * *)) ((INTEGER * 10) (REAL * 10.0d0)) ((INTEGER * 10) (REAL * 10)) ((INTEGER * 10) (REAL * 1000000000000)) ((INTEGER * 5) REAL) ((
+SUBTYPEP.INTEGER.REAL.7 fail Actual value: (((INTEGER 0 10) REAL) ((INTEGER 0 10) (REAL)) ((INTEGER 0 10) (REAL *)) ((INTEGER 0 10) (REAL * *)) ((INTEGER 0 10) (REAL * 10)) ((INTEGER 0 10) (REAL * 1000000000000)) ((INTEGER 0 10) (REAL -10)) ((INTEGER 0 10) (REAL -10.0d
+SUBTYPEP.INTEGER.RATIONAL.4 fail Actual value: ((INTEGER (RATIONAL)) (INTEGER (RATIONAL *)) (INTEGER (RATIONAL * *)) ((INTEGER) RATIONAL) ((INTEGER) (RATIONAL)) ((INTEGER) (RATIONAL *)) ((INTEGER) (RATIONAL * *)) ((INTEGER *) RATIONAL) ((INTEGER *) (RATIONAL)) ((INTEGER *)
+SUBTYPEP.INTEGER.RATIONAL.5 fail Actual value: (((INTEGER 10) RATIONAL) ((INTEGER 10) (RATIONAL)) ((INTEGER 10) (RATIONAL *)) ((INTEGER 10) (RATIONAL * *)) ((INTEGER 10) (RATIONAL 19/2)) ((INTEGER 10) (RATIONAL 19/2 *)) ((INTEGER 10) (RATIONAL 10)) ((INTEGER 10) (RATIONAL 1
+SUBTYPEP.INTEGER.RATIONAL.6 fail Actual value: (((INTEGER * 10) RATIONAL) ((INTEGER * 10) (RATIONAL)) ((INTEGER * 10) (RATIONAL *)) ((INTEGER * 10) (RATIONAL * *)) ((INTEGER * 10) (RATIONAL * 21/2)) ((INTEGER * 10) (RATIONAL * 10)) ((INTEGER * 10) (RATIONAL * 1000000000000
+SUBTYPEP.INTEGER.RATIONAL.7 fail Actual value: (((INTEGER 0 10) RATIONAL) ((INTEGER 0 10) (RATIONAL)) ((INTEGER 0 10) (RATIONAL *)) ((INTEGER 0 10) (RATIONAL * *)) ((INTEGER 0 10) (RATIONAL * 10)) ((INTEGER 0 10) (RATIONAL * 1000000000000)) ((INTEGER 0 10) (RATIONAL -1)) (
+SUBTYPEP.FLOAT.1 fail Actual value: (((SUBTYPEP 'LONG-FLOAT 'FLOAT) :==> NIL NIL) ((SUBTYPEP 'SHORT-FLOAT 'FLOAT) :==> NIL NIL) ((SUBTYPEP 'SINGLE-FLOAT 'FLOAT) :==> NIL NIL))
+SUBTYPEP.FLOAT.8 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.9 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.10 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.11 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.12 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.13 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.14 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.15 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.16 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.17 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.18 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.19 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.20 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.21 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.22 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.23 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.3 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.4 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.5 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.6 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.7 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.8 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.9 fail Actual values: NIL NIL
+SUBTYPEP.SHORT-FLOAT.ZERO.10 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.3 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.4 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.5 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.6 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.7 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.8 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.9 fail Actual values: NIL NIL
+SUBTYPEP.FLOAT.ZERO.10 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.3 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.4 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.5 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.6 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.7 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.8 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.9 fail Actual values: NIL NIL
+SUBTYPEP.SINGLE-FLOAT.ZERO.10 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.3 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.4 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.5 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.6 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.7 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.8 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.9 fail Actual values: NIL NIL
+SUBTYPEP.LONG-FLOAT.ZERO.10 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.3 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.4 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.5 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.6 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.7 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.8 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.9 fail Actual values: NIL NIL
+SUBTYPEP.DOUBLE-FLOAT.ZERO.10 fail Actual values: NIL NIL
+SUBTYPEP.RATIONAL.1 fail Actual value: (((RATIONAL 10) RATIONAL) ((RATIONAL 10) (RATIONAL)) ((RATIONAL 10) (RATIONAL *)) ((RATIONAL 10) (RATIONAL * *)) ((RATIONAL 10) (RATIONAL 10 *)) ((RATIONAL 10) (RATIONAL 0)) ((RATIONAL 10) (RATIONAL 0 *)) ((RATIONAL 10) (RATIO
+SUBTYPEP.RATIONAL.2 fail Actual value: (((RATIONAL * 10) RATIONAL) ((RATIONAL * 10) (RATIONAL)) ((RATIONAL * 10) (RATIONAL *)) ((RATIONAL * 10) (RATIONAL * *)) ((RATIONAL * 10) (RATIONAL * 21/2)) ((RATIONAL * 10) (RATIONAL * 1000000000000000)) ((RATIONAL * 10) REAL
+SUBTYPEP.RATIONAL.3 fail Actual value: (((RATIONAL 10) (RATIONAL 11)) ((RATIONAL 10) (RATIONAL 11 *)) ((RATIONAL 10) (RATIONAL (10))) ((RATIONAL 10) (RATIONAL (10) *)) ((RATIONAL 10) (INTEGER 10)) ((RATIONAL 10) (INTEGER 10 *)) ((RATIONAL 10) (REAL 11)) ((RATIONAL 1
+SUBTYPEP.RATIONAL.4 fail Actual value: (((RATIONAL * 10) (RATIONAL * 9)) ((RATIONAL * 10) (RATIONAL * (10))) ((RATIONAL * 10) (INTEGER * 10)) ((RATIONAL * 10) (REAL * 9)) ((RATIONAL * 10) (REAL * (10))) ((RATIONAL 0 10) (RATIONAL * 9)) ((RATIONAL 0 10) (RATIONAL * (
+SUBTYPEP.REAL.1 fail Actual value: (((REAL 10) REAL) ((REAL 10) (REAL)) ((REAL 10) (REAL *)) ((REAL 10) (REAL * *)) ((REAL 10) (REAL 10 *)) ((REAL 10) (REAL 0)) ((REAL 10) (REAL 0 *)) ((REAL 10) (REAL 19/2)) ((REAL 10) (REAL 19/2 *)) ((REAL 10) (REAL 9.5d0)) ((
+SUBTYPEP.REAL.2 fail Actual value: (((REAL * 10) REAL) ((REAL * 10) (REAL)) ((REAL * 10) (REAL *)) ((REAL * 10) (REAL * *)) ((REAL * 10) (REAL * 21/2)) ((REAL * 10) (REAL * 10.5d0)) ((REAL * 10) (REAL * 1000000000000000)) ((REAL 0 10) REAL) ((REAL 0 10) (REAL))
+SUBTYPEP.REAL.3 fail Actual value: (((REAL 10) (REAL 11)) ((REAL 10) (REAL 11 *)) ((REAL 10) (REAL (10))) ((REAL 10) (REAL (10) *)) ((REAL 10) (INTEGER 10)) ((REAL 10) (INTEGER 10 *)) ((REAL 10) (REAL 11)) ((REAL 10) (REAL (10))) ((REAL 10) (REAL 11 *)) ((REAL 1
+SUBTYPEP.REAL.4 fail Actual value: (((REAL * 10) (REAL * 9)) ((REAL * 10) (REAL * (10))) ((REAL * 10) (INTEGER * 10)) ((REAL * 10) (REAL * 9)) ((REAL * 10) (REAL * (10))) ((REAL 0 10) (REAL * 9)) ((REAL 0 10) (REAL * (10))) ((REAL 0 10) (INTEGER * 10)) ((REAL 0
+SUBTYPEP.CONS.1 fail Actual value: ((CONS (CONS)) (CONS (CONS *)) (CONS (CONS * *)) (CONS (CONS T)) (CONS (CONS T T)) (CONS (CONS T *)) (CONS (CONS * T)) ((CONS) CONS) ((CONS) (CONS *)) ((CONS) (CONS * *)) ((CONS) (CONS T)) ((CONS) (CONS T T)) ((CONS) (CONS T *
+SUBTYPEP.CONS.2 fail Actual value: ((CONS NIL) (CONS NIL *) (CONS NIL T) (CONS * NIL) (CONS T NIL) (CONS NIL NIL))
+SUBTYPEP.CONS.35 fail Actual values: NIL NIL
+SUBTYPEP.CONS.36 fail Actual values: NIL NIL
+SUBTYPEP.CONS.37 fail Actual values: NIL NIL
+SUBTYPEP.MEMBER.17 fail Actual value: "T1 is subtype of T2"
+SUBTYPEP.MEMBER.18 fail Actual value: "T1 is subtype of T2"
+SUBTYPEP.EQL.1 fail Actual value: "T1 is subtype of T2"
+SUBTYPEP.EQL.2 fail Actual value: "T1 is subtype of T2"
+SUBTYPEP.ARRAY.1 fail Actual value: ((#<CLASS> ARRAY) (#<CLASS> (ARRAY)) (#<CLASS> (ARRAY *)) (#<CLASS> (ARRAY * *)) (ARRAY #<CLASS>) (ARRAY (ARRAY)) (ARRAY (ARRAY *)) (ARRAY (ARRAY * *)) ((ARRAY) #<CLASS>) ((ARRAY) ARRAY) ((ARRAY) (ARRAY *)) ((ARRAY) (ARRAY * *
+SUBTYPEP.ARRAY.2 fail Actual value: NIL
+SUBTYPEP.ARRAY.3 fail Actual value: ((ARRAY * 0) (ARRAY * 1) (ARRAY * 2) (ARRAY * 3) (ARRAY * 4) (ARRAY * 5) (ARRAY * 6) (ARRAY * 7) (ARRAY * 8) (ARRAY * 9) (ARRAY * 10) (ARRAY * 11) (ARRAY * 12) (ARRAY * 13) (ARRAY * 14) (ARRAY * 15))
+SUBTYPEP.ARRAY.4 fail Actual value: ((ARRAY T 0) (ARRAY T 1) (ARRAY T 2) (ARRAY T 3) (ARRAY T 4) (ARRAY T 5) (ARRAY T 6) (ARRAY T 7) (ARRAY T 8) (ARRAY T 9) (ARRAY T 10) (ARRAY T 11) (ARRAY T 12) (ARRAY T 13) (ARRAY T 14) (ARRAY T 15))
+SUBTYPEP.ARRAY.5 fail Actual value: ((ARRAY * 0) (ARRAY * 1) (ARRAY * 2) (ARRAY * 3) (ARRAY * 4) (ARRAY * 5) (ARRAY * 6) (ARRAY * 7) (ARRAY * 8) (ARRAY * 9) (ARRAY * 10) (ARRAY * 11) (ARRAY * 12) (ARRAY * 13) (ARRAY * 14) (ARRAY * 15) (ARRAY T 0) (ARRAY T 1) (AR
+SUBTYPEP.ARRAY.10 fail Actual values: NIL NIL
+SUBTYPEP.ARRAY.11 fail Actual values: NIL NIL
+SUBTYPEP.ARRAY.12 fail Actual values: NIL NIL
+SUBTYPEP.ARRAY.13 fail Actual values: NIL NIL
+STRING-IS-NOT-VECTOR-OF-CHARACTER.1 fail Actual values: NIL NIL
+VECTOR-OF-CHARACTER-IS-STRING.2 fail Actual values: NIL NIL
+STRING-IS-NOT-VECTOR-OF-CHARACTER.3 fail Actual values: NIL NIL
+VECTOR-OF-CHARACTER-IS-STRING.4 fail Actual values: NIL NIL
+STRING-IS-NOT-VECTOR-OF-CHARACTER.5 fail Actual values: NIL NIL
+VECTOR-OF-CHARACTER-IS-STRING.6 fail Actual values: NIL NIL
+BASE-STRING-IS-VECTOR-OF-BASE-CHAR.1 fail Actual values: NIL NIL
+BASE-STRING-IS-VECTOR-OF-BASE-CHAR.2 fail Actual values: NIL NIL
+BASE-STRING-IS-VECTOR-OF-BASE-CHAR.3 fail Actual values: NIL NIL
+BASE-STRING-IS-VECTOR-OF-BASE-CHAR.4 fail Actual values: NIL NIL
+BASE-STRING-IS-VECTOR-OF-BASE-CHAR.5 fail Actual values: NIL NIL
+BASE-STRING-IS-VECTOR-OF-BASE-CHAR.6 fail Actual values: NIL NIL
+SIMPLE-BASE-STRING-IS-SIMPLE-1D-ARRAY-OF-BASE-CHAR.1 fail Actual values: NIL NIL
+SIMPLE-BASE-STRING-IS-SIMPLE-1D-ARRAY-OF-BASE-CHAR.2 fail Actual values: NIL NIL
+SIMPLE-BASE-STRING-IS-SIMPLE-1D-ARRAY-OF-BASE-CHAR.3 fail Actual values: NIL NIL
+SIMPLE-BASE-STRING-IS-SIMPLE-1D-ARRAY-OF-BASE-CHAR.4 fail Actual values: NIL NIL
+SIMPLE-BASE-STRING-IS-SIMPLE-1D-ARRAY-OF-BASE-CHAR.5 fail Actual values: NIL NIL
+SIMPLE-BASE-STRING-IS-SIMPLE-1D-ARRAY-OF-BASE-CHAR.6 fail Actual values: NIL NIL
+SIMPLE-STRING-IS-NOT-SIMPLE-1D-ARRAY-OF-CHARACTER.1 fail Actual values: NIL NIL
+SIMPLE-1D-ARRAY-OF-CHARACTER-IS-SIMPLE-STRING.2 fail Actual values: NIL NIL
+SIMPLE-STRING-IS-NOT-SIMPLE-1D-ARRAY-OF-CHARACTER.3 fail Actual values: NIL NIL
+SIMPLE-1D-ARRAY-OF-CHARACTER-IS-SIMPLE-STRING.4 fail Actual values: NIL NIL
+SIMPLE-STRING-IS-NOT-SIMPLE-1D-ARRAY-OF-CHARACTER.5 fail Actual values: NIL NIL
+SIMPLE-1D-ARRAY-OF-CHARACTER-IS-SIMPLE-STRING.6 fail Actual values: NIL NIL
+VECTOR-IS-1D-ARRAY.1 fail Actual values: NIL NIL
+VECTOR-IS-1D-ARRAY.2 fail Actual values: NIL NIL
+VECTOR-IS-1D-ARRAY.3 fail Actual values: NIL NIL
+VECTOR-IS-1D-ARRAY.4 fail Actual values: NIL NIL
+VECTOR-IS-1D-ARRAY.5 fail Actual values: NIL NIL
+VECTOR-IS-1D-ARRAY.6 fail Actual values: NIL NIL
+SIMPLE-VECTOR-IS-SIMPLE-1D-ARRAY.1 fail Actual values: NIL NIL
+SIMPLE-VECTOR-IS-SIMPLE-1D-ARRAY.2 fail Actual values: NIL NIL
+SIMPLE-VECTOR-IS-SIMPLE-1D-ARRAY.3 fail Actual values: NIL NIL
+SIMPLE-VECTOR-IS-SIMPLE-1D-ARRAY.4 fail Actual values: NIL NIL
+SIMPLE-VECTOR-IS-SIMPLE-1D-ARRAY.5 fail Actual values: NIL NIL
+SIMPLE-VECTOR-IS-SIMPLE-1D-ARRAY.6 fail Actual values: NIL NIL
+SUBTYPEP-COMPLEX.3 fail Actual value: ((BIT (NIL NIL) (NIL NIL)) (UNSIGNED-BYTE (NIL NIL) (NIL NIL)) (SHORT-FLOAT (NIL NIL) (NIL NIL)) (SINGLE-FLOAT (NIL NIL) (NIL NIL)) (LONG-FLOAT (NIL NIL) (NIL NIL)))
+SUBTYPEP-COMPLEX.4 fail Actual value: (((UNSIGNED-BYTE 1) (NIL NIL) (NIL NIL)) ((UNSIGNED-BYTE 2) (NIL NIL) (NIL NIL)) ((UNSIGNED-BYTE 3) (NIL NIL) (NIL NIL)) ((UNSIGNED-BYTE 4) (NIL NIL) (NIL NIL)) ((UNSIGNED-BYTE 5) (NIL NIL) (NIL NIL)) ((UNSIGNED-BYTE 6) (NIL N
+SUBTYPEP-COMPLEX.5 fail Actual value: (((SIGNED-BYTE 1) (NIL NIL) (NIL NIL)) ((SIGNED-BYTE 2) (NIL NIL) (NIL NIL)) ((SIGNED-BYTE 3) (NIL NIL) (NIL NIL)) ((SIGNED-BYTE 4) (NIL NIL) (NIL NIL)) ((SIGNED-BYTE 5) (NIL NIL) (NIL NIL)) ((SIGNED-BYTE 6) (NIL NIL) (NIL NIL
+SUBTYPEP-COMPLEX.7 fail Actual value: ((COMPLEX (COMPLEX) (NIL NIL)) (COMPLEX (COMPLEX *) (NIL NIL)) ((COMPLEX) COMPLEX (NIL NIL)) ((COMPLEX) (COMPLEX *) (NIL NIL)) ((COMPLEX *) COMPLEX (NIL NIL)) ((COMPLEX *) (COMPLEX) (NIL NIL)))
+SUBTYPEP-COMPLEX.8 fail Actual value: ((:CASE1 BIT FIXNUM RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT BIGNUM RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT INTEGER RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT UNSIGNED-BYTE RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT RATIONAL RATI
+DEFTYPE.6 fail Actual value: NIL
+DEFTYPE.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function DOCUMENTATION is undefined.]
+DEFTYPE.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function DOCUMENTATION is undefined.]
+DEFTYPE.9 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFTYPE.10 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFTYPE.11 fail Actual value: #<UNBOUND-VARIABLE> [The variable FOO is unbound.]
+DEFTYPE.12 fail Actual value: #<UNBOUND-VARIABLE> [The variable FOO is unbound.]
+DEFTYPE.13 fail Actual value: #<UNBOUND-VARIABLE> [The variable ARGS is unbound.]
+DEFTYPE.15 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFTYPE.16 fail Actual values: T NIL NIL
+DEFTYPE.17 fail Actual values: T NIL NIL
+DEFTYPE.18 fail Actual values: T NIL NIL
+DEFTYPE.19 fail Actual values: T NIL NIL
+DEFTYPE.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+DEFTYPE.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+DEFTYPE.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+STANDARD-GENERIC-FUNCTION.1 fail Actual values: 2 2 3
+STANDARD-GENERIC-FUNCTION.2 fail Actual values: 2 2 3
+TYPE-OF.1 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: EXTENDED-CHAR]
+TYPE-OF.1-RELAXED fail Actual value: #<UNDEFINED-FUNCTION> [The function COMPLEMENT is undefined.]
+TYPE-OF.2 fail Actual value: (#0A NIL #(NIL NIL) #2A((NIL NIL) (NIL NIL)) #3A(((NIL NIL) (NIL NIL)) ((NIL NIL) (NIL NIL))) #4A((((NIL NIL) (NIL NIL)) ((NIL NIL) (NIL NIL))) (((NIL NIL) (NIL NIL)) ((NIL NIL) (NIL NIL)))) #5A(((((NIL NIL) (NIL NIL)) ((NIL N
+TYPE-OF.4 fail Actual value: (NIL T :A :B :|| :|a| :|1234| #:NIL #:T #:FOO #:|| |a| || ^@ |^@^@^@a^@^@^@^@^@^@| |^@^@^@^@a^@^@^@^@^@| |^@^@^@^@a^@^@b^@^@| COMMON-LISP-USER::FOO COMMON-LISP-USER::X CONS LAMBDA *PRINT-READABLY* PUSH 0 4611686018427387898 4611686018427387899 461168601
+TYPE-OF.5 fail Actual value: #<SIMPLE-ERROR> [No class named PRINT-NOT-READABLE]
+TYPE-OF.8 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+TYPE-OF.9 fail Actual value: NIL
+TYPE-OF.10 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+TYPE-OF.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPE-OF.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPEP.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPEP.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPEP.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPEP.ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPEP.ERROR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPEP.ERROR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-STANDARD-IO-SYNTAX is undefined.]
+TYPEP.ERROR.7 fail Actual values: NIL NIL
+TYPEP.ENV.2 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+TYPEP.ENV.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+TYPEP.9 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+TYPEP.10 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+TYPEP.11 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+TYPEP.12 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+TYPEP.16 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+TYPEP.17 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: #<CLASS>]
+ARITHMETIC-ERROR-CPL fail Actual value: NIL
+CELL-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+CONDITION-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+CONTROL-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+DIVISION-BY-ZERO-CPL fail Actual value: NIL
+END-OF-FILE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+FILE-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+FLOATING-POINT-INEXACT-CPL fail Actual value: NIL
+FLOATING-POINT-INVALID-OPERATION-CPL fail Actual value: NIL
+FLOATING-POINT-OVERFLOW-CPL fail Actual value: NIL
+FLOATING-POINT-UNDERFLOW-CPL fail Actual value: NIL
+PACKAGE-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+PARSE-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+PRINT-NOT-READABLE-CPL fail Actual value: #<SIMPLE-ERROR> [No class named PRINT-NOT-READABLE]
+PROGRAM-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+READER-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SERIOUS-CONDITION-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SIMPLE-CONDITION-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SIMPLE-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SIMPLE-TYPE-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SIMPLE-WARNING-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STORAGE-CONDITION-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STREAM-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STYLE-WARNING-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+TYPE-ERROR-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+UNBOUND-SLOT-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+UNBOUND-VARIABLE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+UNDEFINED-FUNCTION-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+WARNING-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+ARRAY-CPL fail Actual value: NIL
+BIT-VECTOR-CPL fail Actual value: NIL
+BROADCAST-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-BROADCAST-STREAM is undefined.]
+BUILT-IN-CLASS-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+CHARACTER-CPL.1 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+COMPLEX-CPL.1 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+COMPLEX-CPL.2 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+COMPLEX-CPL.3 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+CONCATENATED-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-CONCATENATED-STREAM is undefined.]
+CONS-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+ECHO-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-ECHO-STREAM is undefined.]
+FILE-STREAM-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+FLOAT-CPL.1 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+FLOAT-CPL.2 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+FLOAT-CPL.3 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+FLOAT-CPL.4 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+FUNCTION-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+HASH-TABLE-CPL.1 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+HASH-TABLE-CPL.2 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+HASH-TABLE-CPL.3 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+INTEGER-CPL.1 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+INTEGER-CPL.2 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+INTEGER-CPL.3 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+LIST-CPL.1 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+LIST-CPL.2 fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+NULL-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+PACKAGE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+PATHNAME-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+RANDOM-STATE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+RATIO-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+READTABLE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STANDARD-CLASS-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STANDARD-GENERIC-FUNCTION-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STANDARD-METHOD-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STRING-CPL.1 fail Actual value: NIL
+STRING-CPL.2 fail Actual value: NIL
+STRING-STREAM-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SYMBOL-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SYNONYM-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-SYNONYM-STREAM is undefined.]
+TWO-WAY-STREAM-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+VECTOR-CPL fail Actual value: NIL
+not-loaded auxiliary/types-aux.lsp (DEFUN CL-TEST::TYPES.9-BODY) The list does not match the lambda list: (((LIST T1 X T2) RESULT-LIST :TEST #'EQUAL) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))
