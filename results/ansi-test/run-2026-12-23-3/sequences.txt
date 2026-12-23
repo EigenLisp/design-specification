@@ -1,0 +1,198 @@
+COPY-SEQ.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+COPY-SEQ.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 10]
+FILL.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FILL.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FILL.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:START)]
+FILL.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:END)]
+FILL.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+FILL.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+ARRAY-FILL-9 fail Actual values: NIL #(NIL NIL NIL NIL NIL)
+ARRAY-FIXNUM-FILL-9 fail Actual values: NIL #(NIL NIL NIL NIL NIL)
+ARRAY-UNSIGNED-BYTE8-FILL-9 fail Actual values: NIL T (1 2 3 4 5)
+MAKE-SEQUENCE.49 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type #<CLASS>.]
+MAKE-SEQUENCE.50 fail Actual value: #<TYPE-ERROR> [The value (NIL NIL NIL) is not of type #<CLASS>.]
+MAKE-SEQUENCE.51 fail Actual value: #<TYPE-ERROR> [The value (1) is not of type #<CLASS>.]
+MAKE-SEQUENCE.52 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.53 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.54 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.55 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.56 fail Actual value: #<TYPE-ERROR> [The value (1) is not of type #<CLASS>.]
+MAKE-SEQUENCE.57 fail Actual value: #<TYPE-ERROR> [The value (X X X X) is not of type #<CLASS>.]
+MAKE-SEQUENCE.58 fail Actual value: #<TYPE-ERROR> [The value (X X X X) is not of type #<CLASS>.]
+MAKE-SEQUENCE.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MAKE-SEQUENCE.ERROR.11 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MAKE-SEQUENCE.ERROR.12 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:INITIAL-ELEMENT)]
+MAKE-SEQUENCE.ERROR.13 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 0]
+MAP.48 fail Actual value: #<TYPE-ERROR> [The value (1 2 3 4 5) is not of type (OR (VECTOR T 10) (VECTOR T 5)).]
+MAP.ERROR.3 fail Actual values: NIL (A B)
+MAP.ERROR.12 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+MAP.ERROR.13 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+MAP-INTO-ARRAY.8 fail Actual value: #(1 2 X)
+MAP-INTO-ARRAY.9 fail Actual value: NIL
+MAP-INTO-ARRAY.10 fail Actual value: NIL
+MAP-INTO-STRING.4 fail Actual values: 3 #\x "abc"
+MAP-INTO-STRING.5 fail Actual values: 3 "yyy"
+MAP-INTO-STRING.7 fail Actual values: 3 #\x "abc"
+MAP-INTO-STRING.8 fail Actual values: 3 "yyy"
+MAP-INTO-STRING.11 fail Actual values: 3 #\x #\x "abc"
+MAP-INTO-STRING.12 fail Actual values: 3 "abc"
+MAP-INTO.BIT-VECTOR.6 fail Actual value: #*1111
+MAP-INTO.BIT-VECTOR.8 fail Actual values: 4 #*1111
+MAP-INTO.BIT-VECTOR.9 fail Actual values: 4 #*1111
+MAP-INTO.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+MAP-INTO.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+REDUCE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+REDUCE.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:START)]
+REDUCE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REDUCE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REDUCE.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+REDUCE.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+COUNT-LIST.9 fail Actual value: 4
+COUNT-VECTOR.9 fail Actual value: 4
+COUNT-FILLED-VECTOR.9 fail Actual value: 4
+COUNT.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+COUNT.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 3]
+COUNT.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT-IF-LIST.12 fail Actual value: 2
+COUNT-IF-VECTOR.12 fail Actual value: 2
+COUNT-IF-NONSIMPLE-VECTOR.12 fail Actual value: 2
+COUNT-IF-BIT-VECTOR.12 fail Actual value: 7
+COUNT-IF-STRING.12 fail Actual value: 7
+COUNT-IF.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT-IF.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT-IF.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+COUNT-IF.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 3]
+COUNT-IF.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT-IF-NOT-LIST.12 fail Actual value: 2
+COUNT-IF-NOT-VECTOR.12 fail Actual value: 2
+COUNT-IF-NOT-NONSIMPLE-VECTOR.12 fail Actual value: 2
+COUNT-IF-NOT-BIT-VECTOR.12 fail Actual value: 7
+COUNT-IF-NOT-STRING.12 fail Actual value: 7
+COUNT-IF-NOT.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT-IF-NOT.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+COUNT-IF-NOT.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+COUNT-IF-NOT.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 3]
+COUNT-IF-NOT.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+REVERSE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+REVERSE.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+NREVERSE-VECTOR.5 fail Actual values: #(5 4 3 2 1) NIL
+NREVERSE-VECTOR.6 fail Actual values: #(5 4 3 2 1) NIL
+NREVERSE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+NREVERSE.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+SORT.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+SORT.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SORT.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SORT.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+SORT.ERROR.11 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+STABLE-SORT.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+STABLE-SORT.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+STABLE-SORT.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+STABLE-SORT.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+STABLE-SORT.ERROR.11 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+FIND.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FIND.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FIND.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+FIND.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+FIND-IF.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FIND-IF.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FIND-IF.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+FIND-IF.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+FIND-IF-NOT.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FIND-IF-NOT.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+FIND-IF-NOT.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+FIND-IF-NOT.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+POSITION.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+POSITION.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+POSITION.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+POSITION.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+POSITION-IF.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+POSITION-IF.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+POSITION-IF.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+POSITION-IF.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+POSITION-IF-NOT.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+POSITION-IF-NOT.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+POSITION-IF-NOT.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+POSITION-IF-NOT.ERROR.10 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+SEARCH.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+SEARCH.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SEARCH.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SEARCH.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+MISMATCH.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MISMATCH.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MISMATCH.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+MISMATCH.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+REPLACE.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:START)]
+REPLACE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REPLACE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REPLACE.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+SUBSTITUTE-LIST.21 fail Actual value: (1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-LIST.23 fail Actual value: (1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-VECTOR.21 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-VECTOR.23 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-STRING.21 fail Actual value: "123456789"
+SUBSTITUTE-STRING.23 fail Actual value: "123456789"
+SUBSTITUTE-BIT-VECTOR.24 fail Actual value: #*0111110101
+SUBSTITUTE-BIT-VECTOR.25 fail Actual value: #*0111110101
+SUBSTITUTE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SUBSTITUTE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SUBSTITUTE.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+SUBSTITUTE.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+SUBSTITUTE-IF.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SUBSTITUTE-IF.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SUBSTITUTE-IF.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+SUBSTITUTE-IF.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+SUBSTITUTE-IF-NOT.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SUBSTITUTE-IF-NOT.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+SUBSTITUTE-IF-NOT.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+SUBSTITUTE-IF-NOT.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+NSUBSTITUTE-LIST.21 fail Actual value: (1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-LIST.23 fail Actual value: (1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-VECTOR.21 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-VECTOR.23 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-STRING.21 fail Actual value: "123456789"
+NSUBSTITUTE-STRING.23 fail Actual value: "123456789"
+NSUBSTITUTE-BIT-VECTOR.24 fail Actual value: #*0111110101
+NSUBSTITUTE-BIT-VECTOR.25 fail Actual value: #*0111110101
+NSUBSTITUTE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+NSUBSTITUTE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+NSUBSTITUTE.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+NSUBSTITUTE.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+NSUBSTITUTE-IF.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+NSUBSTITUTE-IF.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+NSUBSTITUTE-IF.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+NSUBSTITUTE-IF.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+NSUBSTITUTE-IF-NOT.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+NSUBSTITUTE-IF-NOT.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+NSUBSTITUTE-IF-NOT.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+NSUBSTITUTE-IF-NOT.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+MERGE.ERROR.11 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MERGE.ERROR.12 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+MERGE.ERROR.13 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :BAD]
+MERGE.ERROR.14 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+REMOVE-RANDOM fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+REMOVE-IF-RANDOM fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+REMOVE-IF-NOT-RANDOM fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+DELETE-RANDOM fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+DELETE-IF-RANDOM fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+DELETE-IF-NOT-RANDOM fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+REMOVE.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+REMOVE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REMOVE.ERROR.4A fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: NIL]
+REMOVE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REMOVE.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+DELETE.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:KEY)]
+DELETE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+DELETE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+DELETE.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+RANDOM-REMOVE-DUPLICATES fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+RANDOM-DELETE-DUPLICATES fail Actual value: #<UNDEFINED-FUNCTION> [The function ROTATEF is undefined.]
+REMOVE-DUPLICATES.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:START)]
+REMOVE-DUPLICATES.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REMOVE-DUPLICATES.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+REMOVE-DUPLICATES.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]
+DELETE-DUPLICATES.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:START)]
+DELETE-DUPLICATES.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+DELETE-DUPLICATES.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: BAD]
+DELETE-DUPLICATES.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: 1]

@@ -1,0 +1,134 @@
+TYPES.3 fail Actual value: ((((SUBTYPEP 'COMPILED-FUNCTION 'FUNCTION) :==> NIL NIL)) (((SUBTYPEP 'CLASS 'STANDARD-OBJECT) :==> NIL T)) (((SUBTYPEP 'METHOD 'STANDARD-OBJECT) :==> NIL T)) (((SUBTYPEP 'NULL 'BOOLEAN) :==> NIL NIL)) (((SUBTYPEP 'PRINT-NOT-R
+TYPES.6 fail Actual value: ((((SUBTYPEP 'COMPILED-FUNCTION 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'METHOD-COMBINATION 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'CONDITION 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'SERIOUS-CONDITION 'ATOM) :==> NIL NIL)) (((SUBTYPEP 'ERROR '
+TYPES.8 fail Actual value: 2
+TYPES.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function TYPES.9-BODY is undefined.]
+TYPES.9A fail Actual value: NIL
+ALL-STANDARD-GENERIC-FUNCTIONS-ARE-INSTANCES-OF-THAT-CLASS fail Actual value: ((ADD-METHOD NIL) (ALLOCATE-INSTANCE #<FUNCTION>) (CHANGE-CLASS NIL) (CLASS-NAME #<FUNCTION>) (COMPUTE-APPLICABLE-METHODS NIL) (DESCRIBE-OBJECT NIL) (DOCUMENTATION NIL) (FIND-METHOD #<FUNCTION>) (FUNCTION-KEYWORDS NIL) (MAKE-I
+TYPE-ERROR-DATUM.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Too few arguments to the generic function TYPE-ERROR-DATUM]
+TYPE-ERROR-EXPECTED-TYPE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Too few arguments to the generic function TYPE-ERROR-EXPECTED-TYPE]
+UNIVERSE-ELEMENTS-IN-AT-MOST-ONE-DISJOINT-TYPE fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: RESTART]
+COERCE.11 fail Actual value: #<TYPE-ERROR> [The value (1 0) is not of type #<CLASS>.]
+SIMPLE-BASE-STRING-IS-SEQUENCE fail Actual values: NIL T
+SUBTYPE.ENV.2 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPE.ENV.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPE.ENV.4 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPE.ENV.5 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+SUBTYPEP.AND.2 fail Actual value: (((SUBTYPEP '(NOT T) '(NOT (AND))) :==> NIL T) ((SUBTYPEP '(NOT (AND)) '(NOT T)) :==> NIL T))
+SUBTYPEP.AND.4 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: RESTART]
+SUBTYPEP.OR.4 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: PRINT-NOT-READABLE]
+SUBTYPEP.RATIONAL.3 fail Actual value: (((RATIONAL 10) (INTEGER 10)) ((RATIONAL 10) (INTEGER 10 *)) ((RATIONAL 10 *) (INTEGER 10)) ((RATIONAL 10 *) (INTEGER 10 *)) ((RATIONAL 10 20) (INTEGER 10)) ((RATIONAL 10 20) (INTEGER 10 *)) ((RATIONAL 10 (21)) (INTEGER 10)) (
+SUBTYPEP.RATIONAL.4 fail Actual value: (((RATIONAL * 10) (INTEGER * 10)) ((RATIONAL 0 10) (INTEGER * 10)) ((RATIONAL (0) 10) (INTEGER * 10)) ((RATIONAL -1000000000000000 10) (INTEGER * 10)))
+SUBTYPEP.REAL.3 fail Actual value: (((REAL 10) (INTEGER 10)) ((REAL 10) (INTEGER 10 *)) ((REAL 10 *) (INTEGER 10)) ((REAL 10 *) (INTEGER 10 *)) ((REAL 10 20) (INTEGER 10)) ((REAL 10 20) (INTEGER 10 *)) ((REAL 10 (21)) (INTEGER 10)) ((REAL 10 (21)) (INTEGER 10 *
+SUBTYPEP.REAL.4 fail Actual value: (((REAL * 10) (INTEGER * 10)) ((REAL 0 10) (INTEGER * 10)) ((REAL (0) 10) (INTEGER * 10)) ((REAL -1000000000000000 10) (INTEGER * 10)))
+SUBTYPEP.REAL.25 fail Actual value: (((SUBTYPEP '(NOT (OR (NOT (REAL 0 10)) (NOT (REAL -100 -50)))) '(NOT T)) :==> NIL T))
+SUBTYPEP.CONS.1 fail Actual value: ((CONS (CONS)) (CONS (CONS *)) (CONS (CONS * *)) (CONS (CONS T)) (CONS (CONS T T)) (CONS (CONS T *)) (CONS (CONS * T)) ((CONS) (CONS *)) ((CONS) (CONS * *)) ((CONS) (CONS T *)) ((CONS) (CONS * T)) ((CONS *) (CONS * *)) ((CONS *
+SUBTYPEP.CONS.2 fail Actual value: ((CONS NIL) (CONS NIL *) (CONS NIL T) (CONS * NIL) (CONS T NIL) (CONS NIL NIL))
+SUBTYPEP.CONS.35 fail Actual values: NIL T
+SUBTYPEP.CONS.36 fail Actual values: NIL T
+SUBTYPEP.CONS.37 fail Actual values: NIL T
+SUBTYPEP.MEMBER.17 fail Actual value: "T1 is subtype of T2"
+SUBTYPEP.MEMBER.18 fail Actual value: "T1 is subtype of T2"
+SUBTYPEP.EQL.1 fail Actual value: "T1 is subtype of T2"
+SUBTYPEP.EQL.2 fail Actual value: "T1 is subtype of T2"
+STRING-IS-NOT-VECTOR-OF-CHARACTER.1 fail Actual value: T
+STRING-IS-NOT-VECTOR-OF-CHARACTER.3 fail Actual values: T T
+STRING-IS-NOT-VECTOR-OF-CHARACTER.5 fail Actual values: T T
+SIMPLE-STRING-IS-NOT-SIMPLE-1D-ARRAY-OF-CHARACTER.1 fail Actual values: T T
+SIMPLE-STRING-IS-NOT-SIMPLE-1D-ARRAY-OF-CHARACTER.3 fail Actual values: T T
+SIMPLE-STRING-IS-NOT-SIMPLE-1D-ARRAY-OF-CHARACTER.5 fail Actual values: T T
+SUBTYPEP-COMPLEX.3 fail Actual value: ((BIGNUM (NIL NIL) (NIL T)))
+SUBTYPEP-COMPLEX.7 fail Actual value: ((COMPLEX (COMPLEX) (NIL NIL)) (COMPLEX (COMPLEX *) (NIL NIL)) ((COMPLEX) (COMPLEX *) (NIL NIL)) ((COMPLEX *) (COMPLEX) (NIL NIL)))
+SUBTYPEP-COMPLEX.8 fail Actual value: ((:CASE1 BIT FIXNUM RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT BIGNUM RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT INTEGER RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT UNSIGNED-BYTE RATIONAL RATIONAL (NIL NIL)) (:CASE1 BIT RATIONAL RATI
+DEFTYPE.6 fail Actual value: NIL
+DEFTYPE.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function DOCUMENTATION is undefined.]
+DEFTYPE.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function DOCUMENTATION is undefined.]
+DEFTYPE.9 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFTYPE.10 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFTYPE.11 fail Actual value: #<UNBOUND-VARIABLE> [The variable FOO is unbound.]
+DEFTYPE.12 fail Actual value: #<UNBOUND-VARIABLE> [The variable FOO is unbound.]
+DEFTYPE.13 fail Actual value: #<UNBOUND-VARIABLE> [The variable ARGS is unbound.]
+DEFTYPE.15 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+STANDARD-GENERIC-FUNCTION.1 fail Actual values: 2 2 3
+STANDARD-GENERIC-FUNCTION.2 fail Actual values: 2 2 3
+TYPE-OF.1 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: METHOD-COMBINATION]
+TYPE-OF.1-RELAXED fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: METHOD-COMBINATION]
+TYPE-OF.2 fail Actual value: (#0A NIL #(NIL NIL) #2A((NIL NIL) (NIL NIL)) #3A(((NIL NIL) (NIL NIL)) ((NIL NIL) (NIL NIL))) #4A((((NIL NIL) (NIL NIL)) ((NIL NIL) (NIL NIL))) (((NIL NIL) (NIL NIL)) ((NIL NIL) (NIL NIL)))) #5A(((((NIL NIL) (NIL NIL)) ((NIL N
+TYPE-OF.5 fail Actual value: #<SIMPLE-ERROR> [No class named PRINT-NOT-READABLE]
+TYPE-OF.8 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+TYPE-OF.9 fail Actual value: NIL
+TYPE-OF.10 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+TYPEP.ERROR.7 fail Actual values: NIL NIL
+TYPEP.ENV.2 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+TYPEP.ENV.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+ARITHMETIC-ERROR-CPL fail Actual value: NIL
+CELL-ERROR-CPL fail Actual value: NIL
+CONDITION-CPL fail Actual value: NIL
+CONTROL-ERROR-CPL fail Actual value: NIL
+DIVISION-BY-ZERO-CPL fail Actual value: NIL
+END-OF-FILE-CPL fail Actual value: NIL
+ERROR-CPL fail Actual value: NIL
+FILE-ERROR-CPL fail Actual value: NIL
+FLOATING-POINT-INEXACT-CPL fail Actual value: NIL
+FLOATING-POINT-INVALID-OPERATION-CPL fail Actual value: NIL
+FLOATING-POINT-OVERFLOW-CPL fail Actual value: NIL
+FLOATING-POINT-UNDERFLOW-CPL fail Actual value: NIL
+PACKAGE-ERROR-CPL fail Actual value: NIL
+PARSE-ERROR-CPL fail Actual value: NIL
+PRINT-NOT-READABLE-CPL fail Actual value: #<SIMPLE-ERROR> [No class named PRINT-NOT-READABLE]
+PROGRAM-ERROR-CPL fail Actual value: NIL
+READER-ERROR-CPL fail Actual value: NIL
+SERIOUS-CONDITION-CPL fail Actual value: NIL
+SIMPLE-CONDITION-CPL fail Actual value: NIL
+SIMPLE-ERROR-CPL fail Actual value: NIL
+SIMPLE-TYPE-ERROR-CPL fail Actual value: NIL
+SIMPLE-WARNING-CPL fail Actual value: NIL
+STORAGE-CONDITION-CPL fail Actual value: NIL
+STREAM-ERROR-CPL fail Actual value: NIL
+STYLE-WARNING-CPL fail Actual value: NIL
+TYPE-ERROR-CPL fail Actual value: NIL
+UNBOUND-SLOT-CPL fail Actual value: NIL
+UNBOUND-VARIABLE-CPL fail Actual value: NIL
+UNDEFINED-FUNCTION-CPL fail Actual value: NIL
+WARNING-CPL fail Actual value: NIL
+ARRAY-CPL fail Actual value: NIL
+BIT-VECTOR-CPL fail Actual value: NIL
+BROADCAST-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-BROADCAST-STREAM is undefined.]
+BUILT-IN-CLASS-CPL fail Actual value: NIL
+CHARACTER-CPL.1 fail Actual value: NIL
+COMPLEX-CPL.1 fail Actual value: NIL
+COMPLEX-CPL.2 fail Actual value: NIL
+COMPLEX-CPL.3 fail Actual value: NIL
+CONCATENATED-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-CONCATENATED-STREAM is undefined.]
+CONS-CPL fail Actual value: NIL
+ECHO-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-ECHO-STREAM is undefined.]
+FILE-STREAM-CPL fail Actual value: NIL
+FLOAT-CPL.1 fail Actual value: NIL
+FLOAT-CPL.2 fail Actual value: NIL
+FLOAT-CPL.3 fail Actual value: NIL
+FLOAT-CPL.4 fail Actual value: NIL
+FUNCTION-CPL fail Actual value: NIL
+HASH-TABLE-CPL.1 fail Actual value: NIL
+HASH-TABLE-CPL.2 fail Actual value: NIL
+HASH-TABLE-CPL.3 fail Actual value: NIL
+INTEGER-CPL.1 fail Actual value: NIL
+INTEGER-CPL.2 fail Actual value: NIL
+INTEGER-CPL.3 fail Actual value: NIL
+LIST-CPL.1 fail Actual value: NIL
+LIST-CPL.2 fail Actual value: NIL
+NULL-CPL fail Actual value: NIL
+PACKAGE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+PATHNAME-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+RANDOM-STATE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+RATIO-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+READTABLE-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STANDARD-CLASS-CPL fail Actual value: NIL
+STANDARD-GENERIC-FUNCTION-CPL fail Actual value: NIL
+STANDARD-METHOD-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+STRING-CPL.1 fail Actual value: NIL
+STRING-CPL.2 fail Actual value: NIL
+STRING-STREAM-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SYMBOL-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+SYNONYM-STREAM-CPL fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-SYNONYM-STREAM is undefined.]
+TWO-WAY-STREAM-CPL fail Actual value: #<SIMPLE-ERROR> [No primary method of the method combination LIST.]
+VECTOR-CPL fail Actual value: NIL
+not-loaded auxiliary/types-aux.lsp (DEFUN CL-TEST::TYPES.9-BODY) The list does not match the lambda list: (((LIST T1 X T2) RESULT-LIST :TEST #'EQUAL) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))

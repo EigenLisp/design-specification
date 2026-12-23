@@ -1,0 +1,68 @@
+PATHNAMES-PRINT-AND-READ-PROPERLY fail Actual value: ((#P"foo" "#P\"foo\"" #P"foo") (#P"FOO" "#P\"FOO\"" #P"FOO") (#P"bar" "#P\"bar\"" #P"bar") (#P"foo.txt" "#P\"foo.txt\"" #P"foo.txt") (#P"bar.txt" "#P\"bar.txt\"" #P"bar.txt") (#P"XYZ.TXT" "#P\"XYZ.TXT\"" #P"XYZ.TXT") (#P"" "#P
+PATHNAME.2 fail Actual value: NIL
+PATHNAME.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PATHNAME.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PATHNAME.6 fail Actual value: NIL
+PATHNAME.7 fail Actual value: NIL
+PATHNAME.8 fail Actual value: NIL
+PATHNAME.9 fail Actual value: NIL
+PATHNAME.10 fail Actual value: NIL
+PATHNAME.11 fail Actual value: (NIL NIL NIL)
+MAKE-PATHNAME.REBUILD fail Actual value: ((#P"foo" #P"foo") (#P"FOO" #P"FOO") (#P"bar" #P"bar") (#P"foo.txt" #P"foo.txt") (#P"bar.txt" #P"bar.txt") (#P"XYZ.TXT" #P"XYZ.TXT") (#P"" #P"") (#P"*" #P"*") (#P".txt" #P".txt") (#P"*.txt" #P"*.txt") (#P"*.TXT" #P"*.TXT") (#P
+MAKE-PATHNAME-ERROR-ABSOLUTE-UP fail Actual values: NIL (#P"/../")
+MAKE-PATHNAME-ERROR-ABSOLUTE-BACK fail Actual values: NIL (#P"/../")
+MAKE-PATHNAME-ERROR-RELATIVE-WILD-INFERIORS-UP fail Actual values: NIL 240
+MAKE-PATHNAME-ERROR-ABSOLUTE-WILD-INFERIORS-BACK stopped
+MAKE-PATHNAME-ERROR-RELATIVE-WILD-INFERIORS-BACK fail Actual values: NIL (#P"/home/claude/common-lisp-core/../" #P"/home/claude/common-lisp-core/src/../" #P"/home/claude/common-lisp-core/.github/../" #P"/home/claude/common-lisp-core/.github/workflows/../" #P"/home/claude/common-lisp-core/.git/
+PATHNAME-HOST.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-HOST.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: #:BOGUS]
+PATHNAME-DEVICE.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-DIRECTORY.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-NAME.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-TYPE.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-VERSION.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+LOAD-LOGICAL-PATHNAME-TRANSLATIONS.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOAD-LOGICAL-PATHNAME-TRANSLATIONS is undefined.]
+LOAD-LOGICAL-PATHNAME-TRANSLATIONS.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOAD-LOGICAL-PATHNAME-TRANSLATIONS is undefined.]
+LOAD-LOGICAL-PATHNAME-TRANSLATIONS.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOAD-LOGICAL-PATHNAME-TRANSLATIONS is undefined.]
+LOGICAL-PATHNAME.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+LOGICAL-PATHNAME.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+LOGICAL-PATHNAME.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+LOGICAL-PATHNAME.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+LOGICAL-PATHNAME.ERROR.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+LOGICAL-PATHNAME.ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-CONCATENATED-STREAM is undefined.]
+LOGICAL-PATHNAME.ERROR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-CONCATENATED-STREAM is undefined.]
+LOGICAL-PATHNAME.ERROR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-BROADCAST-STREAM is undefined.]
+LOGICAL-PATHNAME.ERROR.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-CONCATENATED-STREAM is undefined.]
+LOGICAL-PATHNAME.ERROR.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+LOGICAL-PATHNAME.ERROR.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+LOGICAL-PATHNAME.ERROR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function LOGICAL-PATHNAME is undefined.]
+TRANSLATE-LOGICAL-PATHNAME.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function TRANSLATE-LOGICAL-PATHNAME is undefined.]
+TRANSLATE-LOGICAL-PATHNAME.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function TRANSLATE-LOGICAL-PATHNAME is undefined.]
+TRANSLATE-LOGICAL-PATHNAME.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function TRANSLATE-LOGICAL-PATHNAME is undefined.]
+TRANSLATE-LOGICAL-PATHNAME.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function TRANSLATE-LOGICAL-PATHNAME is undefined.]
+TRANSLATE-LOGICAL-PATHNAME.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function TRANSLATE-LOGICAL-PATHNAME is undefined.]
+FILE-NAMESTRING.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+DIRECTORY-NAMESTRING.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+HOST-NAMESTRING.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENOUGH-NAMESTRING.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+WILD-PATHNAME-P.6 fail Actual value: (:HOST :DEVICE :VERSION)
+WILD-PATHNAME-P.10 fail Actual value: (:HOST :DEVICE :VERSION)
+WILD-PATHNAME-P.14 fail Actual value: (:HOST :DEVICE :VERSION)
+WILD-PATHNAME-P.18 fail Actual value: (:HOST :DEVICE :VERSION)
+WILD-PATHNAME-P.22 fail Actual value: (:HOST :DEVICE :VERSION)
+WILD-PATHNAME-P.23 fail Actual value: NIL
+WILD-PATHNAME-P.24 fail Actual value: NIL
+WILD-PATHNAME-P.25 fail Actual value: NIL
+WILD-PATHNAME-P.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+WILD-PATHNAME-P.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+MERGE-PATHNAMES.1 fail Actual values: T (#P"foo" #P"foo")
+MERGE-PATHNAMES.7 fail Actual values: T T T T T T NIL
+PATHNAME-MATCH-P.7 fail Actual value: #<SIMPLE-ERROR> [The assertion (WILD-PATHNAME-P WPN) failed.]
+PATHNAME-MATCH-P.8 fail Actual value: #<SIMPLE-ERROR> [The assertion (PATHNAME-MATCH-P "CLTEST:FOO.LSP" S) failed.]
+PATHNAME-MATCH-P.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-MATCH-P.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-MATCH-P.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PATHNAME-MATCH-P.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+PARSE-NAMESTRING.5 fail Actual value: NIL
+PARSE-NAME-STRING.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Unknown keyword argument: :FOO]
+PARSE-NAME-STRING.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Odd number of keyword arguments: (:START)]
