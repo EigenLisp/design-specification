@@ -1,0 +1,123 @@
+STRUCT-TEST-03/16 fail Actual value: (RESTART)
+STRUCT-TEST-03/17 fail Actual value: (RESTART)
+STRUCT-TEST-04/16 fail Actual value: (RESTART)
+STRUCT-TEST-04/17 fail Actual value: (RESTART)
+STRUCT-TEST-05/16 fail Actual value: (RESTART)
+STRUCT-TEST-05/17 fail Actual value: (RESTART)
+STRUCT-TEST-06/16 fail Actual value: (RESTART)
+STRUCT-TEST-06/17 fail Actual value: (RESTART)
+STRUCT-TEST-07/16 fail Actual value: (RESTART)
+STRUCT-TEST-07/17 fail Actual value: (RESTART)
+STRUCT-TEST-08/16 fail Actual value: (RESTART)
+STRUCT-TEST-08/17 fail Actual value: (RESTART)
+STRUCT-TEST-09/16 fail Actual value: (RESTART)
+STRUCT-TEST-09/17 fail Actual value: (RESTART)
+STRUCT-TEST-10/16 fail Actual value: (RESTART)
+STRUCT-TEST-10/17 fail Actual value: (RESTART)
+STRUCT-TEST-11/16 fail Actual value: (RESTART)
+STRUCT-TEST-11/17 fail Actual value: (RESTART)
+STRUCT-TEST-12/16 fail Actual value: (RESTART)
+STRUCT-TEST-12/17 fail Actual value: (RESTART)
+STRUCT-TEST-13/16 fail Actual value: (RESTART)
+STRUCT-TEST-13/17 fail Actual value: (RESTART)
+STRUCT-TEST-14/2 fail Actual value: NIL
+STRUCT-TEST-14/ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-14-P is undefined.]
+STRUCT-TEST-14/ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-14-P is undefined.]
+STRUCT-TEST-14/3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-14-P is undefined.]
+STRUCT-TEST-14/16 fail Actual value: (RESTART)
+STRUCT-TEST-14/17 fail Actual value: (RESTART)
+STRUCT-TEST-15/16 fail Actual value: (RESTART)
+STRUCT-TEST-15/17 fail Actual value: (RESTART)
+STRUCT-TEST-16/16 fail Actual value: (RESTART)
+STRUCT-TEST-16/17 fail Actual value: (RESTART)
+STRUCT-TEST-17/16 fail Actual value: (RESTART)
+STRUCT-TEST-17/17 fail Actual value: (RESTART)
+STRUCT-TEST-18/16 fail Actual value: (RESTART)
+STRUCT-TEST-18/17 fail Actual value: (RESTART)
+STRUCT-TEST-19/8 fail Actual value: NIL
+STRUCT-TEST-19/ERROR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-STRUCT-TEST-19 is undefined.]
+STRUCT-TEST-19/ERROR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-STRUCT-TEST-19 is undefined.]
+STRUCT-TEST-19/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-STRUCT-TEST-19 is undefined.]
+STRUCT-TEST-19/16 fail Actual value: (RESTART)
+STRUCT-TEST-19/17 fail Actual value: (RESTART)
+STRUCT-TEST-20/16 fail Actual value: (RESTART)
+STRUCT-TEST-20/17 fail Actual value: (RESTART)
+STRUCT-TEST-21/16 fail Actual value: (RESTART)
+STRUCT-TEST-21/17 fail Actual value: (RESTART)
+STRUCT-TEST-22/16 fail Actual value: (RESTART)
+STRUCT-TEST-22/17 fail Actual value: (RESTART)
+STRUCT-TEST-23/16 fail Actual value: (RESTART)
+STRUCT-TEST-23/17 fail Actual value: (RESTART)
+STRUCT-TEST-24/16 fail Actual value: (RESTART)
+STRUCT-TEST-24/17 fail Actual value: (RESTART)
+STRUCT-TEST-25/16 fail Actual value: (RESTART)
+STRUCT-TEST-25/17 fail Actual value: (RESTART)
+STRUCT-TEST-26/16 fail Actual value: (RESTART)
+STRUCT-TEST-26/17 fail Actual value: (RESTART)
+STRUCT-TEST-27/16 fail Actual value: (RESTART)
+STRUCT-TEST-27/17 fail Actual value: (RESTART)
+STRUCT-TEST-28/16 fail Actual value: (RESTART)
+STRUCT-TEST-28/17 fail Actual value: (RESTART)
+STRUCT-TEST-29/16 fail Actual value: (RESTART)
+STRUCT-TEST-29/17 fail Actual value: (RESTART)
+STRUCT-TEST-30/16 fail Actual value: (RESTART)
+STRUCT-TEST-30/17 fail Actual value: (RESTART)
+STRUCT-TEST-31/16 fail Actual value: (RESTART)
+STRUCT-TEST-31/17 fail Actual value: (RESTART)
+STRUCT-TEST-32/16 fail Actual value: (RESTART)
+STRUCT-TEST-32/17 fail Actual value: (RESTART)
+STRUCT-TEST-33/5 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::B33 is undefined.]
+STRUCT-TEST-33/ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-33/ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-33/7 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF STRUCT-TEST-PACKAGE::A33)]
+STRUCT-TEST-33/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-33/16 fail Actual value: (RESTART)
+STRUCT-TEST-33/17 fail Actual value: (RESTART)
+STRUCT-TEST-33/20 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-34/5 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::B34 is undefined.]
+STRUCT-TEST-34/ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-34/ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-34/7 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF STRUCT-TEST-PACKAGE::A34)]
+STRUCT-TEST-34/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-34/16 fail Actual value: (RESTART)
+STRUCT-TEST-34/17 fail Actual value: (RESTART)
+STRUCT-TEST-34/20 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-35/5 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::B35 is undefined.]
+STRUCT-TEST-35/ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-35/ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-35/7 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF STRUCT-TEST-PACKAGE::A35)]
+STRUCT-TEST-35/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-35/16 fail Actual value: (RESTART)
+STRUCT-TEST-35/17 fail Actual value: (RESTART)
+STRUCT-TEST-35/20 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-36/16 fail Actual value: (RESTART)
+STRUCT-TEST-36/17 fail Actual value: (RESTART)
+STRUCT-TEST-49/1 fail Actual value: NIL
+STRUCT-TEST-50/1 fail Actual value: NIL
+STRUCTURE-56-1 fail Actual value: (STRUCT-TEST-56 3 7 STRUCT-TEST-56 X Y)
+STRUCT-TEST-57/16 fail Actual value: (RESTART)
+STRUCT-TEST-57/17 fail Actual value: (RESTART)
+STRUCT-TEST-58/16 fail Actual value: (RESTART)
+STRUCT-TEST-58/17 fail Actual value: (RESTART)
+STRUCT-TEST-59/16 fail Actual value: (RESTART)
+STRUCT-TEST-59/17 fail Actual value: (RESTART)
+STRUCT-TEST-60/16 fail Actual value: (RESTART)
+STRUCT-TEST-60/17 fail Actual value: (RESTART)
+STRUCTURE-60-1 fail Actual values: 10 200 200
+STRUCT-TEST-63/16 fail Actual value: (RESTART)
+STRUCT-TEST-63/17 fail Actual value: (RESTART)
+STRUCT-TEST-64/5 fail Actual value: NIL
+STRUCT-TEST-64/16 fail Actual value: (RESTART)
+STRUCT-TEST-64/17 fail Actual value: (RESTART)
+STRUCT-TEST-65/5 fail Actual value: NIL
+STRUCT-TEST-65/16 fail Actual value: (RESTART)
+STRUCT-TEST-65/17 fail Actual value: (RESTART)
+STRUCT-TEST-66/5 fail Actual value: NIL
+STRUCT-TEST-66/16 fail Actual value: (RESTART)
+STRUCT-TEST-66/17 fail Actual value: (RESTART)
+STRUCT-TEST-67/16 fail Actual value: (RESTART)
+STRUCT-TEST-67/17 fail Actual value: (RESTART)
+STRUCT-TEST-68/16 fail Actual value: (RESTART)
+STRUCT-TEST-68/17 fail Actual value: (RESTART)
+DEFSTRUCT.ERROR.3 fail Actual values: NIL STRUCT-TEST.ERROR.3
+DEFSTRUCT.ERROR.4 fail Actual values: NIL STRUCT-TEST.ERROR.4

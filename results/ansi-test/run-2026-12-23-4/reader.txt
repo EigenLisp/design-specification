@@ -1,0 +1,269 @@
+READ-SYMBOL.1 fail Actual values: A 0
+READ-SYMBOL.2 fail Actual values: |a| 2
+READ-SYMBOL.3 fail Actual value: T
+READ-SYMBOL.4 fail Actual value: T
+READ-SYMBOL.5 fail Actual value: NIL
+READ-SYMBOL.6 fail Actual value: NIL
+READ-SYMBOL.7 fail Actual value: NIL
+READ-SYMBOL.9 fail Actual value: 1000
+READ-SYMBOL.9A fail Actual value: 1000
+READ-SYMBOL.9B fail Actual value: 1000
+READ-SYMBOL.19 fail Actual values: |123| 4
+READ-SYMBOL.20 fail Actual values: |1234| 4
+READ-SYMBOL.21 fail Actual values: |:1234| 5
+READ-SYMBOL.22 fail Actual values: || 1
+WITH-STANDARD-IO-SYNTAX.23 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+READ.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+READ.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+READ.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+READ.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ-PRESERVING-WHITESPACE.16 fail Actual value: #\X
+READ-PRESERVING-WHITESPACE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+READ-PRESERVING-WHITESPACE.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+READ-PRESERVING-WHITESPACE.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+READ-PRESERVING-WHITESPACE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ-PRESERVING-WHITESPACE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ-PRESERVING-WHITESPACE.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ-PRESERVING-WHITESPACE.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+READ-FROM-STRING.1 fail Actual value: #<SIMPLE-ERROR> [The assertion (MEMBER (SECOND VALS) '(3 4)) failed.]
+READ-FROM-STRING.5 fail Actual value: #<SIMPLE-ERROR> [The assertion (EQUAL VALS '(123 4)) failed.]
+READ-FROM-STRING.7 fail Actual value: #<SIMPLE-ERROR> [The assertion (EQUAL VALS '(7123 4)) failed.]
+READ-FROM-STRING.9 fail Actual value: #<SIMPLE-ERROR> [The assertion (EQUAL VALS '(123 3)) failed.]
+READ-FROM-STRING.12 fail Actual value: #<SIMPLE-ERROR> [The assertion (EQUAL VALS '(7123 4)) failed.]
+READTABLE.CASE.INVERT-CHAR fail Actual values: #\a 2
+SET-MACRO-CHARACTER.2 fail Actual values: (17 1) (!? 1)
+READ-SUPPRESS.1 fail Actual values: NIL 23
+READ-SUPPRESS.2 fail Actual values: NIL 0
+READ-SUPPRESS.3 fail Actual values: NIL 1
+READ-SUPPRESS.4 fail Actual values: NIL 2
+READ-SUPPRESS.5 fail Actual values: NIL 5
+READ-SUPPRESS.7 fail Actual values: NIL 1
+READ-SUPPRESS.8 fail Actual values: NIL 2
+READ-SUPPRESS.9 fail Actual values: (NIL NIL) 5
+READ-SUPPRESS.10 fail Actual values: (NIL) 7
+READ-SUPPRESS.11 fail Actual values: (NIL NIL NIL) 12
+READ-SUPPRESS.12 fail Actual values: (NIL) 5
+READ-SUPPRESS.13 fail Actual value: ((5 "A%XZn" (NIL 4)) (1 "?" (NIL 0)) (4 "bylS" (NIL 3)) (8 "$?0}u7K_" (NIL 7)) (8 "iru>-[Kf" (NIL 7)) (4 "w->3" (NIL 3)) (5 "L=J6V" (NIL 4)) (3 "I!~" (NIL 2)) (2 "*R" (NIL 1)) (2 "xl" (NIL 1)))
+READ-SUPPRESS.14 fail Actual value: ((5 "(*A^6v)" ((NIL) 7)) (1 "(1)" ((NIL) 3)) (5 "(M_+Mf)" ((NIL) 7)) (2 "(9u)" ((NIL) 4)) (1 "(H)" ((NIL) 3)) (6 "(Ss*m_&)" ((NIL) 8)) (7 "(wiPA+1U)" ((NIL) 9)) (3 "(~~~)" ((NIL) 5)) (4 "(]IHE)" ((NIL) 6)) (7 "(<MW^ZLl)" ((NIL
+READ-SUPPRESS.16 fail Actual value: ((7 "slFfL69" (NIL 6)) (5 "L3Fe8" (NIL 4)) (3 ".8d" (NIL 2)) (8 "-7sSSsel" (NIL 7)) (3 "3LD" (NIL 2)) (4 "d+4l" (NIL 3)) (3 "FEs" (NIL 2)) (3 "ll9" (NIL 2)) (3 "43S" (NIL 2)) (5 "00D11" (NIL 4)))
+READ-SUPPRESS.SHARP-SLASH.1 fail Actual values: NIL 14
+READ-SUPPRESS.SHARP-SLASH.2 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-SLASH.3 fail Actual values: NIL 5
+READ-SUPPRESS.SHARP-SLASH.4 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-SLASH.5 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-SLASH.6 fail Actual values: NIL 15
+READ-SUPPRESS.SHARP-QUOTE.1 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-QUOTE.2 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-QUOTE.5 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-QUOTE.6 fail Actual values: NIL 6
+READ-SUPPRESS.SHARP-QUOTE.7 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-QUOTE.8 fail Actual values: NIL 9
+READ-SUPPRESS.SHARP-ASTERISK.1 fail Actual values: NIL 1
+READ-SUPPRESS.SHARP-ASTERISK.2 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-ASTERISK.3 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-ASTERISK.4 fail Actual values: NIL 8
+READ-SUPPRESS.SHARP-ASTERISK.5 fail Actual values: NIL 15
+READ-SUPPRESS.SHARP-ASTERISK.6 fail Actual values: NIL 27
+READ-SUPPRESS.SHARP-ASTERISK.7 fail Actual values: NIL 27
+READ-SUPPRESS.SHARP-ASTERISK.8 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-ASTERISK.9 fail Actual values: NIL 5
+READ-SUPPRESS.SHARP-ASTERISK.10 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-ASTERISK.11 fail Actual values: NIL 6
+READ-SUPPRESS.SHARP-ASTERISK.12 fail Actual values: NIL 15
+READ-SUPPRESS.SHARP-ASTERISK.13 fail Actual values: NIL 11
+READ-SUPPRESS.SHARP-ASTERISK.14 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-COLON.1 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-COLON.2 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-COLON.3 fail Actual values: NIL 5
+READ-SUPPRESS.SHARP-COLON.4 fail Actual values: NIL 5
+READ-SUPPRESS.SHARP-COLON.5 fail Actual values: NIL 14
+READ-SUPPRESS.SHARP-COLON.6 fail Actual values: NIL 5
+READ-SUPPRESS.SHARP-COLON.7 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-COLON.8 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-COLON.9 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-DOT.1 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-DOT.2 fail Actual values: NIL 6
+READ-SUPPRESS.SHARP-DOT.4 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-DOT.5 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-DOT.6 fail Actual values: NIL 18
+READ-SUPPRESS.SHARP-B.1 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-B.2 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-B.3 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-B.4 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-B.5 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-B.6 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-B.7 fail Actual values: NIL 7
+READ-SUPPRESS.SHARP-B.8 fail Actual values: NIL 17
+READ-SUPPRESS.SHARP-B.9 fail Actual values: NIL 8
+READ-SUPPRESS.SHARP-B.10 fail Actual values: NIL 11
+READ-SUPPRESS.SHARP-O.1 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-O.2 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-O.3 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-O.4 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-O.5 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-O.6 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-O.7 fail Actual values: NIL 7
+READ-SUPPRESS.SHARP-O.8 fail Actual values: NIL 19
+READ-SUPPRESS.SHARP-O.9 fail Actual values: NIL 8
+READ-SUPPRESS.SHARP-O.10 fail Actual values: NIL 9
+READ-SUPPRESS.SHARP-C.3 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-C.4 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-C.6 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-X.1 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-X.2 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-X.3 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-X.4 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-X.5 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-X.6 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-X.7 fail Actual values: NIL 7
+READ-SUPPRESS.SHARP-X.8 fail Actual values: NIL 19
+READ-SUPPRESS.SHARP-X.9 fail Actual values: NIL 8
+READ-SUPPRESS.SHARP-X.10 fail Actual values: NIL 9
+READ-SUPPRESS.SHARP-R.1 fail Actual values: NIL 6
+READ-SUPPRESS.SHARP-R.2 fail Actual values: NIL 7
+READ-SUPPRESS.SHARP-R.3 fail Actual values: NIL 20
+READ-SUPPRESS.SHARP-R.4 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-R.5 fail Actual values: NIL 7
+READ-SUPPRESS.SHARP-R.6 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-R.7 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-R.8 fail Actual values: NIL 6
+READ-SUPPRESS.SHARP-R.9 fail Actual values: NIL 16
+READ-SUPPRESS.SHARP-R.10 fail Actual values: NIL 24
+READ-SUPPRESS.SHARP-A.3 fail Actual values: NIL 2
+READ-SUPPRESS.SHARP-A.4 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-A.8 fail Actual values: NIL 3
+READ-SUPPRESS.SHARP-P.2 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-P.3 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-EQUAL.1 fail Actual values: NIL 4
+READ-SUPPRESS.SHARP-EQUAL.2 fail Actual values: NIL 5
+READ-SUPPRESS.SHARP-EQUAL.3 fail Actual values: NIL 7
+READ-SUPPRESS.SHARP-EQUAL.4 fail Actual values: (NIL NIL) 15
+READ-SUPPRESS.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+READ-SUPPRESS.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+READ-SUPPRESS.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+READ-SUPPRESS.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+SET-SYNTAX-FROM-CHAR-TRAIT-X-BACKSPACE fail Actual values: T ^HZ
+SET-SYNTAX-FROM-CHAR-TRAIT-X-TAB fail Actual values: T | Z|
+SET-SYNTAX-FROM-CHAR-TRAIT-X-NEWLINE fail Actual values: T | Z|
+SET-SYNTAX-FROM-CHAR-TRAIT-X-PAGE fail Actual values: T ^LZ
+SET-SYNTAX-FROM-CHAR-TRAIT-X-RETURN fail Actual values: T | Z|
+SET-SYNTAX-FROM-CHAR-TRAIT-X-SPACE fail Actual values: T | Z|
+SET-SYNTAX-FROM-CHAR-TRAIT-X-RUBOUT fail Actual values: T ^?Z
+SET-SYNTAX-FROM-CHAR.RIGHT-PAREN fail Actual value: ((#\a (T #<SIMPLE-ERROR>)) (#\b (T #<SIMPLE-ERROR>)) (#\c (T #<SIMPLE-ERROR>)) (#\d (T #<SIMPLE-ERROR>)) (#\e (T #<SIMPLE-ERROR>)) (#\f (T #<SIMPLE-ERROR>)) (#\g (T #<SIMPLE-ERROR>)) (#\h (T #<SIMPLE-ERROR>)) (#\i (T #<SIMPLE-
+SET-SYNTAX-FROM-CHAR.COMMA fail Actual value: ((#\a (T #<SIMPLE-ERROR> 0)) (#\b (T #<SIMPLE-ERROR> 0)) (#\c (T #<SIMPLE-ERROR> 0)) (#\d (T #<SIMPLE-ERROR> 0)) (#\e (T #<SIMPLE-ERROR> 0)) (#\f (T #<SIMPLE-ERROR> 0)) (#\g (T #<SIMPLE-ERROR> 0)) (#\h (T #<SIMPLE-ERROR> 0)) (
+SET-SYNTAX-FROM-CHAR.SHARP.1 fail Actual value: ((#\a (T #<SIMPLE-ERROR> #'X #(X) #<SIMPLE-ERROR> #* "" #<SIMPLE-ERROR> #\X 1 1)) (#\b (T #<SIMPLE-ERROR> #'X #(X) #<SIMPLE-ERROR> #* "" #<SIMPLE-ERROR> #\X 1 1)) (#\c (T #<SIMPLE-ERROR> #'X #(X) #<SIMPLE-ERROR> #* "" #<SIMPLE
+SET-SYNTAX-FROM-CHAR.SHARP.2 fail Actual value: ((#\a (T C R 1 (#0A 1 #0A 1) (5 3) (#C(1 2) #C(2 1)) (122 4049) (#P"" #P"") (21 40) (16637 64772))) (#\b (T C R 1 (#0A 1 #0A 1) (5 3) (#C(1 2) #C(2 1)) (122 4049) (#P"" #P"") (21 40) (16637 64772))) (#\c (T C R 1 (#0A 1 #0A 1)
+MAKE-DISPATCH-MACRO-CHARACTER.3 fail Actual values: T ((#\a :BAD) (#\b :BAD) (#\c :BAD) (#\d :BAD) (#\e :BAD) (#\f :BAD) (#\g :BAD) (#\h :BAD) (#\i :BAD) (#\j :BAD) (#\k :BAD) (#\l :BAD) (#\m :BAD) (#\n :BAD) (#\o :BAD) (#\p :BAD) (#\q :BAD) (#\r :BAD) (#\s :BAD) (#\t :BAD) (#
+SYNTAX.BACKSPACE.INVALID fail Actual values: NIL ^H 0
+SYNTAX.RUBOUT.INVALID fail Actual values: NIL ^? 0
+SYNTAX.SHARP-QUOTE.1 fail Actual values: #'X 2
+SYNTAX.SHARP-QUOTE.2 fail Actual values: #':X 3
+SYNTAX.SHARP-QUOTE.3 fail Actual values: #'17 3
+SYNTAX.SHARP-QUOTE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+SYNTAX.SHARP-QUOTE.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+SYNTAX.SHARP-LEFT-PAREN.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+SYNTAX.SHARP-LEFT-PAREN.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a list NIL]
+SYNTAX.SHARP-ASTERISK.10 fail Actual values: #*0111111111 5
+SYNTAX.SHARP-ASTERISK.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: #* has the wrong number of bits for its argument 1]
+SYNTAX.SHARP-ASTERISK.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: #* has the wrong number of bits for its argument 2]
+SYNTAX.SHARP-ASTERISK.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Reader error: #* requires bits "012"]
+SYNTAX.SHARP-COLON.ERROR.1 fail Actual values: NIL #:|A:B| 4
+SYNTAX.SHARP-DOT.2 fail Actual values: X 3
+SYNTAX.SHARP-DOT.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+SYNTAX.SHARP-DOT.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+SYNTAX.SHARP-DOT.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Reader error: *READ-EVAL* is false NIL]
+SYNTAX.SHARP-B.1 fail Actual values: 0 2
+SYNTAX.SHARP-B.2 fail Actual values: 1 2
+SYNTAX.SHARP-B.3 fail Actual values: 45 7
+SYNTAX.SHARP-B.4 fail Actual values: 45 7
+SYNTAX.SHARP-B.5 fail Actual values: 17/4 11
+SYNTAX.SHARP-B.6 fail Actual values: -19 7
+SYNTAX.SHARP-B.7 fail Actual values: -1/2 6
+SYNTAX.SHARP-B.8 fail Actual values: 0 6
+SYNTAX.SHARP-B.9 fail Actual values: 0 6
+SYNTAX.SHARP-B.10 fail Actual values: -2/3 7
+SYNTAX.SHARP-O.1 fail Actual values: 0 2
+SYNTAX.SHARP-O.2 fail Actual values: 7 2
+SYNTAX.SHARP-O.3 fail Actual values: 8 3
+SYNTAX.SHARP-O.4 fail Actual values: 9 4
+SYNTAX.SHARP-O.5 fail Actual values: 0 3
+SYNTAX.SHARP-O.6 fail Actual values: -1 3
+SYNTAX.SHARP-O.7 fail Actual values: 9/8 6
+SYNTAX.SHARP-O.8 fail Actual values: -1/8 6
+SYNTAX.SHARP-O.9 fail Actual values: 0 5
+SYNTAX.SHARP-O.10 fail Actual values: -8/9 7
+SYNTAX.SHARP-X.1 fail Actual values: 0 2
+SYNTAX.SHARP-X.2 fail Actual values: 1 2
+SYNTAX.SHARP-X.3 fail Actual values: 10 2
+SYNTAX.SHARP-X.4 fail Actual values: 11 2
+SYNTAX.SHARP-X.5 fail Actual values: 12 2
+SYNTAX.SHARP-X.6 fail Actual values: 13 2
+SYNTAX.SHARP-X.7 fail Actual values: 14 2
+SYNTAX.SHARP-X.8 fail Actual values: 15 2
+SYNTAX.SHARP-X.9 fail Actual values: 16 3
+SYNTAX.SHARP-X.10 fail Actual values: 427 4
+SYNTAX.SHARP-X.11 fail Actual values: -1 3
+SYNTAX.SHARP-X.12 fail Actual values: 0 3
+SYNTAX.SHARP-X.13 fail Actual values: 10/11 4
+SYNTAX.SHARP-X.14 fail Actual values: -1/28 6
+SYNTAX.SHARP-X.15 fail Actual values: -16/17 7
+SYNTAX.SHARP-R.1 fail Actual value: ((224157089 16 "D5C5DA1" #\r "#16rD5C5DA1" "#16rD5C5DA1" 12 (224157089 10)) (43284 18 "77AC" #\R "#18R77AC" "#18r77ac" 23 (43284 7)) (1263595243 11 "5992A2899" #\R "#11R5992A2899" "#11R5992A2899" 30 (1263595243 12)) (1358 36 "
+SYNTAX.SHARP-R.2 fail Actual values: 0 3
+SYNTAX.SHARP-R.3 fail Actual values: 0 4
+SYNTAX.SHARP-R.4 fail Actual values: 0 5
+SYNTAX.SHARP-R.5 fail Actual values: -1 5
+SYNTAX.SHARP-R.6 fail Actual values: 18 5
+SYNTAX.SHARP-T.7 fail Actual values: 3/4 7
+SYNTAX.SHARP-T.8 fail Actual values: -5/6 8
+SYNTAX.SHARP-P.1 fail Actual values: #P"" 4
+SYNTAX.SHARP-P.2 fail Actual values: #P"syntax.lsp" 14
+SYNTAX.SHARP-P.3 fail Actual values: #P"syntax.lsp" 15
+SYNTAX.SHARP-P.4 fail Actual values: #P"syntax.lsp" 14
+SYNTAX.SHARP-P.5 fail Actual values: #P"syntax.lsp" 78
+SYNTAX.SHARP-PLUS.1 fail Actual values: :GOOD 13
+SYNTAX.SHARP-PLUS.6 fail Actual values: :GOOD 16
+SYNTAX.SHARP-PLUS.7 fail Actual values: :GOOD 17
+SYNTAX.SHARP-PLUS.8 fail Actual values: :GOOD 13
+SYNTAX.SHARP-PLUS.11 fail Actual values: :GOOD 19
+SYNTAX.SHARP-PLUS.14 fail Actual values: :GOOD 21
+SYNTAX.SHARP-PLUS.16 fail Actual values: :GOOD 20
+SYNTAX.SHARP-BAR.1 fail Actual values: 1 4
+SYNTAX.SHARP-BAR.2 fail Actual values: 1##2 5
+SYNTAX.SHARP-BAR.3 fail Actual values: 1 11
+SYNTAX.SHARP-BAR.4 fail Actual values: 1 7
+SYNTAX.SHARP-BAR.5 fail Actual values: 1 7
+SYNTAX.SHARP-BAR.6 fail Actual values: 1 7
+SYNTAX.SHARP-BAR.7 fail Actual values: 1 8
+SYNTAX.SHARP-BAR.8 fail Actual value: ((#\a "#| a |#1" (1 7)) (#\b "#| b |#1" (1 7)) (#\c "#| c |#1" (1 7)) (#\d "#| d |#1" (1 7)) (#\e "#| e |#1" (1 7)) (#\f "#| f |#1" (1 7)) (#\g "#| g |#1" (1 7)) (#\h "#| h |#1" (1 7)) (#\i "#| i |#1" (1 7)) (#\j "#| j |#1" (1
+SYNTAX.SHARP-BAR.9 stopped
+SYNTAX.SHARP-BAR.10 fail Actual value: ((286049 #\񅵡 "#| 񅵡 |#1" (1 7)) (618301 #\򖼽 "#| 򖼽 |#1" (1 7)) (384913 #\񝾑 "#| 񝾑 |#1" (1 7)) (180108 #\𫾌 "#| 𫾌 |#1" (1 7)) (328939 #\񐓫 "#| 񐓫 |#1" (1 7)) (312183 #\񌍷 "#| 񌍷 |#1" (1 7)) (823495 #\󉃇 "#| 󉃇 |#1" (1 7)) (541670 #\򄏦 "#|
+SYNTAX.SHARP-WHITESPACE.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Tab]
+SYNTAX.SHARP-LESS-THAN.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\<]
+SYNTAX.SHARP-CLOSE-PAREN.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\)]
+SYNTAX.SINGLE-ESCAPE-EOF.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input after a single escape NIL]
+SYNTAX.SINGLE-ESCAPE-EOF.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input after a single escape NIL]
+SYNTAX.MULTIPLE-ESCAPE-EOF.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a symbol NIL]
+SYNTAX.MULTIPLE-ESCAPE-EOF.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a symbol NIL]
+SYNTAX.NUMBER-TOKEN.ERROR.1 fail Actual value: #<DIVISION-BY-ZERO> [Division by zero.]
+SYNTAX.DOT-TOKEN.1 fail Actual values: |.| 1
+SYNTAX.DOT-TOKEN.2 fail Actual values: |..| 2
+SYNTAX.DOT-TOKEN.3 fail Actual values: |..| 2
+SYNTAX.DOT-TOKEN.4 fail Actual values: |...| 3
+SYNTAX.DOT-TOKEN.5 fail Actual values: |...| 3
+SYNTAX.DOT-TOKEN.6 fail Actual values: |...| 3
+SYNTAX.DOT-TOKEN.7 fail Actual values: |.| 2
+SYNTAX.DOT-TOKEN.8 fail Actual values: |..| 3
+SYNTAX.DOT-ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: dot outside a list NIL]
+SYNTAX.DOT-ERROR.2 fail Actual values: NIL |..| 1
+SYNTAX.DOT-ERROR.3 fail Actual values: NIL |...| 2
+SYNTAX.DOT-ERROR.4 fail Actual values: NIL 1 6
+SYNTAX.DOT-ERROR.5 fail Actual values: NIL (1 |..|) 6
+SYNTAX.DOT-ERROR.6 fail Actual values: NIL (1 |..| 2) 8
+SYNTAX.DOT-ERROR.7 fail Actual value: #<TYPE-ERROR> [The value 2 is not of type LIST.]
+SYNTAX.RIGHT-PAREN-ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close parenthesis NIL]
+SYNTAX.COMMA-ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unexpected close or end of input NIL]
+SYNTAX.COMMA-ERROR.2 fail Actual values: NIL (EIGENLISP-SYSTEM::UNQUOTE 1) 1
+not-loaded reader/readtable-case.lsp (SYMBOL-MACROLET |...|) The variable LOOKUP-TABLE is unbound.

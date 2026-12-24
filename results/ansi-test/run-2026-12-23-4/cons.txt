@@ -1,0 +1,95 @@
+FOURTH-SET-ALT fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF FOURTH)]
+FIFTH-SET-ALT fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF FIFTH)]
+RPLACA.ERROR.1 fail Actual value: ((NIL ((:IS-TYPEP NIL LIST))))
+RPLACD.ERROR.1 fail Actual value: ((NIL ((:IS-TYPEP NIL LIST))))
+SUBLIS.9 fail Actual value: (0 X X X)
+SUBLIS.10 fail Actual value: (0 X X X)
+NSUBLIS.10 fail Actual value: (0 X X X)
+NSUBLIS.11 fail Actual value: (0 X X X)
+MAKE-LIST.ERROR.1 fail Actual value: ((1.2d0 (NIL (NIL NIL))) (1.3d0 (NIL (NIL NIL))) (1.5d0 (NIL (NIL NIL))) (1.8d0 (NIL (NIL NIL))) (3/5 (NIL (NIL))))
+PUSH.5 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %M)]
+POP.3 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %M)]
+PUSHNEW.4 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((COPY-TREE '(C D)) X :TEST 'EQUAL) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.5 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((COPY-TREE '(A B)) X :TEST 'EQUAL) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.6 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((COPY-TREE '(D I)) X :KEY #'CAR) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.7 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((COPY-TREE '("def" 4)) X :KEY #'CAR :TEST #'STRING=) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.8 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((COPY-TREE '("def" 4)) X :KEY #'CAR :TEST-NOT (COMPLEMENT #'STRING=)) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.9 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((COPY-TREE '("def" 4)) X :KEY 'CAR :TEST-NOT (COMPLEMENT #'STRING=)) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.10 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (('Z X :KEY NIL) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.11 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((COPY-TREE '(A B)) X :TEST 'EQUAL :KEY NIL) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.12 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((PROGN (SETF X (INCF I)) 'A) D :KEY (PROGN (SETF Y (INCF I)) #'IDENTITY) :TEST (PROGN (SETF Z (INCF I)) #'EQL)) (EIGENLISP-SYSTEM::OBJECT EI
+PUSHNEW.13 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((PROGN (SETF X (INCF I)) 'A) D :KEY (PROGN (SETF Y (INCF I)) #'IDENTITY) :TEST-NOT (PROGN (SETF Z (INCF I)) (COMPLEMENT #'EQL))) (EIGENLISP-
+PUSHNEW.14 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((PROGN (SETF X (INCF I)) 'A) D :TEST (PROGN (SETF Z (INCF I)) #'EQL) :KEY (PROGN (SETF Y (INCF I)) #'IDENTITY)) (EIGENLISP-SYSTEM::OBJECT EI
+PUSHNEW.15 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((PROGN (SETF X (INCF I)) 'A) D :TEST-NOT (PROGN (SETF Z (INCF I)) (COMPLEMENT #'EQL)) :KEY (PROGN (SETF Y (INCF I)) #'IDENTITY)) (EIGENLISP-
+PUSHNEW.16 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: ((10 X :TEST #'<=) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.17 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: ((10 X :TEST #'>) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.18 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: ((10 X :TEST-NOT #'>) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.19 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: ((10 X :TEST-NOT #'<=) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.21 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %M)]
+PUSHNEW.22 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: ((1 X :TEST (EXPAND-IN-CURRENT-ENV (%M #'EQL))) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.23 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: ((1 X :TEST-NOT (EXPAND-IN-CURRENT-ENV (%M #'EQL))) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.24 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: ((1 X :KEY (EXPAND-IN-CURRENT-ENV (%M #'EVENP))) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+PUSHNEW.ORDER.2 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [The list does not match the lambda list: (((AREF Y (INCF I)) (AREF X (INCF I)) :TEST (PROGN (INCF I) #'EQL)) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))]
+ENDP.ERROR.1 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0> (NIL NIL)) (#P"fo
+ENDP.ERROR.6 fail Actual values: NIL NIL
+NCONC.6 fail Actual value: #<TYPE-ERROR> [The value FOO is not of type LIST.]
+NCONC.7 fail Actual value: #<TYPE-ERROR> [The value FOO is not of type LIST.]
+NCONC.ORDER.2 fail Actual value: #<TYPE-ERROR> [The value 1 is not of type LIST.]
+NBUTLAST.1 fail Actual value: NIL
+NBUTLAST.4 fail Actual value: NIL
+NBUTLAST.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Bad bounds of a subsequence: (0 7)]
+NBUTLAST.ERROR.6 fail Actual values: NIL NIL
+NBUTLAST.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Bad bounds of a subsequence: (0 101.0d0)]
+LAST.ERROR.1 fail Actual values: NIL NIL
+LAST.ERROR.3 fail Actual values: NIL (A B C)
+LAST.ERROR.4 fail Actual values: NIL NIL
+NTHCDR.ERROR.1 fail Actual value: ((1.2d0 (NIL NIL)) (1.3d0 (NIL NIL)) (1.5d0 (NIL NIL)) (1.8d0 (NIL NIL)) (3/5 (NIL NIL)))
+NTHCDR.ERROR.6 fail Actual values: NIL NIL
+MEMBER-IF.4 fail Actual value: NIL
+MEMBER-IF-NOT.4 fail Actual value: T
+MAPC.ERROR.1 fail Actual value: ((0 (NIL 0)) (#\Space (NIL #\Space)) ("^@" (NIL "^@")) (#<ARITHMETIC-ERROR> (NIL #<ARITHMETIC-ERROR>)) (#<PACKAGE "COMMON-LISP"> (NIL #<PACKAGE "COMMON-LISP">)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL #(NIL NIL NIL NIL N
+MAPC.ERROR.4 fail Actual values: NIL T
+MAPC.ERROR.8 fail Actual values: NIL (1 2 3 . 4)
+MAPCAR.ERROR.1 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0> (NIL NIL)) (#P"fo
+MAPCAR.ERROR.4 fail Actual values: NIL T
+MAPCAR.ERROR.8 fail Actual values: NIL (1 2 3)
+MAPCAN.11 fail Actual value: #<TYPE-ERROR> [The value 1 is not of type LIST.]
+MAPCAN.ERROR.1 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0> (NIL NIL)) (#P"fo
+MAPCAN.ERROR.4 fail Actual values: NIL T
+MAPCAN.ERROR.8 fail Actual values: NIL (1 2)
+MAPL.ERROR.1 fail Actual value: ((0 (NIL 0)) (#\Space (NIL #\Space)) (#<ARITHMETIC-ERROR> (NIL #<ARITHMETIC-ERROR>)) (#<PACKAGE "COMMON-LISP"> (NIL #<PACKAGE "COMMON-LISP">)) (#<HASH-TABLE :TEST EQL :COUNT 0> (NIL #<HASH-TABLE :TEST EQL :COUNT 0>)) (#P"foo" (
+MAPL.ERROR.4 fail Actual values: NIL T
+MAPL.ERROR.8 fail Actual values: NIL ((1) (2) . 3)
+MAPLIST.ERROR.1 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0> (NIL NIL)) (#P"fo
+MAPLIST.ERROR.2 fail Actual values: NIL NIL
+MAPLIST.ERROR.3 fail Actual values: NIL NIL
+MAPLIST.ERROR.4 fail Actual values: NIL NIL
+MAPLIST.ERROR.7 fail Actual values: NIL T
+MAPLIST.ERROR.11 fail Actual values: NIL (((1) (2) . 3) ((2) . 3))
+MAPCON.4 fail Actual value: #<TYPE-ERROR> [The value 1 is not of type LIST.]
+MAPCON.ERROR.1 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0> (NIL NIL)) (#P"fo
+MAPCON.ERROR.4 fail Actual values: NIL T
+MAPCON.ERROR.8 fail Actual values: NIL (1)
+COPY-ALIST.ERROR.3 fail Actual values: NIL ((A . B))
+GET-PROPERTIES.ERROR.4 fail Actual values: NIL NIL NIL NIL
+SETF-GETF.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+SETF-GETF.2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+SETF-GETF.3 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+SETF-GETF.4 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+SETF-GETF.5 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+SETF-GETF.ORDER.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+SETF-GETF.ORDER.2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+INCF-GETF.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+INCF-GETF.2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+PUSH-GETF.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF GETF)]
+REMF.5 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %M)]
+REMF.6 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %M)]
+REMF.ORDER.1 fail Actual values: T (A B E F) 3 3 2
+REMF.ORDER.2 fail Actual values: NIL #((:A 1) (:B 2) (:C 3) NIL)
+REMF.ORDER.3 fail Actual values: T (C D)
+SUBTYPEP-ATOM-CONS fail Actual values: NIL NIL
+SUBTYPEP-ATOM-LIST fail Actual values: NIL NIL
+SUBTYPEP-LIST-ATOM fail Actual values: NIL NIL
+FIRST-ETC-2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF FOURTH)]
+FOURTH-SET fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF FOURTH)]
+FIFTH-SET fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF FIFTH)]

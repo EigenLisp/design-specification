@@ -1,0 +1,16 @@
+MAKE-ARRAY.16 fail Actual value: NIL
+MAKE-ARRAY.22 fail Actual value: NIL
+MAKE-ARRAY.23 fail Actual value: NIL
+MAKE-ARRAY.28 fail Actual value: NIL
+ADJUST-ARRAY.6 fail Actual value: #<TYPE-ERROR> [The value #(A B C D) is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value #(A B C D) is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.STRING.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.STRING.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BASEST.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BASEST.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value "abcd" is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BIT-VECTOR.6 fail Actual value: #<TYPE-ERROR> [The value #*0110 is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+ADJUST-ARRAY.BIT-VECTOR.ADJUSTABLE.6 fail Actual value: #<TYPE-ERROR> [The value #*0001 is not of type (AND VECTOR (SATISFIES ARRAY-HAS-FILL-POINTER-P)).]
+UPGRADED-ARRAY-ELEMENT-TYPE.6 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+UPGRADED-ARRAY-ELEMENT-TYPE.NIL.1 fail Actual value: (NIL T :A :B :|| :|a| :|1234| #:NIL #:T #:FOO #:|| |a| || ^@ |^@^@^@a^@^@^@^@^@^@| |^@^@^@^@a^@^@^@^@^@| |^@^@^@^@a^@^@b^@^@| COMMON-LISP-USER::FOO COMMON-LISP-USER::X CONS LAMBDA *PRINT-READABLY* PUSH 0 4611686018427387898 4611686018427387899 461168601
+BIT-EQV.RANDOM.1 stopped
+BIT-ORC1.RANDOM.1 stopped
