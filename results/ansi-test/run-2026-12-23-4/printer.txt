@@ -1,0 +1,338 @@
+COPY-PPRINT-DISPATCH.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+COPY-PPRINT-DISPATCH.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PRINT.SHORT-FLOAT.1 fail Actual value: ((-4000 -4000.0d0 "-4000.0d0" "-4000.0") (-3999 -3999.0d0 "-3999.0d0" "-3999.0") (-3998 -3998.0d0 "-3998.0d0" "-3998.0") (-3997 -3997.0d0 "-3997.0d0" "-3997.0") (-3996 -3996.0d0 "-3996.0d0" "-3996.0") (-3995 -3995.0d0 "-3995.0
+PRINT.SHORT-FLOAT.2 stopped
+PRINT.SINGLE-FLOAT.1 fail Actual value: ((-4000 -4000.0d0 "-4000.0d0" "-4000.0") (-3999 -3999.0d0 "-3999.0d0" "-3999.0") (-3998 -3998.0d0 "-3998.0d0" "-3998.0") (-3997 -3997.0d0 "-3997.0d0" "-3997.0") (-3996 -3996.0d0 "-3996.0d0" "-3996.0") (-3995 -3995.0d0 "-3995.0
+PRINT.SINGLE-FLOAT.2 fail Actual value: ((4777265 4777265.0d0 "4777265.0d0" "4777265.0") (-8182203 -8182203.0d0 "-8182203.0d0" "-8182203.0") (6882464 6882464.0d0 "6882464.0d0" "6882464.0") (840997 840997.0d0 "840997.0d0" "840997.0") (5720808 5720808.0d0 "5720808.0d0
+PRINT.DOUBLE-FLOAT.1 fail Actual value: ((-4000 -4000.0d0 "-4000.0d0" "-4000.0") (-3999 -3999.0d0 "-3999.0d0" "-3999.0") (-3998 -3998.0d0 "-3998.0d0" "-3998.0") (-3997 -3997.0d0 "-3997.0d0" "-3997.0") (-3996 -3996.0d0 "-3996.0d0" "-3996.0") (-3995 -3995.0d0 "-3995.0
+PRINT.DOUBLE-FLOAT.2 stopped
+PRINT.LONG-FLOAT.1 fail Actual value: ((-4000 -4000.0d0 "-4000.0d0" "-4000.0") (-3999 -3999.0d0 "-3999.0d0" "-3999.0") (-3998 -3998.0d0 "-3998.0d0" "-3998.0") (-3997 -3997.0d0 "-3997.0d0" "-3997.0") (-3996 -3996.0d0 "-3996.0d0" "-3996.0") (-3995 -3995.0d0 "-3995.0
+PRINT.LONG-FLOAT.2 fail Actual value: ((4777265 4777265.0d0 "4777265.0d0" "4777265.0") (-8182203 -8182203.0d0 "-8182203.0d0" "-8182203.0") (6882464 6882464.0d0 "6882464.0d0" "6882464.0") (840997 840997.0d0 "840997.0d0" "840997.0") (5720808 5720808.0d0 "5720808.0d0
+PRINT.COMPLEX.2 fail Actual value: NIL
+PRINT.CHAR.4 fail Actual value: "#\\Space"
+PRINT.CHAR.8 stopped
+PRINT.CHAR.9 fail Actual value: ((286049 #\񅵡 "񅵡" COMMON-LISP-USER::񅵡 (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 35) (*PRINT-RADIX* T) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 20) (*PRINT-L
+PRINT.CHAR.10 fail Actual value: ((#\Space "#\\Space"))
+PRINT.SYMBOL.RANDOM.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input in a dispatching macro NIL]
+PRINT.SYMBOL.RANDOM.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\~]
+PRINT.SYMBOL.RANDOM.3 fail Actual value: ((CLASSIFY-ERROR** "Classify-Error**" COMMON-LISP-USER::CLASSIFY-ERROR** (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 10) (*PRINT-RADIX* T) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GEN
+PRINT.SYMBOL.RANDOM.4 fail Actual value: ((PRINT.ARRAY.2.5 "print.array.2.5" COMMON-LISP-USER::PRINT.ARRAY.2.5 (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 18) (*PRINT-RADIX* T) (*PRINT-CASE* :DOWNCASE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* NIL) (*PRINT-GENS
+PRINT.SYMBOL.PREFIX.3 fail Actual value: "ABC"
+PRINT.STRING.NIL.1 fail Actual value: "#()"
+PRINT.STRING.NIL.2 fail Actual value: "#()"
+PRINT.STRING.RANDOM.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+PRINT.CONS.5 fail Actual value: "(#:X . #:X)"
+PRINT.CONS.6 fail Actual value: "(#:X #:X #:X #:X)"
+PRINT.CONS.7 stopped
+PRINT.CONS.RANDOM.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.CONS.RANDOM.2 stopped
+PRINT.CONS.LEVEL.1 fail Actual value: "(#)"
+PRINT.CONS.LEVEL.3 fail Actual value: "((#))"
+PRINT.CONS.LEVEL.5 fail Actual value: "(#(#) #*1101 \"abc\")"
+PRINT.BACKQUOTE.RANDOM.1 fail Actual value: (((EIGENLISP-SYSTEM::QUASIQUOTE (A (EIGENLISP-SYSTEM::UNQUOTE B) (EIGENLISP-SYSTEM::UNQUOTE-SPLICING C) (D EIGENLISP-SYSTEM::UNQUOTE E) (EIGENLISP-SYSTEM::UNQUOTE .F) #(1 2 (EIGENLISP-SYSTEM::UNQUOTE P) (EIGENLISP-SYSTEM::UNQU
+PRINT.BACKQUOTE.RANDOM.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.BACKQUOTE.RANDOM.3 fail Actual value: (((EIGENLISP-SYSTEM::QUASIQUOTE ((EIGENLISP-SYSTEM::UNQUOTE .A) (EIGENLISP-SYSTEM::UNQUOTE .B))) "(quasiquote ((unquote .a) (unquote .b)))" (2117458717320429 ((56396304804 COMMON-LISP-USER::.A) (56396304804 COMMON-LISP-USER::.
+PRINT.BACKQUOTE.RANDOM.4 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.BACKQUOTE.RANDOM.5 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.BACKQUOTE.RANDOM.6 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\)]
+PRINT.BACKQUOTE.RANDOM.7 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\)]
+PRINT.BACKQUOTE.RANDOM.8 fail Actual value: (((EIGENLISP-SYSTEM::QUASIQUOTE) "(QUASIQUOTE)" (713317423798825) (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 31) (*PRINT-RADIX* NIL) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T
+PRINT.BACKQUOTE.RANDOM.10 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.BACKQUOTE.RANDOM.11 fail Actual value: (((EIGENLISP-SYSTEM::QUASIQUOTE #((EIGENLISP-SYSTEM::UNQUOTE A) (EIGENLISP-SYSTEM::UNQUOTE @B))) "(...)" (COMMON-LISP-USER::|...|) (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 18) (*PRINT-RADIX* T) (*PRINT-CASE* :UPC
+PRINT.BACKQUOTE.RANDOM.13 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.BACKQUOTE.RANDOM.14 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\)]
+PRINT.VECTOR.RANDOM.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+PRINT.VECTOR.RANDOM.2 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.VECTOR.RANDOM.3 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.VECTOR.RANDOM.4 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.VECTOR.LENGTH.2 fail Actual value: "#(1)"
+PRINT.VECTOR.LENGTH.4 fail Actual value: "#(a b c d e f g h)"
+PRINT.VECTOR.LENGTH.6 fail Actual value: ((2 (UNSIGNED-BYTE 2) #(2) "#(2)") (3 (UNSIGNED-BYTE 3) #(2) "#(2)") (4 (UNSIGNED-BYTE 4) #(2) "#(2)") (5 (UNSIGNED-BYTE 5) #(2) "#(2)") (6 (UNSIGNED-BYTE 6) #(2) "#(2)") (7 (UNSIGNED-BYTE 7) #(2) "#(2)") (8 (UNSIGNED-BYTE 8) #
+PRINT.VECTOR.LENGTH.7 fail Actual value: ((1 (SIGNED-BYTE 1) #(-1) "#(-1)") (2 (SIGNED-BYTE 2) #(-1) "#(-1)") (3 (SIGNED-BYTE 3) #(-1) "#(-1)") (4 (SIGNED-BYTE 4) #(-1) "#(-1)") (5 (SIGNED-BYTE 5) #(-1) "#(-1)") (6 (SIGNED-BYTE 6) #(-1) "#(-1)") (7 (SIGNED-BYTE 7) #(
+PRINT.VECTOR.LENGTH.8 fail Actual value: ((2 (UNSIGNED-BYTE 2) #(1 3 0 2) "#(1 3 0 2)") (3 (UNSIGNED-BYTE 3) #(1 3 0 2) "#(1 3 0 2)") (4 (UNSIGNED-BYTE 4) #(1 3 0 2) "#(1 3 0 2)") (5 (UNSIGNED-BYTE 5) #(1 3 0 2) "#(1 3 0 2)") (6 (UNSIGNED-BYTE 6) #(1 3 0 2) "#(1 3 0 2
+PRINT.VECTOR.LENGTH.9 fail Actual value: ((2 (SIGNED-BYTE 2) #(1 -2 0 -1) "#(1 -2 0 -1)") (3 (SIGNED-BYTE 3) #(1 -2 0 -1) "#(1 -2 0 -1)") (4 (SIGNED-BYTE 4) #(1 -2 0 -1) "#(1 -2 0 -1)") (5 (SIGNED-BYTE 5) #(1 -2 0 -1) "#(1 -2 0 -1)") (6 (SIGNED-BYTE 6) #(1 -2 0 -1) "
+PRINT.VECTOR.LEVEL.1 fail Actual value: "#()"
+PRINT.VECTOR.LEVEL.4 fail Actual value: "#(4 (#) 9 (#) (#) 0)"
+PRINT.VECTOR.LEVEL.5 fail Actual value: "(#(#))"
+PRINT.VECTOR.LEVEL.6 fail Actual value: "#(#(#))"
+PRINT.VECTOR.CIRCLE.1 stopped
+PRINT.ARRAY.0.1 fail Actual value: "#0A 0"
+PRINT.ARRAY.0.2 fail Actual value: "#0A A"
+PRINT.ARRAY.0.4 fail Actual value: "#0A 0"
+PRINT.ARRAY.0.5 fail Actual value: "#0A 0"
+PRINT.ARRAY.0.6 fail Actual value: "#0A 0"
+PRINT.ARRAY.0.8 fail Actual value: ((#0A 1 "#0A #o1" #0A 1 (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 8) (*PRINT-RADIX* T) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 20) (*PRINT-LENGTH* 6) (*PRINT-
+PRINT.ARRAY.2.21 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.ARRAY.2.22 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.ARRAY.2.23 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.ARRAY.2.24 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.ARRAY.2.25 fail Actual value: ((#2A((#\a #\a #\a #\a) (#\a #\a #\a #\a) (#\a #\a #\a #\a)) "#2A((a a a a) (a a a a) (a a a a))" #2A((10 10 10 10) (10 10 10 10) (10 10 10 10)) (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 22) (*PRINT-RADIX* T) (*PRIN
+PRINT.ARRAY.2.26 fail Actual value: #<SIMPLE-ERROR> [Reader error: unsupported dispatching macro character #\Space]
+PRINT.ARRAY.LENGTH.1 fail Actual value: "#2A(())"
+PRINT.ARRAY.LENGTH.3 fail Actual value: "#2A((1))"
+PRINT.ARRAY.LENGTH.5 fail Actual value: "#2A((a b c d e f g h))"
+PRINT.ARRAY.LENGTH.6 fail Actual value: "#2A((a b) (c d))"
+PRINT.ARRAY.LEVEL.1 fail Actual value: NIL
+PRINT.ARRAY.LEVEL.2 fail Actual value: "#2A(())"
+PRINT.ARRAY.LEVEL.5 fail Actual value: "#2A((4 (#)) (9 (#)) ((#) 0))"
+PRINT.ARRAY.LEVEL.6 fail Actual value: "(#2A((#)))"
+PRINT.ARRAY.LEVEL.7 fail Actual value: "#2A((#))"
+PRINT.ARRAY.LEVEL.8 fail Actual value: "#2A((#2A((#))))"
+PRINT.ARRAY.LEVEL.9 fail Actual value: "#2A((#2A((#))))"
+PRINT.ARRAY.CIRCLE.1 stopped
+PRINT.PATHNAME.1 fail Actual value: #<SIMPLE-ERROR> [Reader error: end of input NIL]
+PPRINT-DISPATCH.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-DISPATCH.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+SET-PPRINT-DISPATCH.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+SET-PPRINT-DISPATCH.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+SET-PPRINT-DISPATCH.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-PPRINT-DISPATCH is undefined.]
+PPRINT-FILL.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.11 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.12 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.13 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.14 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.15 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.RETURN-VALUES.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.RETURN-VALUES.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-FILL.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-FILL is undefined.]
+PPRINT-LINEAR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.11 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.12 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.13 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.14 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-LINEAR.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LINEAR is undefined.]
+PPRINT-TABULAR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.11 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.12 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.13 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.14 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.15 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.16 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.17 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.18 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.19 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.20 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.21 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.22 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.23 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.24 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.RETURN-VALUES.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.RETURN-VALUES.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-TABULAR.ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TABULAR is undefined.]
+PPRINT-INDENT.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.11 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.12 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.13 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.13A fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.14 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.15 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.16 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.17 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.18 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.19 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.20 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.21 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.22 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.23 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-INDENT.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-INDENT.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-INDENT is undefined.]
+PPRINT-LOGICAL-BLOCK.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.11 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.12 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.13 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.14 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.16 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.17 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.ERROR.1-UNSAFE fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.ERROR.2-UNSAFE fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-LOGICAL-BLOCK.ERROR.3-UNSAFE fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-EXIT-IF-LIST-EXHAUSTED.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-EXIT-IF-LIST-EXHAUSTED.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-EXIT-IF-LIST-EXHAUSTED.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-EXIT-IF-LIST-EXHAUSTED.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-POP.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.LINEAR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.MISER.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.11 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.12 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MISER.13 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.FILL.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.FILL.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.FILL.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.MANDATORY.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MANDATORY.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MANDATORY.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MANDATORY.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MANDATORY.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-NEWLINE.MANDATORY.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.ERROR.1-UNSAFE fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-NEWLINE.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-NEWLINE is undefined.]
+PPRINT-TAB.NON-PRETTY.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PPRINT-TAB.NON-PRETTY.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PPRINT-TAB.NON-PRETTY.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PPRINT-TAB.NON-PRETTY.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PPRINT-TAB.NON-PRETTY.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.NON-PRETTY.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.NON-PRETTY.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.NON-PRETTY.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.NIL.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.T.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.LINE.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.SECTION.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.LINE-RELATIVE.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.SECTION-RELATIVE.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-LOGICAL-BLOCK is undefined.]
+PPRINT-TAB.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PPRINT-TAB.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PPRINT-TAB.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PPRINT-TAB.ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function PPRINT-TAB is undefined.]
+PRINT-UNREADABLE-OBJECT.2 fail Actual value: ((0 (NIL) (NIL) "#<FIXNUM>" "#<FIXNUM X>") (#\Space (NIL) (NIL) "#<CHARACTER>" "#<CHARACTER X>") ("^@" (NIL) (NIL) "#<STRING>" "#<STRING X>") ((A B) (NIL) (NIL) "#<CONS>" "#<CONS X>") (#<ARITHMETIC-ERROR> (NIL) (NIL) "#<ARITHME
+PRINT-UNREADABLE-OBJECT.3 fail Actual value: ((0 (NIL) (NIL) "#<FOO>" "#<>") (#\Space (NIL) (NIL) "#<FOO>" "#<>") ("^@" (NIL) (NIL) "#<FOO>" "#<>") ((A B) (NIL) (NIL) "#<FOO>" "#<>") (#<ARITHMETIC-ERROR> (NIL) (NIL) "#<FOO>" "#<>") (#<PACKAGE "COMMON-LISP"> (NIL) (NIL) "#
+PRINT-UNREADABLE-OBJECT.4 fail Actual value: ((0 (NIL) "#<FIXNUM FOO>") (#\Space (NIL) "#<CHARACTER FOO>") ("^@" (NIL) "#<STRING FOO>") ((A B) (NIL) "#<CONS FOO>") (#<ARITHMETIC-ERROR> (NIL) "#<ARITHMETIC-ERROR FOO>") (#<PACKAGE "COMMON-LISP"> (NIL) "#<PACKAGE FOO>") (#(N
+PRINT-UNREADABLE-OBJECT.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [The assertion (SIGNALS-ERROR (PRINT-UNREADABLE-OBJECT ('0 *STANDARD-OUTPUT*)) PRINT-NOT-READABLE) failed.]
+PRINC-TO-STRING.1 fail Actual value: (((#(#:|odjJMxLV2VS| #:G 2666599 #:G #:|9a| #:|6NVA36iMwQNDiB| #\b #\@ 5291206414 #:襥ﲴﾮؙ銳斟?鑣ܟ) . #(#:|| #:|bBB| 9425191 -153 DOLIST "bBABBBbAbBbabbB" "ABA" "EaTgVVTICK" -58201/84849 "BBaAabAaBBbbBaABAA")) "(#<OBJECT> . #<OBJEC
+PRINT-LEVEL.3 fail Actual value: "#(# # # #)"
+PRINT-LEVEL.8 fail Actual values: "#S(PRINT-LEVEL-STRUCT)" "#S(PRINT-LEVEL-STRUCT)" "#S(PRINT-LEVEL-STRUCT)"
+PRINT-LEVEL.9 fail Actual values: "#S(PRINT-LEVEL-STRUCT)" "#S(PRINT-LEVEL-STRUCT)" "#S(PRINT-LEVEL-STRUCT)"
+PRINT-LENGTH.8 fail Actual values: "#(A B C D E F)" "#(A B C D E F)" "#(A B C D E F)" "#(A B C D E F)" "#(A B C D E F)" "#(A B C D E F)" "#(A B C D E F)" "#(A B C D E F)" "#(A B C D E F)"
+PRINT-LENGTH.11 fail Actual value: ("#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)")
+not-loaded auxiliary/printer-aux.lsp (EVAL-WHEN |...|) The compiled file /home/claude/ansi-test/auxiliary/random-aux.fasl was compiled for another version of EigenLisp.
+not-loaded auxiliary/printer-aux.lsp (DEFUN CL-TEST::PARSE-ESCAPED-STRING) No block named NIL
+not-loaded printer/format/load.lsp (LOAD "format/format-c.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/formatter-c.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-percent.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-ampersand.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-page.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-tilde.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-r.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-d.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-b.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-o.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-x.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-f.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-e.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-a.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-s.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-underscore.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-logical-block.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-i.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-slash.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-t.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-justify.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-goto.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-conditional.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-brace.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-question.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-paren.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-p.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-circumflex.lsp") #<FILE-ERROR>
+not-loaded printer/format/load.lsp (LOAD "format/format-newline.lsp") #<FILE-ERROR>

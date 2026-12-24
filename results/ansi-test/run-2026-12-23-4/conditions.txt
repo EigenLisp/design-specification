@@ -1,0 +1,62 @@
+CONDITION.2 fail Actual value: ((PRINT-NOT-READABLE ERROR) (PRINT-NOT-READABLE SERIOUS-CONDITION) (PRINT-NOT-READABLE CONDITION))
+ERROR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+ERROR.9 fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+ERROR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+ERROR.11 fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+ERROR.12 fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+CERROR.2A fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+CERROR.4A fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+CERROR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+WARN.12 fail Actual values: NIL NIL
+WARN.13 fail Actual values: NIL NIL
+WARN.14 fail Actual values: NIL NIL
+WARN.16 fail Actual values: NIL NIL
+WARN.17 fail Actual values: NIL NIL
+WARN.18 fail Actual value: #<SIMPLE-ERROR> []
+WARN.19 fail Actual value: #<UNDEFINED-FUNCTION> [The function FORMATTER is undefined.]
+HANDLER-CASE.28 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+CONDITION-6-SLOTS.5 fail Actual value: NIL
+CONDITION-7-SLOTS.4 fail Actual value: NIL
+COMPUTE-RESTARTS.2 fail Actual value: #<SIMPLE-ERROR> [No class named RESTART]
+COMPUTE-RESTARTS.9 fail Actual values: (#<RESTART> #<RESTART>) (FOO FOO)
+RESTART-BIND.16 fail Actual values: "#<RESTART>" 1
+RESTART-BIND.24 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+RESTART-CASE.20 fail Actual value: "#<RESTART>"
+RESTART-CASE.21 fail Actual value: "#<RESTART>"
+RESTART-CASE.22 fail Actual value: "#<RESTART>"
+RESTART-CASE.25 fail Actual value: BAD
+RESTART-CASE.26 fail Actual value: BAD
+RESTART-CASE.27 fail Actual value: BAD
+RESTART-CASE.28 fail Actual value: BAD
+RESTART-CASE.29 fail Actual value: BAD
+RESTART-CASE.30 fail Actual value: BAD
+RESTART-CASE.31 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+RESTART-CASE.33 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+RESTART-CASE.34 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+WITH-CONDITION-RESTARTS.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+WITH-CONDITION-RESTARTS.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+WITH-CONDITION-RESTARTS.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+WITH-CONDITION-RESTARTS.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+WITH-CONDITION-RESTARTS.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+WITH-CONDITION-RESTARTS.6 fail Actual value: BAD
+WITH-CONDITION-RESTARTS.8 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+ABORT.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+ABORT.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+ABORT.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+MUFFLE-WARNING.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+MUFFLE-WARNING.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+MUFFLE-WARNING.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+CONTINUE.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+CONTINUE.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+CONTINUE.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+STORE-VALUE.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+STORE-VALUE.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+STORE-VALUE.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+USE-VALUE.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+USE-VALUE.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+USE-VALUE.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function WITH-CONDITION-RESTARTS is undefined.]
+MAKE-CONDITION.1 fail Actual value: #<SIMPLE-ERROR> [No class named PRINT-NOT-READABLE]
+MAKE-CONDITION.2 fail Actual value: #<SIMPLE-ERROR> [No class named PRINT-NOT-READABLE]
+MAKE-CONDITION.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+MAKE-CONDITION.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+not-loaded auxiliary/types-aux.lsp (DEFUN CL-TEST::TYPES.9-BODY) The list does not match the lambda list: (((LIST T1 X T2) RESULT-LIST :TEST #'EQUAL) (EIGENLISP-SYSTEM::OBJECT EIGENLISP-SYSTEM::PLACE))

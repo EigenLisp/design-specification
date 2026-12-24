@@ -1,0 +1,38 @@
+EVAL-AND-COMPILE-MACROS fail Actual value: (LAMBDA DEFINE-SYMBOL-MACRO)
+COMPILE.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function COMPILED-FUNCTION-P is undefined.]
+CONSTANTP.11 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+LAMBDA.MACRO.1 fail Actual value: NIL
+LAMBDA.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+LAMBDA.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+LAMBDA.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+DEFINE-COMPILER-MACRO.1 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFINE-COMPILER-MACRO.4 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFINE-COMPILER-MACRO.7 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFINE-COMPILER-MACRO.8 fail Actual value: #<UNBOUND-VARIABLE> [The variable X is unbound.]
+DEFINE-SYMBOL-MACRO.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+DEFINE-SYMBOL-MACRO.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+DEFINE-SYMBOL-MACRO.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+DEFMACRO.4 fail Actual value: :BAD
+DEFMACRO.7 fail Actual value: #<SIMPLE-ERROR> [Misplaced lambda list keyword: &WHOLE]
+DEFMACRO.15 fail Actual value: #<TYPE-ERROR> [The value (BAR . BAZ) is not of type SYMBOL.]
+DEFMACRO.17 fail Actual value: (%M)
+DEFMACRO.17A fail Actual value: (%M)
+SYMBOL-MACROLET.ERROR.1 fail Actual values: NIL 20
+SYMBOL-MACROLET.ERROR.2 fail Actual values: NIL A
+SYMBOL-MACROLET.ERROR.3 fail Actual values: NIL 19
+IGNORABLE.6 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %F)]
+IGNORABLE.8 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %F)]
+MACROEXPAND.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACROEXPAND.4 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACROEXPAND-1.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACROEXPAND-1.4 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACRO-FUNCTION.1 fail Actual value: (CCASE DEFINE-SYMBOL-MACRO FORMATTER LAMBDA PPRINT-LOGICAL-BLOCK PROG PROG* STEP TRACE UNTRACE CTYPECASE WITH-CONDITION-RESTARTS WITH-HASH-TABLE-ITERATOR)
+MACRO-FUNCTION.2 fail Actual value: (CCASE DEFINE-SYMBOL-MACRO FORMATTER LAMBDA PPRINT-LOGICAL-BLOCK PROG PROG* STEP TRACE UNTRACE CTYPECASE WITH-CONDITION-RESTARTS WITH-HASH-TABLE-ITERATOR)
+MACRO-FUNCTION.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACRO-FUNCTION.7 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACRO-FUNCTION.8 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.9 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.10 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.11 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACRO-FUNCTION.14 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.15 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]

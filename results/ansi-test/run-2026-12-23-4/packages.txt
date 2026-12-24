@@ -1,0 +1,53 @@
+PACKAGE-NAME.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: 0]
+PACKAGE-NICKNAMES.9 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: 10]
+PACKAGE-NICKNAMES.9A fail Actual value: #<SIMPLE-ERROR> [Not a string designator: 10]
+PACKAGE-NICKNAMES.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: 0]
+INTERN.3 fail Actual value: #<TYPE-ERROR> [The value #() is not of type STRING.]
+EXPORT.4 fail Actual value: T
+EXPORT.5 fail Actual value: T
+DELETE-PACKAGE.5 fail Actual value: #<SIMPLE-ERROR> [No block named NIL]
+MAKE-PACKAGE.ERROR.1 fail Actual value: FAIL
+MAKE-PACKAGE.ERROR.2 fail Actual value: FAIL
+MAKE-PACKAGE.ERROR.3 fail Actual value: FAIL
+MAKE-PACKAGE.ERROR.4 fail Actual value: FAIL
+UNINTERN.8 fail Actual value: NIL
+DEFPACKAGE.4 fail Actual value: 3
+DEFPACKAGE.5 fail Actual value: (T T T T T T T NIL)
+DEFPACKAGE.6 fail Actual value: ((T T T T T T T NIL) (T T T T T T T NIL))
+DEFPACKAGE.7 fail Actual value: ((T T T T T T T NIL) (T T T T T T T NIL) (T T T T T T T NIL))
+DEFPACKAGE.8 fail Actual value: (((T T T T T T T T T NIL) (T T T T T T T T T NIL) (T T T T T T T T T NIL)) ((T T T T T T T T T NIL) (T T T T T T T T T NIL) (T T T T T T T T T NIL)) ((T T T T T T T T T NIL) (T T T T T T T T T NIL) (T T T T T T T T T NIL)))
+DEFPACKAGE.13 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.14 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.15 fail Actual value: #<SIMPLE-ERROR> [A package already has the name "A"]
+DEFPACKAGE.16 fail Actual value: #<SIMPLE-ERROR> [A package already has the name "Q"]
+DEFPACKAGE.17 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.18 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.19 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.20 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.21 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.22 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.23 fail Actual values: NIL #<PACKAGE "H">
+DEFPACKAGE.24 fail Actual value: FAIL
+DEFPACKAGE.25 fail Actual value: FAIL
+DEFPACKAGE.26 fail Actual value: #<SIMPLE-ERROR> [No block named NIL]
+DO-SYMBOLS.4 fail Actual value: (DS1:A DS2:A DS1:B DS3:B DS2:G DS2:H DS3:I DS3:J DS3:K DS3::L DS3::M)
+DO-SYMBOLS.5 fail Actual value: (DS1:A DS1:B DS3:B DS2::F DS2:G DS3:I DS3:J DS3:K DS4::X DS4::Y DS4::Z)
+DO-SYMBOLS.8 fail Actual value: #<SIMPLE-ERROR> [No tag BAR]
+DO-SYMBOLS.17 fail Actual value: :BAD
+DO-EXTERNAL-SYMBOLS.8 fail Actual value: #<SIMPLE-ERROR> [No tag BAR]
+DO-EXTERNAL-SYMBOLS.17 fail Actual value: :BAD
+DO-ALL-SYMBOLS.4 fail Actual value: :BAD
+DO-ALL-SYMBOLS.6 fail Actual value: :BAD
+DO-ALL-SYMBOLS.7 fail Actual value: :BAD2
+DO-ALL-SYMBOLS.8 fail Actual value: :BAD2
+DO-ALL-SYMBOLS.9 fail Actual value: NIL
+DO-ALL-SYMBOLS.11 fail Actual value: :BAD
+DO-ALL-SYMBOLS.12 fail Actual value: :BAD1
+IMPORT.ERROR.3 fail Actual values: NIL T
+not-loaded packages/in-package.lsp (CL-TEST::DEF-IN-PACKAGE-TEST CL-TEST::IN-PACKAGE.7) The variable NAME is unbound.
+not-loaded packages/in-package.lsp (CL-TEST::DEF-IN-PACKAGE-TEST CL-TEST::IN-PACKAGE.8) The variable NAME is unbound.
+not-loaded packages/in-package.lsp (CL-TEST::DEF-IN-PACKAGE-TEST CL-TEST::IN-PACKAGE.9) The variable NAME is unbound.
+not-loaded packages/in-package.lsp (CL-TEST::DEF-IN-PACKAGE-TEST CL-TEST::IN-PACKAGE.10) The variable NAME is unbound.
+not-loaded packages/in-package.lsp (CL-TEST::DEF-IN-PACKAGE-TEST CL-TEST::IN-PACKAGE.11) The variable NAME is unbound.
+not-loaded packages/in-package.lsp (CL-TEST::DEF-IN-PACKAGE-TEST CL-TEST::IN-PACKAGE.12) The variable NAME is unbound.
+not-loaded packages/in-package.lsp (CL-TEST::DEF-IN-PACKAGE-TEST CL-TEST::IN-PACKAGE.13) The variable NAME is unbound.
