@@ -99,3 +99,17 @@ Decided 2026-12-23. The standard requires of `random` only an approximately unif
 1. **Generator.** The generator of `random` is xoshiro256++, the default generator of Julia, with a state of four 64-bit words, seeded through SplitMix64.
 2. **Seeding.** `(make-random-state t)` seeds a state from the entropy of the operating system, through a primitive of the VLM (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 7.8). The initial `*random-state*` is seeded from a fixed value, so that a fresh Core gives the same sequence.
 3. **Printing.** A random state prints as `#S(random-state :state #(w0 w1 w2 w3))` and is read back by `#S`.
+
+## 2.11 Instance Identity Across Changes of Class
+
+Decided 2026-12-25. `change-class` keeps the identity of an instance while changing its class and its set of slots ([CLHS 7.2](https://www.lispworks.com/documentation/HyperSpec/Body/07_b.htm)), and a redefined class updates its instances no later than the next access to one of their slots ([CLHS 4.3.6](https://www.lispworks.com/documentation/HyperSpec/Body/04_cf.htm)). An instance of Core is one object of fixed size holding its class and its slots.
+
+1. **Forwarding.** The VLM provides forwarding objects (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 3.5): an instance whose set of slots changes is replaced by a new instance, and the old one forwards to it. The alternative, rejected, was an instance holding its class and a separate vector of slots, as in PCL, which costs an indirection on every access to a slot, where forwarding costs a test only on access through an instance pointer.
+2. **Class versions.** Each instance records the version of its class's layout of slots at the time it was made or last updated. Core compares it with the class's current version on access to a slot, and updates an instance whose version is older, as `make-instances-obsolete` and the redefinition of a class require.
+
+## 2.12 The Local Time Zone
+
+Decided 2026-12-25. The decoding and encoding of universal time use the local time zone of the host, where earlier Core used Greenwich Mean Time.
+
+1. **Windows.** The VLM provides a primitive `time-zone`, which on Windows gives the information of `GetTimeZoneInformation` (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 7.8).
+2. **Linux.** No system call of Linux gives the local time zone reliably. Core reads the variable `TZ`, and otherwise the file `/etc/localtime`, in the format TZif, as the C libraries of Linux do; `time-zone` fails there, as `name-server` does.
