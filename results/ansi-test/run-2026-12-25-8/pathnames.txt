@@ -1,0 +1,34 @@
+PATHNAMES-PRINT-AND-READ-PROPERLY fail Actual value: ((#P"foo" "#P\"foo\"" #P"foo") (#P"FOO" "#P\"FOO\"" #P"FOO") (#P"bar" "#P\"bar\"" #P"bar") (#P"foo.txt" "#P\"foo.txt\"" #P"foo.txt") (#P"bar.txt" "#P\"bar.txt\"" #P"bar.txt") (#P"XYZ.TXT" "#P\"XYZ.TXT\"" #P"XYZ.TXT") (#P"*" "#
+PATHNAME.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PATHNAME.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+MAKE-PATHNAME-ERROR-ABSOLUTE-UP fail Actual values: NIL (#P"/../")
+MAKE-PATHNAME-ERROR-ABSOLUTE-BACK fail Actual values: NIL (#P"/../")
+MAKE-PATHNAME-ERROR-RELATIVE-WILD-INFERIORS-UP fail Actual values: NIL 266
+MAKE-PATHNAME-ERROR-ABSOLUTE-WILD-INFERIORS-BACK stopped
+MAKE-PATHNAME-ERROR-RELATIVE-WILD-INFERIORS-BACK fail Actual values: NIL (#P"/home/claude/common-lisp-core/../" #P"/home/claude/common-lisp-core/src/../" #P"/home/claude/common-lisp-core/.github/../" #P"/home/claude/common-lisp-core/.github/workflows/../" #P"/home/claude/common-lisp-core/.git/
+PATHNAME-HOST.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-DEVICE.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-DIRECTORY.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-NAME.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-TYPE.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-VERSION.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+LOGICAL-PATHNAME.3 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/temp.dat" failed: No such file or directory (error 2).]
+LOGICAL-PATHNAME.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+LOGICAL-PATHNAME.ERROR.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+LOGICAL-PATHNAME.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [The stream has no pathname: #<STREAM>]
+LOGICAL-PATHNAME.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [The stream has no pathname: #<STREAM>]
+LOGICAL-PATHNAME.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [The stream has no pathname: #<STREAM>]
+LOGICAL-PATHNAME.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [The stream has no pathname: #<STREAM>]
+LOGICAL-PATHNAME.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [The stream has no pathname: #<STREAM>]
+LOGICAL-PATHNAME.ERROR.9 fail Actual value: #<SIMPLE-ERROR> [The stream has no pathname: #<STREAM>]
+FILE-NAMESTRING.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+DIRECTORY-NAMESTRING.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+HOST-NAMESTRING.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENOUGH-NAMESTRING.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+WILD-PATHNAME-P.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+WILD-PATHNAME-P.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+MERGE-PATHNAMES.7 fail Actual values: T T T T T T NIL
+PATHNAME-MATCH-P.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-MATCH-P.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-MATCH-P.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
+PATHNAME-MATCH-P.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: (A B)]
