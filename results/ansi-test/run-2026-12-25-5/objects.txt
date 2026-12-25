@@ -1,0 +1,182 @@
+CLASS-04.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CLASS-04> A B).]
+CLASS-05.1 fail Actual value: #<UNBOUND-SLOT> [The slot S3 of #<CLASS-05> is unbound.]
+CLASS-07.5 fail Actual values: T X NIL
+CLASS-07.9 fail Actual values: T NIL Y
+CLASS-13.1 fail Actual value: #<UNBOUND-SLOT> [The slot S1 of #<CLASS-13> is unbound.]
+CLASS-14.1 fail Actual value: #<UNBOUND-SLOT> [The slot S1 of #<CLASS-14> is unbound.]
+CLASS-18.4 fail Actual value: X
+CLASS-18.5 fail Actual value: X
+CLASS-20.3 fail Actual values: A A NIL
+CLASS-21.4 fail Actual values: 11 Y 11 20
+CLASS-21.5 fail Actual values: 11 21 11 21
+CLASS-0203.1 fail Actual value: #<UNBOUND-SLOT> [The slot A of #<CLASS-0204> is unbound.]
+CLASS-0203.2 fail Actual value: #<UNBOUND-SLOT> [The slot A of #<CLASS-0204> is unbound.]
+CLASS-REDEFINITION.1 fail Actual values: NIL NIL CLASS-0209A CLASS-0209B X X
+CLASS-REDEFINITION.2 fail Actual value: (NIL NIL NIL CLASS-0210A CLASS-0210B CLASS-0210C (X X NIL NIL Y X Y NIL Z X Y Z))
+CLASS-REDEFINITION.3 fail Actual values: NIL NIL CLASS-REDEF-03A CLASS-REDEF-03B X X
+CLASS-0212.4 fail Actual values: T T X Y
+CLASS-0303.1 fail Actual value: #<UNBOUND-SLOT> [The slot A of #<CLASS-0303C> is unbound.]
+CLASS-0305.1 fail Actual value: X
+CLASS-0309.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+CLASS-0310.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+DEFCLASS.ERROR.1 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.2 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.3 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.4 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.5 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.6 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.7 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.8 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.9 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.10 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.11 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.12 fail Actual value: #<SIMPLE-ERROR> [Unsupported slot option: #:G]
+DEFCLASS.ERROR.13 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.14 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.15 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.16 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.17 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.18 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.19 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.20 fail Actual values: NIL #<CLASS>
+DEFCLASS.ERROR.21 fail Actual value: #<SIMPLE-ERROR> [Unsupported slot option: #:UNKNOWN-SLOT-OPTION]
+DEFCLASS.ERROR.22 fail Actual values: NIL #<CLASS>
+DEFCLASS.FORWARD-REF.1 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+DEFCLASS.FORWARD-REF.2 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+DEFCLASS.FORWARD-REF.3 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+DEFCLASS.FORWARD-REF.4 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+ENSURE-GENERIC-FUNCTION.1 fail Actual values: NIL #<GENERIC-FUNCTION>
+ENSURE-GENERIC-FUNCTION.4 fail Actual values: NIL NIL NIL T
+ENSURE-GENERIC-FUNCTION.5 fail Actual values: NIL NIL NIL T
+ENSURE-GENERIC-FUNCTION.6 fail Actual values: NIL NIL T NIL
+ENSURE-GENERIC-FUNCTION.7 fail Actual values: ((X :A) (2 :B) (3/2 :C)) NIL ((X :A) (2 :B) (3/2 :C))
+ENSURE-GENERIC-FUNCTION.8 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :ARGUMENT-PRECEDENCE-ORDER]
+ENSURE-GENERIC-FUNCTION.9 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :METHOD-CLASS]
+ENSURE-GENERIC-FUNCTION.10 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :GENERIC-FUNCTION-CLASS]
+ENSURE-GENERIC-FUNCTION.11 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+ENSURE-GENERIC-FUNCTION.12 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :DOCUMENTATION]
+ENSURE-GENERIC-FUNCTION.13 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :DECLARE]
+ENSURE-GENERIC-FUNCTION.14 fail Actual values: (C (C . B)) NIL (C (C . B))
+ALLOCATE-INSTANCE.4 fail Actual value: #<UNBOUND-SLOT> [The slot B of #<ALLOCATE-INSTANCE-CLASS-02> is unbound.]
+REINITIALIZE-INSTANCE.ERROR.1 fail Actual value: #<CLASS-01>
+SHARED-INITIALIZE.5.3 fail Actual value: #<UNBOUND-SLOT> [The slot A of #<SHARED-INIT-CLASS-05> is unbound.]
+SHARED-INITIALIZE.5.4 fail Actual value: #<UNBOUND-SLOT> [The slot A of #<SHARED-INIT-CLASS-05> is unbound.]
+SHARED-INITIALIZE.6.6 fail Actual values: (NIL NIL) T (T T) W Z
+SHARED-INITIALIZE.ERROR.3 fail Actual values: NIL #<SHARED-INIT-CLASS-01>
+SHARED-INITIALIZE.ERROR.4 fail Actual values: NIL #<SHARED-INIT-CLASS-01>
+CHANGE-CLASS.1.1 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS>).]
+CHANGE-CLASS.1.2 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS>).]
+CHANGE-CLASS.1.3 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS>).]
+CHANGE-CLASS.1.4 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS>).]
+CHANGE-CLASS.1.5 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> :B2 8 :C2 76).]
+CHANGE-CLASS.1.6 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> :B2 19 :B2 34).]
+CHANGE-CLASS.1.7 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> :ALLOW-OTHER-KEYS NIL).]
+CHANGE-CLASS.1.8 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> :ALLOW-OTHER-KEYS T).]
+CHANGE-CLASS.1.9 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> :ALLOW-OTHER-KEYS T :NONSENSE T).]
+CHANGE-CLASS.1.10 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> :BAD 0 :ALLOW-OTHER-KEYS T :ALLOW-OTHER-KEYS NIL :NONSENSE T).]
+CHANGE-CLASS.1.12 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> CHANGE-CLASS-CLASS-01B :C2 3).]
+CHANGE-CLASS.2.1 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-02A> #<CLASS>).]
+CHANGE-CLASS.2.2 fail Actual value: #<UNBOUND-SLOT> [The slot A of #<CHANGE-CLASS-CLASS-02A> is unbound.]
+CHANGE-CLASS.2.3 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-02A> #<CLASS>).]
+CHANGE-CLASS.3.1 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-03A> #<CLASS>).]
+CHANGE-CLASS.3.2 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-03A> #<CLASS>).]
+CHANGE-CLASS.4.1 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-04A> #<CLASS>).]
+CHANGE-CLASS.4.2 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-04A> #<CLASS> :A2 Z).]
+CHANGE-CLASS.4.3 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-04A> #<CLASS>).]
+CHANGE-CLASS.4.4 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-04A> #<CLASS> :C2 K).]
+CHANGE-CLASS.4.5 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-04B> #<CLASS>).]
+CHANGE-CLASS.6.1 fail Actual value: #<SIMPLE-ERROR> [The method #<METHOD> of #<FUNCTION> has no next method, called with the arguments (#<CHANGE-CLASS-CLASS-06> #<CLASS>).]
+CHANGE-CLASS.6.2 fail Actual value: #<SIMPLE-ERROR> [The method #<METHOD> of #<FUNCTION> has no next method, called with the arguments (#<CHANGE-CLASS-CLASS-06> #<CLASS>).]
+CHANGE-CLASS.7.1 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-07> #<CLASS>).]
+CHANGE-CLASS.7.2 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-07> #<CLASS> :A 10).]
+CHANGE-CLASS.7.3 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-07> #<CLASS> :B 10).]
+CHANGE-CLASS.7.4 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-07> #<CLASS>).]
+CHANGE-CLASS.7.5 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-07> #<CLASS> :ALLOW-OTHER-KEYS NIL).]
+CHANGE-CLASS.7.6 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-07> #<CLASS> :ALLOW-OTHER-KEYS T).]
+CHANGE-CLASS.8.1 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-08> #<CLASS>).]
+CHANGE-CLASS.8.2 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-08> #<CLASS>).]
+CHANGE-CLASS.8.3 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-08> #<CLASS> :A 12 :B 17).]
+CHANGE-CLASS.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> :C2).]
+CHANGE-CLASS.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<CHANGE-CLASS-CLASS-01A> #<CLASS> (NONSENSE) A).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.1 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.2 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.3 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.4 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.5 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.6 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.7 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+UPDATE-INSTANCE-FOR-DIFFERENT-CLASS.8 fail Actual value: #<SIMPLE-ERROR> [No method of the generic function #<FUNCTION> applies to the arguments (#<UIFDC-CLASS-01A> #<CLASS>).]
+MAKE-INSTANCE.ERROR.2 fail Actual values: NIL #<MAKE-INSTANCE-CLASS-01>
+MAKE-INSTANCE.ERROR.3 fail Actual value: T
+MAKE-INSTANCE.ERROR.4 fail Actual value: T
+MAKE-INSTANCES-OBSOLETE.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-INSTANCES-OBSOLETE is undefined.]
+MAKE-INSTANCES-OBSOLETE.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-INSTANCES-OBSOLETE is undefined.]
+MAKE-INSTANCES-OBSOLETE.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-INSTANCES-OBSOLETE is undefined.]
+MAKE-INSTANCES-OBSOLETE.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function MAKE-INSTANCES-OBSOLETE is undefined.]
+MAKE-LOAD-FORM.10 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MAKE-LOAD-FORM.11 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MAKE-LOAD-FORM.12 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MAKE-LOAD-FORM.ORDER.8 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+MAKE-LOAD-FORM.ORDER.13 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+MAKE-LOAD-FORM.ORDER.14 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+DEFGENERIC.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [DEFGENERIC-TESTFN-01 names an ordinary function, not a generic function.]
+DEFGENERIC.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [DEFGENERIC-TESTMACRO-02 names a macro or a special operator, not a generic function.]
+DEFGENERIC.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [BLOCK names a macro or a special operator, not a generic function.]
+DEFGENERIC.ERROR.4 fail Actual values: NIL #<FUNCTION>
+DEFGENERIC.ERROR.5 fail Actual values: NIL #<FUNCTION>
+DEFGENERIC.ERROR.6 fail Actual values: NIL #<FUNCTION>
+DEFGENERIC.ERROR.7 fail Actual value: :BAD
+DEFGENERIC.ERROR.8 fail Actual values: NIL #<FUNCTION>
+DEFGENERIC.ERROR.9 fail Actual value: :BAD
+DEFGENERIC.ERROR.10 fail Actual value: :BAD
+DEFGENERIC.ERROR.11 fail Actual value: :BAD
+DEFGENERIC.ERROR.12 fail Actual value: :BAD
+DEFGENERIC.ERROR.13 fail Actual value: :BAD
+DEFGENERIC.ERROR.14 fail Actual value: :BAD
+DEFGENERIC.ERROR.15 fail Actual value: :BAD
+DEFGENERIC.ERROR.16 fail Actual value: :BAD
+DEFGENERIC.ERROR.17 fail Actual value: :BAD
+DEFGENERIC.ERROR.18 fail Actual value: :BAD
+DEFGENERIC.ERROR.19 fail Actual value: :BAD
+DEFGENERIC.ERROR.20 fail Actual values: NIL (1 NIL)
+DEFGENERIC.ERROR.21 fail Actual values: NIL (X NIL)
+DEFGENERIC.ERROR.22 fail Actual value: #<FUNCTION>
+DEFGENERIC.4 fail Actual values: T T (1 A) (2 B) (B A)
+DEFGENERIC.32 fail Actual value: :BAD
+DEFGENERIC.33 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF APPLY)]
+DEFGENERIC-METHOD-COMBINATION.NCONC.5 fail Actual values: (FOO (A B D)) (FOO (B D)) (B D) (C D) (D . E)
+FIND-CLASS.1 fail Actual value: #<SIMPLE-ERROR> [No class named METHOD-COMBINATION]
+FIND-CLASS.2 fail Actual value: #<SIMPLE-ERROR> [No class named METHOD-COMBINATION]
+FIND-CLASS.3 fail Actual value: #<SIMPLE-ERROR> [No class named METHOD-COMBINATION]
+FIND-CLASS.7 fail Actual value: #<SIMPLE-ERROR> [No class named METHOD-COMBINATION]
+FIND-CLASS.8 fail Actual value: #<SIMPLE-ERROR> [No class named METHOD-COMBINATION]
+FIND-CLASS.9 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+FIND-CLASS.10 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+FIND-CLASS.13 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+FIND-CLASS.16 fail Actual values: 0 T T
+FIND-CLASS.17 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+CALL-NEXT-METHOD.ERROR.1 fail Actual value: NIL
+CALL-NEXT-METHOD.ERROR.2 fail Actual value: :BAD
+DEFINE-METHOD-COMBINATION-LONG.11.2 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+DEFINE-METHOD-COMBINATION-LONG.11.3 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+DEFINE-METHOD-COMBINATION-LONG.11.4 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+FIND-METHOD.ERROR.9 fail Actual value: NIL
+FIND-METHOD.ERROR.10 fail Actual value: NIL
+ADD-METHOD.1 fail Actual value: #<SIMPLE-ERROR> [#<METHOD> is a method of another generic function, #<FUNCTION>.]
+ADD-METHOD.2 fail Actual value: #<SIMPLE-ERROR> [#<METHOD> is a method of another generic function, #<FUNCTION>.]
+SETF-CLASS-NAME.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+SETF-CLASS-NAME.2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF CLASS-NAME)]
+DEFMETHOD.ERROR.1 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.2 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.3 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.4 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.5 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.6 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.7 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.8 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.9 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.10 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.11 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.12 fail Actual values: NIL #<METHOD>
+DEFMETHOD.ERROR.14 fail Actual values: T NIL NIL NIL
+DEFMETHOD.ERROR.15 fail Actual values: NIL NIL NIL

@@ -1,0 +1,6 @@
+DESCRIBE.2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF VALUES)]
+DESCRIBE.4 stopped
+GET-INTERNAL-REAL-TIME.1 fail Actual value: NIL
+GET-INTERNAL-RUN-TIME.1 fail Actual value: NIL
+DOCUMENTATION.SYMBOL.SETF.1 fail Actual value: #<UNBOUND-VARIABLE> [The variable G is unbound.]
+DOCUMENTATION.SYMBOL.SETF.2 fail Actual value: #<UNBOUND-VARIABLE> [The variable G is unbound.]
