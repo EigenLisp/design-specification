@@ -1,0 +1,70 @@
+DOLIST.17 fail Actual value: :BAD
+DOTIMES.8 fail Actual value: 1
+LOOP-FINISH.ERROR.1 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+LOOP.1.6 fail Actual value: NIL
+LOOP.1.17 fail Actual value: (1 2 3 4 5 6)
+LOOP.1.19 fail Actual value: (1 3 5 7 9)
+LOOP.1.30 fail Actual values: (0 2 4 6 8) 1 2 3 3
+LOOP.1.31 fail Actual values: (0 2 4 6 8) 1 2 3 3
+LOOP.1.32 fail Actual values: (0 2 4 6 8) 1 2 3 3
+LOOP.1.40 fail Actual value: 6
+LOOP.1.41 fail Actual value: 5
+LOOP.1.42 fail Actual value: -1
+LOOP.1.43 fail Actual value: 0
+LOOP.1.50 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.1.51 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.1.52 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.1.53 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.1.54 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.1.55 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.1.56 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.1.60 fail Actual value: NIL
+LOOP.1.61 fail Actual value: NIL
+LOOP.2.14 fail Actual values: NIL (D E F)
+LOOP.2.15 fail Actual values: NIL ((B) (D))
+LOOP.3.14 fail Actual values: NIL ((D E F) (E F) (F))
+LOOP.3.15 fail Actual values: NIL (((C D)) NIL)
+LOOP.4.6 fail Actual values: NIL 0
+LOOP.4.7 fail Actual values: NIL (BLOCK NIL (LET* ((X NIL) (X NIL)) (LET* ((#:ACCUMULATOR 0)) (LET* ((#:TAIL NIL)) (LET* ((#:FIRST T)) (TAGBODY (LET ((#:PART '(NIL NIL NIL))) (SETQ X (CAR #:PART)) (SETQ X (CDR #:PART))) #:NEXT (WHEN X (GO EIGENLISP-SYSTE
+LOOP.4.8 fail Actual values: NIL (BLOCK NIL (LET* ((X NIL)) (LET* ((X NIL)) (LET* ((#:ACCUMULATOR 0)) (LET* ((#:TAIL NIL)) (LET* ((#:FIRST T)) (TAGBODY (SETQ X '(NIL NIL NIL)) (SETQ X 1) #:NEXT (WHEN X (SETQ #:ACCUMULATOR (+ #:ACCUMULATOR 1))) (WHEN T (G
+LOOP.5.ERROR.1 fail Actual values: NIL (Y V)
+LOOP.5.ERROR.2 fail Actual value: #<TYPE-ERROR> [The value (X . Y) is not of type REAL.]
+LOOP.5.ERROR.3 fail Actual values: NIL (BLOCK NIL (LET* ((#:VECTOR (VECTOR '(X . Y) '(U . V))) (#:INDEX 0) (E NIL) (E NIL)) (LET* ((#:ACCUMULATOR NIL)) (LET* ((#:TAIL NIL)) (LET* ((#:FIRST T)) (TAGBODY (WHEN (>= #:INDEX (LENGTH #:VECTOR)) (GO EIGENLISP-SYSTEM:
+LOOP.5.ERROR.4 fail Actual values: NIL (BLOCK NIL (LET* ((#:VECTOR (VECTOR '(X . Y) '(U . V))) (#:INDEX 0) (E NIL)) (LET* ((E 1) (#:LIMIT 5) (#:BY 1)) (LET* ((#:ACCUMULATOR NIL)) (LET* ((#:TAIL NIL)) (LET* ((#:FIRST T)) (TAGBODY (WHEN (>= #:INDEX (LENGTH #:VEC
+LOOP.6.ERROR.1 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+LOOP.6.ERROR.2 fail Actual value: #<TYPE-ERROR> [The value C is not of type REAL.]
+LOOP.6.ERROR.3 fail Actual values: NIL 3
+LOOP.6.ERROR.4 fail Actual values: NIL 3
+LOOP.6.ERROR.5 fail Actual values: NIL 3
+LOOP.7.15 fail Actual value: #<EIGENLISP-SYSTEM::%LOOP-SYNTAX-ERROR> [LOOP: OF or IN expected]
+LOOP.7.16 fail Actual value: #<EIGENLISP-SYSTEM::%LOOP-SYNTAX-ERROR> [LOOP: OF or IN expected]
+LOOP.7.17 fail Actual value: #<EIGENLISP-SYSTEM::%LOOP-SYNTAX-ERROR> [LOOP: OF or IN expected]
+LOOP.8.16 fail Actual value: (NIL NIL NIL)
+LOOP.8.ERROR.1 fail Actual values: NIL 1
+LOOP.8.ERROR.2 fail Actual values: NIL 2
+LOOP.9.10 fail Actual values: NIL (C D)
+LOOP.9.11 fail Actual values: NIL (C D)
+LOOP.9.27 fail Actual values: NIL (C D)
+LOOP.9.28 fail Actual values: NIL (C D)
+LOOP.9.37 fail Actual values: NIL (C D)
+LOOP.9.38 fail Actual values: NIL (C D)
+LOOP.10.8 fail Actual values: NIL 4
+LOOP.10.9 fail Actual values: NIL 3
+LOOP.10.10 fail Actual values: NIL 3
+LOOP.10.37 fail Actual values: NIL 10
+LOOP.10.38 fail Actual values: NIL 10
+LOOP.10.57 fail Actual values: NIL 1
+LOOP.10.58 fail Actual values: NIL 1
+LOOP.10.85 fail Actual values: NIL 10
+LOOP.10.86 fail Actual values: NIL 10
+LOOP.10.101 fail Actual value: 0
+LOOP.10.102 fail Actual value: 0
+LOOP.10.103 fail Actual value: 0
+LOOP.10.104 fail Actual value: 0
+LOOP.12.ERROR.50 fail Actual values: NIL (1 2 3 4 5 6 7 8 9 10)
+LOOP.12.ERROR.50A fail Actual values: NIL (1 2 3 4 5 6 7 8 9 10)
+LOOP.12.ERROR.51 fail Actual values: NIL (1 2 3 4 5 6 7 8 9 10)
+LOOP.12.ERROR.51A fail Actual values: NIL (1 2 3 4 5 6 7 8 9 10)
+LOOP.12.ERROR.52 fail Actual values: NIL (1 2 3 4 5 6 7 8 9 10)
+LOOP.12.ERROR.52A fail Actual values: NIL (1 2 3 4 5 6 7 8 9 10)
+LOOP.14.29 fail Actual value: (A A B B C C D D)

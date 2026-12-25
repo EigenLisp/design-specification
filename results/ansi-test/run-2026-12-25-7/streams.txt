@@ -1,0 +1,69 @@
+INPUT-STREAM-P.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OUTPUT-STREAM-P.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OPEN-STREAM-P.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OPEN-STREAM-P.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PEEK-CHAR.17 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+PEEK-CHAR.18 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+PEEK-CHAR.19 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+READ-SEQUENCE.ERROR.7 fail Actual values: NIL 1
+READ-SEQUENCE.ERROR.10 fail Actual values: NIL 0
+READ-SEQUENCE.ERROR.11 fail Actual value: ((1.2 (NIL 2)) (1.3 (NIL 2)) (1.5 (NIL 2)) (1.8 (NIL 2)) (3/5 (NIL 1)))
+WRITE-SEQUENCE.ERROR.3 fail Actual values: NIL (#\a . #\b)
+WRITE-SEQUENCE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Bad bounds of a subsequence: (-1 3)]
+WRITE-SEQUENCE.ERROR.7 fail Actual values: NIL "ABC"
+WRITE-SEQUENCE.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Bad bounds of a subsequence: (0 -1)]
+WRITE-SEQUENCE.ERROR.10 fail Actual values: NIL "ABC"
+WRITE-SEQUENCE.ERROR.15 fail Actual value: ((1.2 ((:DATUM-MISMATCH 1.2 NIL))) (1.3 ((:DATUM-MISMATCH 1.3 NIL))) (1.5 ((:DATUM-MISMATCH 1.5 NIL))) (1.8 ((:DATUM-MISMATCH 1.8 NIL))) (3/5 ((:DATUM-MISMATCH 3/5 NIL))))
+WRITE-SEQUENCE.ERROR.16 fail Actual value: ((1.2 (NIL "abcde")) (1.3 (NIL "abcde")) (1.5 (NIL "abcde")) (1.8 (NIL "abcde")) (3/5 (NIL "abcde")))
+FILE-LENGTH.ERROR.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.ERROR.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.ERROR.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.ERROR.8 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+FILE-LENGTH.ERROR.10 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OPEN.64 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/tmp.dat" failed: No such file or directory (error 2).]
+OPEN.65 fail Actual value: NIL
+OPEN.OUTPUT.3 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/tmp.dat" failed: No such file or directory (error 2).]
+OPEN.IO.3 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/tmp.dat" failed: No such file or directory (error 2).]
+WITH-OPEN-FILE.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+LISTEN.7 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+CLEAR-INPUT.ERROR.5 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+FINISH-OUTPUT.ERROR.3 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+FORCE-OUTPUT.ERROR.3 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+CLEAR-OUTPUT.ERROR.3 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+MAKE-SYNONYM-STREAM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+MAKE-BROADCAST-STREAM.5 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+MAKE-BROADCAST-STREAM.6 fail Actual value: NIL
+MAKE-BROADCAST-STREAM.7 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+MAKE-BROADCAST-STREAM.8 fail Actual value: :UTF-8
+MAKE-BROADCAST-STREAM.ERROR.1 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type STREAM.]
+BROADCAST-STREAM-STREAMS.3 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+BROADCAST-STREAM-STREAMS.4 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+MAKE-TWO-WAY-STREAM.ERROR.4 fail Actual value: ((NIL (NIL #<STREAM>)) (0 (NIL #<STREAM>)) (#\Space (NIL #<STREAM>)) ("^@" (NIL #<STREAM>)) ((A B) (NIL #<STREAM>)) (#<ARITHMETIC-ERROR> (NIL #<STREAM>)) (#<PACKAGE "COMMON-LISP"> (NIL #<STREAM>)) (#(NIL NIL NIL NIL NIL NIL NIL
+MAKE-TWO-WAY-STREAM.ERROR.5 fail Actual value: ((#<STREAM> (NIL #<STREAM>)) (#<STREAM> (NIL #<STREAM>)))
+MAKE-TWO-WAY-STREAM.ERROR.6 fail Actual value: ((NIL (NIL #<STREAM>)) (0 (NIL #<STREAM>)) (#\Space (NIL #<STREAM>)) ("^@" (NIL #<STREAM>)) ((A B) (NIL #<STREAM>)) (#<ARITHMETIC-ERROR> (NIL #<STREAM>)) (#<PACKAGE "COMMON-LISP"> (NIL #<STREAM>)) (#(NIL NIL NIL NIL NIL NIL NIL
+MAKE-TWO-WAY-STREAM.ERROR.7 fail Actual value: ((#<STREAM> (NIL #<STREAM>)))
+MAKE-ECHO-STREAM.4 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-ECHO-STREAM.5 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-ECHO-STREAM.9 fail Actual values: (5 #(#\^B #\^C #\^E #\^G #\^K 0 0 0)) (2 3 5 7 11 NIL NIL NIL)
+MAKE-ECHO-STREAM.15 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Writing failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.9 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.10 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.22 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.23 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.24 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-STRING-OUTPUT-STREAM.12 fail Actual value: T
+WITH-INPUT-FROM-STRING.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-INPUT-FROM-STRING.3A fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-INPUT-FROM-STRING.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OUTPUT-TO-STRING.15 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OUTPUT-TO-STRING.16 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
