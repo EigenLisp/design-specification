@@ -1,0 +1,22 @@
+CL-MACRO-SYMBOLS.1 fail Actual value: (LAMBDA)
+CL-TYPES-THAT-ARE-CLASSES.1 fail Actual value: (METHOD-COMBINATION)
+CL-TYPES-THAT-ARE-CLASSES.2 fail Actual value: (METHOD-COMBINATION)
+CL-TYPES-THAT-ARE-CLASSES.3 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MAKE-SYMBOL.11 fail Actual value: #<TYPE-ERROR> [The value #() is not of type STRING.]
+GENSYM.2 fail Actual value: T
+GENSYM.3 fail Actual value: "G"
+GENSYM.4 fail Actual value: "FOO"
+GENSYM.9 fail Actual value: 12345
+GENSYM.10 fail Actual value: "G"
+GENSYM.11 fail Actual value: 12345678901234567890123456789012345678901234567890
+GENSYM.12 fail Actual value: 123
+GENSYM.ERROR.1 fail Actual value: Actual value: #<error during printing>
+GENSYM.ERROR.8 fail Actual values: NIL T
+GENSYM.ERROR.10 fail Actual values: NIL #:G
+GENSYM.ERROR.11 fail Actual values: NIL #:G
+GENSYM.ERROR.12 fail Actual values: NIL #:G
+GENTEMP.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: 0]
+SYMBOL-FUNCTION.ERROR.5 fail Actual value: NIL
+SPECIAL-OPERATOR-P.ERROR.1 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+GET.6 fail Actual values: 1 NIL
+GET.ORDER.4 fail Actual values: T 1 2 NIL 2 T

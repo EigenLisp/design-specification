@@ -1,0 +1,48 @@
+DIRECTORY.6 fail Actual values: NIL (#P"/home/claude/common-lisp-core/temp.dat" #P"/home/claude/common-lisp-core/file-that-was-renamed.txt" #P"/home/claude/common-lisp-core/foo.txt" #P"/home/claude/common-lisp-core/find-class-in-environment.fasl" #P"/home/c
+DIRECTORY.7 fail Actual value: (#P"/home/claude/common-lisp-core/temp.dat" #P"/home/claude/common-lisp-core/file-that-was-renamed.txt" #P"/home/claude/common-lisp-core/foo.txt" #P"/home/claude/common-lisp-core/find-class-in-environment.fasl" #P"/home/claude
+DIRECTORY.8 fail Actual value: 1
+PROBE-FILE.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+PROBE-FILE.ERROR.3 fail Actual values: NIL NIL
+PROBE-FILE.ERROR.4 fail Actual values: NIL NIL
+ENSURE-DIRECTORIES-EXIST.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.7 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.8 fail Actual values: 2 NIL T T ""
+ENSURE-DIRECTORIES-EXIST.9 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+ENSURE-DIRECTORIES-EXIST.ERROR.1 fail Actual value: #<TYPE-ERROR> [The value :WILD is not of type SEQUENCE.]
+TRUENAME.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+TRUENAME.5 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/foo.txt" failed: No such file or directory (error 2).]
+TRUENAME.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-AUTHOR.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-AUTHOR.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-AUTHOR.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-AUTHOR.ERROR.3 fail Actual values: NIL NIL
+FILE-AUTHOR.ERROR.4 fail Actual values: NIL NIL
+FILE-WRITE-DATE.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-WRITE-DATE.4 fail Actual value: ((#P"/home/claude/common-lisp-core/temp.dat" 1798175173314802892 4007207188) (#P"/home/claude/common-lisp-core/file-that-was-renamed.txt" 1798175044386799818 4007207188) (#P"/home/claude/common-lisp-core/foo.txt" 1798175166718
+FILE-WRITE-DATE.ERROR.3 fail Actual values: NIL NIL
+FILE-WRITE-DATE.ERROR.4 fail Actual values: NIL NIL
+RENAME-FILE.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.5 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/file-to-be-renamed.txt" failed: No such file or directory (error 2).]
+RENAME-FILE.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+RENAME-FILE.7 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+DELETE-FILE.3 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/scratchfile.txt" failed: No such file or directory (error 2).]
+DELETE-FILE.4 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/scratchfile.txt" failed: No such file or directory (error 2).]
+FILE-ERROR.1 fail Actual value: NIL
+FILE-ERROR-PATHNAME.2 fail Actual values: T T NIL
+FILE-ERROR-PATHNAME.4 fail Actual values: T T NIL
+FILE-ERROR-PATHNAME.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-ERROR-PATHNAME.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
