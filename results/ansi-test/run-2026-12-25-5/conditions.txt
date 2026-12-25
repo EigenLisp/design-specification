@@ -1,0 +1,8 @@
+WARN.14 fail Actual values: NIL NIL
+HANDLER-CASE.28 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+CONDITION-6-SLOTS.5 fail Actual value: NIL
+CONDITION-7-SLOTS.4 fail Actual value: NIL
+RESTART-CASE.29 fail Actual value: BAD
+RESTART-CASE.31 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MAKE-CONDITION.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+MAKE-CONDITION.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]

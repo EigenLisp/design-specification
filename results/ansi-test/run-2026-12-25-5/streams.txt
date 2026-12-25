@@ -1,0 +1,153 @@
+INPUT-STREAM-P.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OUTPUT-STREAM-P.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OPEN-STREAM-P.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OPEN-STREAM-P.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+READ-BYTE.3 fail Actual value: ((9 255 1) (10 255 1) (11 255 1) (12 255 1) (13 255 1) (14 255 1) (15 255 1) (16 255 1) (17 255 1) (18 255 1) (19 255 1) (20 255 1) (21 255 1) (22 255 1) (23 255 1) (24 255 1) (25 255 1) (26 255 1) (27 255 1) (28 255 1) (29 25
+READ-BYTE.4 fail Actual value: ((33 255 0) (40 255 0) (47 255 0) (54 255 0) (61 255 0) (68 68 0) (75 140 0) (82 212 0) (89 148 0) (96 36 0) (103 252 0) (110 212 0) (117 172 0) (124 204 0) (131 52 0) (138 156 0) (145 4 0) (152 180 0) (159 172 0) (166 164 0) (
+PEEK-CHAR.17 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+PEEK-CHAR.18 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+PEEK-CHAR.19 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type REAL.]
+READ-SEQUENCE.ERROR.7 fail Actual values: NIL 1
+READ-SEQUENCE.ERROR.10 fail Actual values: NIL 0
+READ-SEQUENCE.ERROR.11 fail Actual value: ((1.2 (NIL 2)) (1.3 (NIL 2)) (1.5 (NIL 2)) (1.8 (NIL 2)) (3/5 (NIL 1)))
+WRITE-SEQUENCE.ERROR.3 fail Actual values: NIL (#\a . #\b)
+WRITE-SEQUENCE.ERROR.4 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: #\a]
+WRITE-SEQUENCE.ERROR.5 fail Actual value: #<SIMPLE-ERROR> [Bad bounds of a subsequence: (-1 3)]
+WRITE-SEQUENCE.ERROR.7 fail Actual values: NIL "ABC"
+WRITE-SEQUENCE.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Bad bounds of a subsequence: (0 -1)]
+WRITE-SEQUENCE.ERROR.10 fail Actual values: NIL "ABC"
+WRITE-SEQUENCE.ERROR.14 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+WRITE-SEQUENCE.ERROR.15 fail Actual value: ((1.2 ((:DATUM-MISMATCH 1.2 NIL))) (1.3 ((:DATUM-MISMATCH 1.3 NIL))) (1.5 ((:DATUM-MISMATCH 1.5 NIL))) (1.8 ((:DATUM-MISMATCH 1.8 NIL))) (3/5 ((:DATUM-MISMATCH 3/5 NIL))))
+WRITE-SEQUENCE.ERROR.16 fail Actual value: ((1.2 (NIL "abcde")) (1.3 (NIL "abcde")) (1.5 (NIL "abcde")) (1.8 (NIL "abcde")) (3/5 (NIL "abcde")))
+FILE-LENGTH.ERROR.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.ERROR.5 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.ERROR.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.ERROR.8 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+FILE-LENGTH.ERROR.10 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-LENGTH.6 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.1 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.2 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.3 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+FILE-POSITION.4 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+OPEN.29 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.30 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.31 fail Actual value: #(#\Nul #\^A #\^B #\^C #\Nul #\^A #\^B #\^C #\Nul #\^A)
+OPEN.32 fail Actual value: #(#\Nul #\^A #\^B #\^C #\Nul #\^A #\^B #\^C #\Nul #\^A)
+OPEN.33 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Nul #\^A)
+OPEN.34 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Nul #\^A)
+OPEN.35 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.36 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.37 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.38 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.39 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.40 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.41 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.42 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.45 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.46 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.47 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.48 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.49 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.50 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.51 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.52 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.53 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.54 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.55 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.56 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.57 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.58 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.59 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.60 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.61 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.62 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.64 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/tmp.dat" failed: No such file or directory (error 2).]
+OPEN.65 fail Actual value: NIL
+OPEN.66 fail Actual value: #<END-OF-FILE> [#<END-OF-FILE>]
+OPEN.OUTPUT.3 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/tmp.dat" failed: No such file or directory (error 2).]
+OPEN.OUTPUT.6 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.OUTPUT.7 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.OUTPUT.8 fail Actual value: #(#\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A #\Nul #\^A)
+OPEN.OUTPUT.9 fail Actual value: #(#\Nul #\^A #\^B #\^C #\Nul #\^A #\^B #\^C #\Nul #\^A)
+OPEN.OUTPUT.10 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Nul #\^A)
+OPEN.OUTPUT.11 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.OUTPUT.12 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.OUTPUT.14 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.OUTPUT.15 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.OUTPUT.16 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.OUTPUT.17 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.OUTPUT.18 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.OUTPUT.19 fail Actual value: #(#\Nul #\^A #\^B #\^C #\^D #\^E #\^F #\^G #\Backspace #\Tab)
+OPEN.IO.1 fail Actual value: NIL
+OPEN.IO.2 fail Actual value: NIL
+OPEN.IO.3 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/claude/common-lisp-core/sandbox/tmp.dat" failed: No such file or directory (error 2).]
+OPEN.IO.4 fail Actual value: NIL
+OPEN.IO.5 fail Actual value: NIL
+OPEN.IO.6 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.7 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.8 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.9 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.10 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.11 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.12 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.13 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.14 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.15 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.16 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.17 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.18 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.19 fail Actual value: #(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)
+OPEN.IO.21 fail Actual value: NIL
+OPEN.IO.22 fail Actual value: NIL
+OPEN.IO.23 fail Actual value: NIL
+OPEN.IO.24 fail Actual value: NIL
+OPEN.IO.25 fail Actual value: NIL
+OPEN.IO.26 fail Actual value: NIL
+OPEN.IO.27 fail Actual value: NIL
+OPEN.IO.28A fail Actual value: NIL
+OPEN.IO.29 fail Actual value: NIL
+OPEN.IO.31 fail Actual value: NIL
+OPEN.IO.32 fail Actual value: NIL
+OPEN.IO.33 fail Actual value: NIL
+OPEN.IO.34 fail Actual value: NIL
+OPEN.IO.35 fail Actual value: NIL
+WITH-OPEN-FILE.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OPEN-STREAM.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+LISTEN.7 fail Actual value: #<FILE-ERROR> [#<FILE-ERROR>]
+CLEAR-INPUT.ERROR.5 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+FINISH-OUTPUT.ERROR.3 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+FORCE-OUTPUT.ERROR.3 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+CLEAR-OUTPUT.ERROR.3 fail Actual value: ((0 (NIL NIL)) (#\Space (NIL NIL)) ("^@" (NIL NIL)) ((A B) (NIL NIL)) (#<ARITHMETIC-ERROR> (NIL NIL)) (#<PACKAGE "COMMON-LISP"> (NIL NIL)) (#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) (NIL NIL)) (#<HASH-TABLE :TEST EQL :COUNT 0>
+MAKE-SYNONYM-STREAM.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+MAKE-BROADCAST-STREAM.5 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+MAKE-BROADCAST-STREAM.6 fail Actual value: NIL
+MAKE-BROADCAST-STREAM.7 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+MAKE-BROADCAST-STREAM.8 fail Actual value: :UTF-8
+MAKE-BROADCAST-STREAM.ERROR.1 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type STREAM.]
+BROADCAST-STREAM-STREAMS.3 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+BROADCAST-STREAM-STREAMS.4 fail Actual value: #<TYPE-ERROR> [The value #<STREAM> is not of type FILE-STREAM.]
+MAKE-TWO-WAY-STREAM.12 fail Actual value: #<SIMPLE-ERROR> [The assertion (EQUALP X #(3 8 19 41)) failed.]
+MAKE-TWO-WAY-STREAM.13 fail Actual value: #<SIMPLE-ERROR> [The assertion (EQUALP X #(3 8 19 41)) failed.]
+MAKE-TWO-WAY-STREAM.ERROR.4 fail Actual value: ((NIL (NIL #<STREAM>)) (0 (NIL #<STREAM>)) (#\Space (NIL #<STREAM>)) ("^@" (NIL #<STREAM>)) ((A B) (NIL #<STREAM>)) (#<ARITHMETIC-ERROR> (NIL #<STREAM>)) (#<PACKAGE "COMMON-LISP"> (NIL #<STREAM>)) (#(NIL NIL NIL NIL NIL NIL NIL
+MAKE-TWO-WAY-STREAM.ERROR.5 fail Actual value: ((#<STREAM> (NIL #<STREAM>)) (#<STREAM> (NIL #<STREAM>)))
+MAKE-TWO-WAY-STREAM.ERROR.6 fail Actual value: ((NIL (NIL #<STREAM>)) (0 (NIL #<STREAM>)) (#\Space (NIL #<STREAM>)) ("^@" (NIL #<STREAM>)) ((A B) (NIL #<STREAM>)) (#<ARITHMETIC-ERROR> (NIL #<STREAM>)) (#<PACKAGE "COMMON-LISP"> (NIL #<STREAM>)) (#(NIL NIL NIL NIL NIL NIL NIL
+MAKE-TWO-WAY-STREAM.ERROR.7 fail Actual value: ((#<STREAM> (NIL #<STREAM>)))
+MAKE-ECHO-STREAM.4 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-ECHO-STREAM.5 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-ECHO-STREAM.9 fail Actual values: (5 #(#\^B #\^C #\^E #\^G #\^K 0 0 0)) (2 3 5 7 11 NIL NIL NIL)
+MAKE-ECHO-STREAM.15 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Writing failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.9 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.10 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.22 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.23 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-CONCATENATED-STREAM.24 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Reading failed: Bad file descriptor (error 9).]
+MAKE-STRING-OUTPUT-STREAM.12 fail Actual value: T
+WITH-INPUT-FROM-STRING.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-INPUT-FROM-STRING.3A fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-INPUT-FROM-STRING.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OUTPUT-TO-STRING.15 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]
+WITH-OUTPUT-TO-STRING.16 fail Actual value: #<UNDEFINED-FUNCTION> [The function DECLARE is undefined.]

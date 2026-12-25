@@ -1,0 +1,80 @@
+COPY-SEQ.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+COPY-SEQ.ERROR.6 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 10]
+ARRAY-FILL-9 fail Actual values: NIL #(NIL NIL NIL NIL NIL)
+ARRAY-FIXNUM-FILL-9 fail Actual values: NIL #(NIL NIL NIL NIL NIL)
+ARRAY-UNSIGNED-BYTE8-FILL-9 fail Actual values: NIL T (1 2 3 4 5)
+MAKE-SEQUENCE.49 fail Actual value: #<TYPE-ERROR> [The value NIL is not of type #<CLASS>.]
+MAKE-SEQUENCE.50 fail Actual value: #<TYPE-ERROR> [The value (NIL NIL NIL) is not of type #<CLASS>.]
+MAKE-SEQUENCE.51 fail Actual value: #<TYPE-ERROR> [The value (1) is not of type #<CLASS>.]
+MAKE-SEQUENCE.52 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.53 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.54 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.55 fail Actual value: #<TYPE-ERROR> [The value (#\a #\a #\a #\a) is not of type #<CLASS>.]
+MAKE-SEQUENCE.56 fail Actual value: #<TYPE-ERROR> [The value (1) is not of type #<CLASS>.]
+MAKE-SEQUENCE.57 fail Actual value: #<TYPE-ERROR> [The value (X X X X) is not of type #<CLASS>.]
+MAKE-SEQUENCE.58 fail Actual value: #<TYPE-ERROR> [The value (X X X X) is not of type #<CLASS>.]
+MAP.48 fail Actual value: #<TYPE-ERROR> [The value (1 2 3 4 5) is not of type (OR (VECTOR T 10) (VECTOR T 5)).]
+MAP.ERROR.3 fail Actual values: NIL (A B)
+MAP.ERROR.12 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+MAP.ERROR.13 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+MAP-INTO-ARRAY.8 fail Actual value: #(1 2 X)
+MAP-INTO-ARRAY.9 fail Actual value: NIL
+MAP-INTO-ARRAY.10 fail Actual value: NIL
+MAP-INTO-STRING.4 fail Actual values: 3 #\x "abc"
+MAP-INTO-STRING.5 fail Actual values: 3 "yyy"
+MAP-INTO-STRING.7 fail Actual values: 3 #\x "abc"
+MAP-INTO-STRING.8 fail Actual values: 3 "yyy"
+MAP-INTO-STRING.11 fail Actual values: 3 #\x #\x "abc"
+MAP-INTO-STRING.12 fail Actual values: 3 "abc"
+MAP-INTO.BIT-VECTOR.6 fail Actual value: #*1111
+MAP-INTO.BIT-VECTOR.8 fail Actual values: 4 #*1111
+MAP-INTO.BIT-VECTOR.9 fail Actual values: 4 #*1111
+MAP-INTO.ERROR.2 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+MAP-INTO.ERROR.3 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+REDUCE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+REDUCE.ERROR.7 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+COUNT-LIST.9 fail Actual value: 4
+COUNT-VECTOR.9 fail Actual value: 4
+COUNT-FILLED-VECTOR.9 fail Actual value: 4
+COUNT-IF-LIST.12 fail Actual value: 2
+COUNT-IF-VECTOR.12 fail Actual value: 2
+COUNT-IF-NONSIMPLE-VECTOR.12 fail Actual value: 2
+COUNT-IF-BIT-VECTOR.12 fail Actual value: 7
+COUNT-IF-STRING.12 fail Actual value: 7
+COUNT-IF-NOT-LIST.12 fail Actual value: 2
+COUNT-IF-NOT-VECTOR.12 fail Actual value: 2
+COUNT-IF-NOT-NONSIMPLE-VECTOR.12 fail Actual value: 2
+COUNT-IF-NOT-BIT-VECTOR.12 fail Actual value: 7
+COUNT-IF-NOT-STRING.12 fail Actual value: 7
+REVERSE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+REVERSE.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+NREVERSE-VECTOR.5 fail Actual values: #(5 4 3 2 1) NIL
+NREVERSE-VECTOR.6 fail Actual values: #(5 4 3 2 1) NIL
+NREVERSE.ERROR.1 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+NREVERSE.ERROR.8 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: A]
+SORT.ERROR.11 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+STABLE-SORT.ERROR.11 fail Actual value: #<SIMPLE-ERROR> [Not a sequence: 0]
+SUBSTITUTE-LIST.21 fail Actual value: (1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-LIST.23 fail Actual value: (1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-VECTOR.21 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-VECTOR.23 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+SUBSTITUTE-STRING.21 fail Actual value: "123456789"
+SUBSTITUTE-STRING.23 fail Actual value: "123456789"
+SUBSTITUTE-BIT-VECTOR.24 fail Actual value: #*0111110101
+SUBSTITUTE-BIT-VECTOR.25 fail Actual value: #*0111110101
+NSUBSTITUTE-LIST.21 fail Actual value: (1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-LIST.23 fail Actual value: (1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-VECTOR.21 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-VECTOR.23 fail Actual value: #(1 2 3 4 5 6 7 8 9)
+NSUBSTITUTE-STRING.21 fail Actual value: "123456789"
+NSUBSTITUTE-STRING.23 fail Actual value: "123456789"
+NSUBSTITUTE-BIT-VECTOR.24 fail Actual value: #*0111110101
+NSUBSTITUTE-BIT-VECTOR.25 fail Actual value: #*0111110101
+REMOVE-RANDOM fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]
+REMOVE-IF-RANDOM fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]
+REMOVE-IF-NOT-RANDOM fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]
+DELETE-RANDOM fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]
+DELETE-IF-RANDOM fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]
+DELETE-IF-NOT-RANDOM fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]
+RANDOM-REMOVE-DUPLICATES fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]
+RANDOM-DELETE-DUPLICATES fail Actual value: #<TYPE-ERROR> [The value NIL is not of type BIT.]

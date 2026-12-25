@@ -1,0 +1,35 @@
+STRUCT-TEST-14/2 fail Actual value: NIL
+STRUCT-TEST-14/ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-14-P is undefined.]
+STRUCT-TEST-14/ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-14-P is undefined.]
+STRUCT-TEST-14/3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-14-P is undefined.]
+STRUCT-TEST-19/8 fail Actual value: NIL
+STRUCT-TEST-19/ERROR.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-STRUCT-TEST-19 is undefined.]
+STRUCT-TEST-19/ERROR.6 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-STRUCT-TEST-19 is undefined.]
+STRUCT-TEST-19/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function COPY-STRUCT-TEST-19 is undefined.]
+STRUCT-TEST-33/5 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::B33 is undefined.]
+STRUCT-TEST-33/ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-33/ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-33/7 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF STRUCT-TEST-PACKAGE::A33)]
+STRUCT-TEST-33/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-33/20 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A33 is undefined.]
+STRUCT-TEST-34/5 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::B34 is undefined.]
+STRUCT-TEST-34/ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-34/ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-34/7 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF STRUCT-TEST-PACKAGE::A34)]
+STRUCT-TEST-34/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-34/20 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A34 is undefined.]
+STRUCT-TEST-35/5 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::B35 is undefined.]
+STRUCT-TEST-35/ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-35/ERROR.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-35/7 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF STRUCT-TEST-PACKAGE::A35)]
+STRUCT-TEST-35/9 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-35/20 fail Actual value: #<UNDEFINED-FUNCTION> [The function STRUCT-TEST-PACKAGE::A35 is undefined.]
+STRUCT-TEST-49/1 fail Actual value: NIL
+STRUCT-TEST-50/1 fail Actual value: NIL
+STRUCTURE-56-1 fail Actual value: (STRUCT-TEST-56 3 7 STRUCT-TEST-56 X Y)
+STRUCTURE-60-1 fail Actual values: 10 200 200
+STRUCT-TEST-64/5 fail Actual value: NIL
+STRUCT-TEST-65/5 fail Actual value: NIL
+STRUCT-TEST-66/5 fail Actual value: NIL
+DEFSTRUCT.ERROR.3 fail Actual values: NIL STRUCT-TEST.ERROR.3
+DEFSTRUCT.ERROR.4 fail Actual values: NIL STRUCT-TEST.ERROR.4
