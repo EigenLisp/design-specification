@@ -57,7 +57,9 @@ Since every heap object is aligned to two words, the low tag of a pointer can be
 
 **Proposed.** An object reached through an *other pointer* begins with a header word. The low 8 bits of the header are the *widetag*, which identifies the type of the object; the remaining bits hold its length, in elements or in words, or flags, as the widetag determines.
 
-The widetags distinguish at least: symbols; bignums; double floats; single floats on 32-bit hosts; ratios and complex numbers; simple vectors; specialized vectors of each supported element type, including bit vectors, strings of base characters and of characters, and vectors of `(unsigned-byte 8)`, `(signed-byte 64)`, `single-float`, `double-float` and `(complex double-float)`; array headers for arrays that are not simple vectors; code objects; weak objects; and foreign pointers.
+The widetags distinguish at least: symbols; bignums; double floats; single floats on 32-bit hosts; ratios and complex numbers; simple vectors; specialized vectors of each supported element type, including bit vectors, strings of base characters and of characters, and vectors of `(unsigned-byte 8)`, `(signed-byte 64)`, `single-float`, `double-float` and `(complex double-float)`; array headers for arrays that are not simple vectors; code objects; weak objects; foreign pointers; and forwarding objects (section 3.5).
+
+An instance, reached through an *instance pointer*, also begins with a header, whose widetag is that of instances.
 
 ### 3.4 Particular Objects
 
@@ -65,6 +67,16 @@ The widetags distinguish at least: symbols; bignums; double floats; single float
 2. **Symbols.** **Proposed.** A symbol holds its name, its package, its property list, its global value, and its function. Thread-local values of special variables are held in the binding stack (section 6), not in the symbol.
 3. **Characters.** **Proposed.** A character is immediate, with its code in the high bits of the word: 21 bits are required for every Unicode code point.
 4. **Floats.** **Proposed.** On 64-bit hosts a single float is immediate, in the high 32 bits of the word; a double float is boxed. On 32-bit hosts both are boxed.
+
+### 3.5 Forwarding Objects
+
+**Adopted 2026-12-25** (see [Decisions](../plan/02-decisions.md), 2.11). An instance can be replaced by another while keeping its identity, as `change-class` and the updating of instances after a class is redefined require ([CLHS 7.2](https://www.lispworks.com/documentation/HyperSpec/Body/07_b.htm), [4.3.6](https://www.lispworks.com/documentation/HyperSpec/Body/04_cf.htm)). The primitive `%forward-object` (section 7.2) turns an instance into a *forwarding object*, the invisible pointer of the Lisp Machines:
+
+1. Its header keeps the number of words of the instance it replaces, so that a walk of the heap object by object stays aligned, and declares one boxed slot, which holds an instance pointer to the replacement. The words after that slot are not scanned.
+2. The primitives that read or write an instance through an instance pointer follow a forwarding object to its replacement: `%widetag-of`, `%header-data`, `%object-ref`, `%object-set` and `%compare-and-swap`. Only objects reached through an instance pointer are tested, so the primitives on other objects cost nothing more.
+3. The garbage collector does not copy a forwarding object: a reference to one is replaced by a reference to its replacement, so that after a collection no forwarding object is reachable.
+4. `%eq` does not follow forwarding objects. Core keeps the identity of an instance by never letting its replacement escape: every reference that Lisp code holds is to the forwarding object, until a collection replaces them all.
+5. A replacement is never itself a forwarding object: forwarding an object that already forwards changes its replacement.
 
 ## 4. Memory
 
@@ -151,6 +163,7 @@ Operations that meet none of these criteria are defined in EigenLisp Core. Super
 | `%make-cons`, `%car`, `%cdr`, `%set-car`, `%set-cdr` | conses |
 | `%allocate-object` | a new object with a header, given its widetag and length |
 | `%object-ref`, `%object-set` | the tagged word at a given index of an object |
+| `%forward-object` | makes an instance a forwarding object to another instance (section 3.5) |
 | `%raw-ref`, `%raw-set` | an untagged datum of a given size at a given offset of an object (for specialized vectors and boxed numbers) |
 | `%compare-and-swap` | an atomic exchange of a tagged word in a cons, a symbol's value, or an element of a simple vector, if its current value is `eq` to a given object |
 
@@ -247,7 +260,7 @@ Streams are defined in EigenLisp Core over the file and socket primitives.
 |---|---|
 | files | `open-file`, `close-file`, `read-octets`, `write-octets`, `file-seek`, `file-status` (kind, size, time of modification), `delete-file`, `rename-file` |
 | directories | `make-directory`, `remove-directory`, `open-directory`, `read-directory`, `close-directory`, `current-directory`, `change-directory` |
-| time | `clock` (real or monotonic, in nanoseconds), `sleep` |
+| time | `clock` (real or monotonic, in nanoseconds), `sleep`, `time-zone` |
 | environment | `process-argument-count`, `process-argument`, `environment-count`, `environment-entry`, `host-system`, `name-server`, and `halt` for the exit of the process |
 | processes | `make-pipe`, `spawn` (a program, its arguments and environment, and the descriptors of its standard streams), `wait-process` |
 | sockets | `socket-connect`, `socket-listen`, `socket-accept`, `socket-local-port` for TCP; `udp-socket`, `send-to` and `receive` for UDP |
@@ -258,6 +271,8 @@ The layer for Windows calls functions of kernel32, shell32, ws2_32, iphlpapi and
 The layer for Linux reads entropy with the system call `getrandom`, and the layer for Windows with `BCryptGenRandom`, by the generator the system prefers. Core seeds the random states that `(make-random-state t)` makes from it; the generator of `random` is defined in Core, and is not cryptographic.
 
 The resolution of host names is defined in EigenLisp Core: on Linux, from `/etc/hosts` and by queries over UDP to the name servers of `/etc/resolv.conf`. On Windows, from the hosts file in the directory of the system, and by queries to the first name server that `name-server` reports, which the layer for Windows reads with `GetNetworkParams`; the layer for Linux has none, and `name-server` fails there.
+
+The local time zone is defined in EigenLisp Core (adopted 2026-12-25; see [Decisions](../plan/02-decisions.md), 2.12). No system call of Linux gives the local time zone reliably: the time-zone argument of `gettimeofday` is obsolete, and glibc and musl ignore it ([gettimeofday(2)](https://man7.org/linux/man-pages/man2/gettimeofday.2.html), verified 2026-12-25). Core therefore reads the variable `TZ`, and otherwise the file `/etc/localtime`, in the format TZif ([tzfile(5)](https://man7.org/linux/man-pages/man5/tzfile.5.html), RFC 9636), including the rule of its footer for times after its last transition; the layer for Linux has no time zone, and `time-zone` fails there. On Windows, `time-zone` copies the structure `TIME_ZONE_INFORMATION` that `GetTimeZoneInformation` fills, of 172 octets, to a vector of octets, and Core applies its bias and the rules of its standard and daylight dates. Those rules are those of the current year: Windows keeps the rules of other years separately, which Core does not yet read.
 
 ### 7.9 Code Installation
 
