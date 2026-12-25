@@ -1,0 +1,15 @@
+ALPHA-CHAR-P.3 fail Actual value: NIL
+ALPHANUMERICP.3 fail Actual value: NIL
+GRAPHIC-CHAR-P.3 fail Actual value: NIL
+CHAR-UPCASE.4 fail Actual value: NIL
+CHAR-DOWNCASE.4 fail Actual value: NIL
+UPPER-CASE-P.4 fail Actual value: NIL
+LOWER-CASE-P.3 fail Actual value: NIL
+BOTH-CASE-P.3 fail Actual value: NIL
+CHAR-CODE.1 fail Actual value: NIL
+CHAR-NAME.2 fail Actual value: NIL
+CHAR-NAME.3 fail Actual value: NIL
+CHAR-NAME.4 fail Actual value: (("Rubout" #\Rubout "RUBOUT") ("Page" #\Page "PAGE") ("Backspace" #\Backspace "BACKSPACE") ("Return" #\Return "RETURN") ("Tab" #\Tab "TAB"))
+CHAR-NAME.5 fail Actual value: NIL
+CHAR-NAME.ORDER.1 fail Actual values: "SPACE" 1
+NAME-CHAR.1 fail Actual value: #<SIMPLE-ERROR> [Not a string designator: 0]

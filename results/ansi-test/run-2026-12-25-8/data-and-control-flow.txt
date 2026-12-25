@@ -1,0 +1,95 @@
+SETF-THE.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF THE)]
+SETF-THE.2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF THE)]
+SETF-APPLY.1 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF APPLY)]
+SETF-APPLY.2 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF APPLY)]
+SETF-APPLY.3 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF APPLY)]
+SETF-APPLY.4 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF APPLY)]
+PSETQ.7 fail Actual values: #(0 1 2 1 2 5 6 7 8 9) 4
+PSETF.ORDER.2 fail Actual values: #(NIL 3 13 NIL) 13
+PSETF.7 fail Actual values: #(0 3 4 3 4 5 6 7 8 9) 4
+PSETF.8 fail Actual values: #(0 3 4 3 4 5 6 7 8 9) 4
+PSETF.24 fail Actual values: 433 332
+PSETF.36 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+PSETF.37 fail Actual values: 51925 13638
+ROTATEF.24 fail Actual values: 85 15 5
+CASE.32 fail Actual value: (A)
+CASE.33 fail Actual value: T
+CASE.34 fail Actual value: T
+CCASE.4 fail Actual values: NIL NIL
+CCASE.5 fail Actual values: NIL NIL
+CCASE.17 fail Actual values: NIL 2
+DESTRUCTURING-BIND.10 fail Actual value: #<SIMPLE-ERROR> [Misplaced lambda list keyword: &WHOLE]
+DESTRUCTURING-BIND.13 fail Actual value: #<SIMPLE-ERROR> [Misplaced lambda list keyword: &WHOLE]
+DESTRUCTURING-BIND.14 fail Actual value: #<SIMPLE-ERROR> [Misplaced lambda list keyword: &WHOLE]
+DESTRUCTURING-BIND.20 fail Actual value: #<SIMPLE-ERROR> [Misplaced lambda list keyword: &WHOLE]
+DESTRUCTURING-BIND.21 fail Actual value: #<TYPE-ERROR> [The value (Y Z) is not of type SYMBOL.]
+DESTRUCTURING-BIND.ERROR.10 fail Actual values: NIL NIL
+ECASE.2 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches 1]
+ECASE.3 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches 1]
+ECASE.4 fail Actual values: NIL NIL
+ECASE.5 fail Actual values: NIL NIL
+ECASE.9 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches NIL]
+ECASE.12 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches T]
+ECASE.15 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches OTHERWISE]
+ECASE.16 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches T]
+ECASE.17 fail Actual values: NIL 2
+ECASE.18 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches A]
+ECASE.19 fail Actual value: #<SIMPLE-ERROR> [No ECASE clause matches A]
+ECASE.32 fail Actual value: (A)
+EQUAL.13 fail Actual value: NIL
+EQUAL.14 fail Actual value: NIL
+ETYPECASE.2 fail Actual value: #<SIMPLE-ERROR> [No ETYPECASE clause matches 1]
+ETYPECASE.11 fail Actual value: T
+ETYPECASE.15 fail Actual value: #<SIMPLE-ERROR> [No ETYPECASE clause matches #(0 0 0 0 0 0 0 0 0 0)]
+EVERY.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function 0 is undefined.]
+EVERY.ERROR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function 1 is undefined.]
+EVERY.ERROR.14 fail Actual values: NIL T
+FDEFINITION.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function COND is undefined.]
+FDEFINITION.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function SETQ is undefined.]
+FDEFINITION.ORDER.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function SETQ is undefined.]
+FLET.5 fail Actual value: #<SIMPLE-ERROR> [No block named %F]
+FLET.17 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %F)]
+FLET.51 fail Actual value: (&ALLOW-OTHER-KEYS &AUX &BODY &ENVIRONMENT &KEY &OPTIONAL &REST &WHOLE ** *** *BREAK-ON-SIGNALS* *COMPILE-FILE-PATHNAME* *COMPILE-FILE-TRUENAME* *COMPILE-PRINT* *COMPILE-VERBOSE* *DEBUG-IO* *DEBUGGER-HOOK* *DEFAULT-PATHNAME-DE
+FUNCALL.ERROR.1 fail Actual values: NIL (CELL-ERROR-NAME "==>" NIL)
+FUNCALL.ERROR.2 fail Actual values: NIL (CELL-ERROR-NAME "==>" NIL)
+FUNCALL.ERROR.3 fail Actual values: NIL (CELL-ERROR-NAME "==>" NIL)
+GET-SETF-EXPANSION.1 fail Actual values: 5 NIL NIL 1 (FUNCALL (EIGENLISP-SYSTEM::%SETF-FUNCTION '#:G) #:NEW) :GOOD
+LABELS.5 fail Actual value: #<SIMPLE-ERROR> [No block named %F]
+LABELS.17 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %F)]
+LABELS.26 fail Actual value: (&ALLOW-OTHER-KEYS &AUX &BODY &ENVIRONMENT &KEY &OPTIONAL &REST &WHOLE ** *** *BREAK-ON-SIGNALS* *COMPILE-FILE-PATHNAME* *COMPILE-FILE-TRUENAME* *COMPILE-PRINT* *COMPILE-VERBOSE* *DEBUG-IO* *DEBUGGER-HOOK* *DEFAULT-PATHNAME-DE
+MACROLET.4 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACROLET.5 fail Actual value: #<TYPE-ERROR> [The value (&WHOLE W ARG) is not of type SYMBOL.]
+MACROLET.7 fail Actual value: #<TYPE-ERROR> [The value (&KEY A B) is not of type SYMBOL.]
+MACROLET.8 fail Actual value: #<TYPE-ERROR> [The value (&KEY (A 10) B) is not of type SYMBOL.]
+MACROLET.11 fail Actual value: #<TYPE-ERROR> [The value (B &REST A) is not of type SYMBOL.]
+MACROLET.12 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACROLET.13 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACROLET.14 fail Actual value: #<PROGRAM-ERROR> [#<PROGRAM-ERROR>]
+MACROLET.22 fail Actual value: #<TYPE-ERROR> [The value (Y Z) is not of type SYMBOL.]
+MACROLET.22A fail Actual value: #<TYPE-ERROR> [The value (Y Z) is not of type SYMBOL.]
+MACROLET.24 fail Actual value: #<TYPE-ERROR> [The value (X Y Z) is not of type SYMBOL.]
+MACROLET.25 fail Actual value: #<TYPE-ERROR> [The value (X Y Z) is not of type SYMBOL.]
+MACROLET.27 fail Actual value: #<TYPE-ERROR> [The value (B C) is not of type SYMBOL.]
+MACROLET.28 fail Actual value: #<TYPE-ERROR> [The value (B C) is not of type SYMBOL.]
+MACROLET.30 fail Actual value: #<TYPE-ERROR> [The value (&KEY A) is not of type SYMBOL.]
+MACROLET.31 fail Actual value: #<TYPE-ERROR> [The value (B C) is not of type SYMBOL.]
+MACROLET.36 fail Actual value: #<TYPE-ERROR> [The value (M A B) is not of type SYMBOL.]
+MACROLET.38 fail Actual value: #<UNBOUND-VARIABLE> [The variable ENV is unbound.]
+MACROLET.45 fail Actual value: #<TYPE-ERROR> [The value (*X-IN-MACROLET.45*) is not of type SYMBOL.]
+MULTIPLE-VALUE-CALL.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function LIST is undefined.]
+MULTIPLE-VALUE-CALL.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function LIST is undefined.]
+MULTIPLE-VALUE-CALL.5 fail Actual value: #<UNDEFINED-FUNCTION> [The function LIST is undefined.]
+MULTIPLE-VALUE-SETQ.13 fail Actual value: NIL
+MULTIPLE-VALUE-SETQ.15 fail Actual value: NIL
+NOTANY.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function 0 is undefined.]
+NOTANY.ERROR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function 1 is undefined.]
+NOTEVERY.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function 0 is undefined.]
+NOTEVERY.ERROR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function 1 is undefined.]
+SOME.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function 0 is undefined.]
+SOME.ERROR.10 fail Actual value: #<UNDEFINED-FUNCTION> [The function 1 is undefined.]
+SOME.ERROR.14 fail Actual values: NIL NIL
+TYPECASE.12 fail Actual value: T
+TYPECASE.13 fail Actual value: T
+TYPECASE.14 fail Actual value: T
+TYPECASE.19 fail Actual value: #<SIMPLE-ERROR> [Unknown type specifier: METHOD-COMBINATION]
+VALUES-LIST.ERROR.4 fail Actual values: NIL A B C
