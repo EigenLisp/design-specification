@@ -1,0 +1,22 @@
+EVAL-AND-COMPILE-MACROS fail Actual value: (LAMBDA)
+LAMBDA.MACRO.1 fail Actual value: NIL
+LAMBDA.ERROR.1 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+LAMBDA.ERROR.2 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+LAMBDA.ERROR.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+DEFMACRO.4 fail Actual value: :BAD
+DEFMACRO.7 fail Actual value: #<SIMPLE-ERROR> [Misplaced lambda list keyword: &WHOLE]
+DEFMACRO.15 fail Actual value: #<TYPE-ERROR> [The value (BAR . BAZ) is not of type SYMBOL.]
+SYMBOL-MACROLET.ERROR.1 fail Actual values: NIL 20
+SYMBOL-MACROLET.ERROR.2 fail Actual values: NIL A
+SYMBOL-MACROLET.ERROR.3 fail Actual values: NIL 19
+IGNORABLE.6 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %F)]
+IGNORABLE.8 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF %F)]
+MACRO-FUNCTION.1 fail Actual value: (LAMBDA)
+MACRO-FUNCTION.2 fail Actual value: (LAMBDA)
+MACRO-FUNCTION.3 fail Actual value: (LAMBDA)
+MACRO-FUNCTION.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+MACRO-FUNCTION.8 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.9 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.10 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.14 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
+MACRO-FUNCTION.15 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF MACRO-FUNCTION)]
