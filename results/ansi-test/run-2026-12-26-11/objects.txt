@@ -1,0 +1,50 @@
+CLASS-07.5 fail Actual values: T X NIL
+CLASS-07.9 fail Actual values: T NIL Y
+CLASS-14.1 fail Actual value: #<UNBOUND-SLOT> [The slot S1 of #<CLASS-14> is unbound.]
+CLASS-18.4 fail Actual value: X
+CLASS-18.5 fail Actual value: X
+CLASS-20.3 fail Actual values: A A NIL
+CLASS-21.4 fail Actual values: 11 Y 11 20
+CLASS-21.5 fail Actual values: 11 21 11 21
+CLASS-0212.4 fail Actual values: T T X Y
+CLASS-0305.1 fail Actual value: X
+CLASS-0309.1 fail Actual values: T T T T
+CLASS-0310.1 fail Actual values: T T T T CLASS-0310B CLASS-0310B
+DEFCLASS.FORWARD-REF.1 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+DEFCLASS.FORWARD-REF.2 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+DEFCLASS.FORWARD-REF.3 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+DEFCLASS.FORWARD-REF.4 fail Actual value: #<SIMPLE-ERROR> [No class named #:G]
+ENSURE-GENERIC-FUNCTION.1 fail Actual values: NIL #<GENERIC-FUNCTION>
+ENSURE-GENERIC-FUNCTION.4 fail Actual values: NIL NIL NIL T
+ENSURE-GENERIC-FUNCTION.5 fail Actual values: NIL NIL NIL T
+ENSURE-GENERIC-FUNCTION.6 fail Actual values: NIL NIL T NIL
+ENSURE-GENERIC-FUNCTION.7 fail Actual values: ((X :A) (2 :B) (3/2 :C)) NIL ((X :A) (2 :B) (3/2 :C))
+ENSURE-GENERIC-FUNCTION.8 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :ARGUMENT-PRECEDENCE-ORDER]
+ENSURE-GENERIC-FUNCTION.9 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :METHOD-CLASS]
+ENSURE-GENERIC-FUNCTION.10 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :GENERIC-FUNCTION-CLASS]
+ENSURE-GENERIC-FUNCTION.11 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :ENVIRONMENT]
+ENSURE-GENERIC-FUNCTION.12 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :DOCUMENTATION]
+ENSURE-GENERIC-FUNCTION.13 fail Actual value: #<EIGENLISP-SYSTEM::SIMPLE-PROGRAM-ERROR> [Unknown keyword argument: :DECLARE]
+ENSURE-GENERIC-FUNCTION.14 fail Actual values: (C (C . B)) NIL (C (C . B))
+REINITIALIZE-INSTANCE.ERROR.1 fail Actual value: #<CLASS-01>
+SHARED-INITIALIZE.6.6 fail Actual values: (NIL NIL) T (T T) W Z
+SHARED-INITIALIZE.ERROR.4 fail Actual values: NIL #<SHARED-INIT-CLASS-01>
+MAKE-INSTANCE.ERROR.3 fail Actual value: T
+MAKE-INSTANCE.ERROR.4 fail Actual value: T
+MAKE-LOAD-FORM.ORDER.8 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+MAKE-LOAD-FORM.ORDER.13 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+MAKE-LOAD-FORM.ORDER.14 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+DEFGENERIC.4 fail Actual values: T T (1 A) (2 B) (B A)
+DEFGENERIC.33 fail Actual value: #<SIMPLE-ERROR> [Undefined function: (SETF APPLY)]
+DEFGENERIC-METHOD-COMBINATION.NCONC.5 fail Actual values: (FOO (A B D)) (FOO (B D)) (B D) (C D) (D . E)
+FIND-CLASS.16 fail Actual values: 0 T T
+CALL-NEXT-METHOD.ERROR.1 fail Actual value: NIL
+CALL-NEXT-METHOD.ERROR.2 fail Actual value: :BAD
+DEFINE-METHOD-COMBINATION-LONG.11.2 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+DEFINE-METHOD-COMBINATION-LONG.11.3 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+DEFINE-METHOD-COMBINATION-LONG.11.4 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+FIND-METHOD.ERROR.9 fail Actual value: NIL
+FIND-METHOD.ERROR.10 fail Actual value: NIL
+ADD-METHOD.1 fail Actual value: #<SIMPLE-ERROR> [#<METHOD> is a method of another generic function, #<FUNCTION>.]
+ADD-METHOD.2 fail Actual value: #<SIMPLE-ERROR> [#<METHOD> is a method of another generic function, #<FUNCTION>.]
+SETF-CLASS-NAME.1 fail Actual value: NIL

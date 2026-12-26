@@ -57,7 +57,7 @@ Since every heap object is aligned to two words, the low tag of a pointer can be
 
 **Proposed.** An object reached through an *other pointer* begins with a header word. The low 8 bits of the header are the *widetag*, which identifies the type of the object; the remaining bits hold its length, in elements or in words, or flags, as the widetag determines.
 
-The widetags distinguish at least: symbols; bignums; double floats; single floats on 32-bit hosts; ratios and complex numbers; simple vectors; specialized vectors of each supported element type, including bit vectors, strings of base characters and of characters, and vectors of `(unsigned-byte 8)`, `(signed-byte 64)`, `single-float`, `double-float` and `(complex double-float)`; array headers for arrays that are not simple vectors; code objects; weak objects; foreign pointers; and forwarding objects (section 3.5).
+The widetags distinguish at least: symbols; bignums; double floats; single floats on 32-bit hosts; ratios and complex numbers; simple vectors; specialized vectors of each supported element type, including bit vectors, strings of base characters and of characters, vectors of element type `nil` (plan decision 2.13), and vectors of `(unsigned-byte 8)`, `(signed-byte 64)`, `single-float`, `double-float` and `(complex double-float)`; array headers for arrays that are not simple vectors; code objects; weak objects; foreign pointers; and forwarding objects (section 3.5).
 
 An instance, reached through an *instance pointer*, also begins with a header, whose widetag is that of instances.
 
