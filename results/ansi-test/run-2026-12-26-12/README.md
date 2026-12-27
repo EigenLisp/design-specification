@@ -47,7 +47,7 @@ The method is that of the [tenth run](../run-2026-12-26-10/README.md#method), wi
 
 ## Observations
 
-1. **Iteration.** *iteration* passed 839, from 781. Its four remaining failures are `LOOP.1.40` to `LOOP.1.43`, which ansi-test marks with the notes `:loop-iteration-values-in-finally` and `:ansi-spec-problem`: they expect values of the iteration variables in the `finally` clause that the standard does not determine.
+1. **Iteration.** *iteration* passed 839, from 781. Its four remaining failures are `LOOP.1.40` to `LOOP.1.43`, which ansi-test marks with the notes `:loop-iteration-values-in-finally` and `:ansi-spec-problem`: ansi-test itself records a possible problem in the standard for the values of the iteration variables in the `finally` clause that they expect. Core does not yet give those values.
 2. **The class hierarchy.** `TYPES.3`, whose possible disagreement with the standard was recorded with the ninth run, passes under decision 2.14. *types-and-classes* has one failure left, `DEFTYPE.15`.
 3. **Strings.** *strings* passed all 509 tests.
 4. **Tests that stopped.** No test failed with a value that passed in the eleventh run. Thirteen tests stopped for time that did not stop in the eleventh run, six in *numbers* and seven in *printer*; in the eleventh run, eighteen others stopped that did not stop here. Seventeen of those pass; the eighteenth, `FORMAT.S.8`, fails with a value: `~S` prints some control characters without their names. Each is a test of many random cases near the time limit, so which of them stops varies between runs.
