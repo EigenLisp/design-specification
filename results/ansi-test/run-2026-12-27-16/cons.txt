@@ -1,0 +1,12 @@
+RPLACA.ERROR.1 fail Actual value: ((NIL ((:IS-TYPEP NIL LIST))))
+RPLACD.ERROR.1 fail Actual value: ((NIL ((:IS-TYPEP NIL LIST))))
+MAKE-LIST.ERROR.1 fail Actual value: ((1.2 (NIL (NIL NIL))) (1.3 (NIL (NIL NIL))) (1.5 (NIL (NIL NIL))) (1.8 (NIL (NIL NIL))) (3/5 (NIL (NIL))))
+MEMBER-IF.4 fail Actual value: NIL
+MEMBER-IF-NOT.4 fail Actual value: T
+GET-PROPERTIES.ERROR.4 fail Actual values: NIL NIL NIL NIL
+REMF.ORDER.1 fail Actual values: T (A B E F) 3 3 2
+REMF.ORDER.2 fail Actual values: NIL #((:A 1) (:B 2) (:C 3) NIL)
+REMF.ORDER.3 fail Actual values: T (C D)
+SUBTYPEP-ATOM-CONS fail Actual values: NIL NIL
+SUBTYPEP-ATOM-LIST fail Actual values: NIL NIL
+SUBTYPEP-LIST-ATOM fail Actual values: NIL NIL
