@@ -1,0 +1,19 @@
+EXPORT.4 fail Actual value: T
+EXPORT.5 fail Actual value: T
+MAKE-PACKAGE.ERROR.1 fail Actual value: FAIL
+MAKE-PACKAGE.ERROR.2 fail Actual value: FAIL
+MAKE-PACKAGE.ERROR.3 fail Actual value: FAIL
+MAKE-PACKAGE.ERROR.4 fail Actual value: FAIL
+UNINTERN.8 fail Actual value: NIL
+DO-SYMBOLS.8 fail Actual value: #<SIMPLE-ERROR> [No tag BAR]
+DO-SYMBOLS.17 fail Actual value: :BAD
+DO-EXTERNAL-SYMBOLS.8 fail Actual value: #<SIMPLE-ERROR> [No tag BAR]
+DO-EXTERNAL-SYMBOLS.17 fail Actual value: :BAD
+DO-ALL-SYMBOLS.4 fail Actual value: :BAD
+DO-ALL-SYMBOLS.6 fail Actual value: :BAD
+DO-ALL-SYMBOLS.7 fail Actual value: :BAD2
+DO-ALL-SYMBOLS.8 fail Actual value: :BAD2
+DO-ALL-SYMBOLS.9 fail Actual value: NIL
+DO-ALL-SYMBOLS.11 fail Actual value: :BAD
+DO-ALL-SYMBOLS.12 fail Actual value: :BAD1
+IMPORT.ERROR.3 fail Actual values: NIL T

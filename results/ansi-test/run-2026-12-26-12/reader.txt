@@ -1,0 +1,1 @@
+not-loaded reader/readtable-case.lsp (SYMBOL-MACROLET |...|) The variable LOOKUP-TABLE is unbound.
