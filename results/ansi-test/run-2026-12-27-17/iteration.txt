@@ -1,0 +1,4 @@
+LOOP.1.40 fail Actual value: 6
+LOOP.1.41 fail Actual value: 5
+LOOP.1.42 fail Actual value: -1
+LOOP.1.43 fail Actual value: 0

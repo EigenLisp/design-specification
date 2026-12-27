@@ -1,0 +1,2 @@
+GET-INTERNAL-REAL-TIME.1 fail Actual value: NIL
+GET-INTERNAL-RUN-TIME.1 fail Actual value: NIL
