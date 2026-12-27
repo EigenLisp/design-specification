@@ -1,0 +1,71 @@
+PRINT.SHORT-FLOAT.RANDOM stopped
+PRINT.LONG-FLOAT.1 stopped
+PRINT.CHAR.4 fail Actual value: "#\\Space"
+PRINT.CHAR.10 fail Actual value: ((#\Space "#\\Space"))
+PRINT.SYMBOL.RANDOM.1 fail Actual value: ((PRINT-SYMBOL-TEST-PACKAGE::|a| "print-symbol-test-package::A" PRINT-SYMBOL-TEST-PACKAGE::A (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 8) (*PRINT-RADIX* NIL) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* T) (*PRINT-ESCAP
+PRINT.SYMBOL.RANDOM.2 fail Actual value: ((PRINT-SYMBOL-TEST-PACKAGE::|Ti| "PRINT-SYMBOL-TEST-PACKAGE::Ti" PRINT-SYMBOL-TEST-PACKAGE::TI (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 15) (*PRINT-RADIX* T) (*PRINT-CASE* :DOWNCASE) (*PRINT-CIRCLE* T) (*PRINT-ESC
+PRINT.SYMBOL.RANDOM.3 fail Actual value: ((DEFCLASS "DEFCLASS" 705129219012 (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 34) (*PRINT-RADIX* NIL) (*PRINT-CASE* :DOWNCASE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* T) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 32) (*PRINT-LEN
+PRINT.SYMBOL.RANDOM.4 fail Actual value: ((BUTLAST "BUTLAST" 12848901021 (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 32) (*PRINT-RADIX* T) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* T) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 16) (*PRINT-LENGTH* 1) (
+PRINT.CONS.RANDOM.1 stopped
+PRINT.BACKQUOTE.RANDOM.14 stopped
+PRINT.VECTOR.RANDOM.1 fail Actual value: ((#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL) "#(NIL NIL NIL NIL NIL NIL NIL NIL NIL NIL)" #(19886 19886 19886 19886 19886 19886 19886 19886 19886 19886) (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 29) (*PRINT-RADIX*
+PRINT.VECTOR.RANDOM.4 stopped
+PRINT.ARRAY.0.8 fail Actual value: ((#0A1 "#0A#o1" #0A1 (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 8) (*PRINT-RADIX* T) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 20) (*PRINT-LENGTH* 6) (*PRINT-LIN
+PRINT.ARRAY.2.21 fail Actual value: (((0 2) #2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 24) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* NIL) (*PRINT-LEVEL* 6) (*PRINT-LENGT
+PRINT.ARRAY.2.22 fail Actual value: ((#2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 31) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* T) (*PRINT-GENSYM* NIL) (*PRINT-LEVEL* 16) (*PRINT-LENGTH* 34
+PRINT.ARRAY.2.23 fail Actual value: ((#2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 25) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 39) (*PRINT-LENGTH* 47) (
+PRINT.ARRAY.2.24 fail Actual value: ((#2A((1 1 1 1) (1 1 1 1) (1 1 1 1)) "#2A((#17r1 #17r1 #17r1 #17r1) (#17r1 #17r1 #17r1 #17r1) (#17r1 #17r1 #17r1 #17r1))" #2A((1 1 1 1) (1 1 1 1) (1 1 1 1)) (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 17) (*PRINT-RADI
+PRINT.PATHNAME.1 fail Actual value: ((#P".txt" "#P\".txt\"" #P".txt" (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 23) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 16) (*PRINT-LEN
+PPRINT-LOGICAL-BLOCK.17 fail Actual value: "((8) (8))"
+PRINT-UNREADABLE-OBJECT.2 fail Actual value: ((NIL (NIL) (NIL) "#<NULL>" "#<NULL X>") (0 (NIL) (NIL) "#<FIXNUM>" "#<FIXNUM X>") (#\Space (NIL) (NIL) "#<CHARACTER>" "#<CHARACTER X>") ("^@" (NIL) (NIL) "#<STRING>" "#<STRING X>") ((A B) (NIL) (NIL) "#<CONS>" "#<CONS X>") (#<
+PRINT-UNREADABLE-OBJECT.3 fail Actual value: ((NIL (NIL) (NIL) "#<FOO>" "#<>") (0 (NIL) (NIL) "#<FOO>" "#<>") (#\Space (NIL) (NIL) "#<FOO>" "#<>") ("^@" (NIL) (NIL) "#<FOO>" "#<>") ((A B) (NIL) (NIL) "#<FOO>" "#<>") (#<ARITHMETIC-ERROR> (NIL) (NIL) "#<FOO>" "#<>") (#<PACK
+PRINT-UNREADABLE-OBJECT.4 fail Actual value: ((NIL (NIL) "#<NULL FOO>") (0 (NIL) "#<FIXNUM FOO>") (#\Space (NIL) "#<CHARACTER FOO>") ("^@" (NIL) "#<STRING FOO>") ((A B) (NIL) "#<CONS FOO>") (#<ARITHMETIC-ERROR> (NIL) "#<ARITHMETIC-ERROR FOO>") (#<PACKAGE "COMMON-LISP"> (N
+WRITE-TO-STRING.1 stopped
+PRINT-LENGTH.11 fail Actual value: ("#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)")
+FORMAT.B.13 stopped
+FORMAT.F.3 stopped
+FORMAT.F.38 stopped
+FORMAT.F.44 stopped
+FORMAT.E.1 stopped
+FORMAT.E.2 stopped
+FORMAT.E.26 stopped
+FORMAT.A.34 fail Actual value: #<TYPE-ERROR> [The value -1 is not of type (INTEGER 0 *).]
+FORMATTER.A.34 fail Actual value: #<TYPE-ERROR> [The value -1 is not of type (INTEGER 0 *).]
+FORMAT.S.34 fail Actual value: #<TYPE-ERROR> [The value -1 is not of type (INTEGER 0 *).]
+FORMATTER.S.34 fail Actual value: #<TYPE-ERROR> [The value -1 is not of type (INTEGER 0 *).]
+FORMAT.LOGICAL-BLOCK.22 fail Actual value: "(1 2 3)"
+FORMAT.LOGICAL-BLOCK.25 fail Actual value: "(1 2 3)"
+FORMAT.LOGICAL-BLOCK.27 fail Actual value: "**1 2 3"
+FORMAT.LOGICAL-BLOCK.28 fail Actual value: "**1 2 3XX"
+FORMAT.LOGICAL-BLOCK.29 fail Actual value: "**1 2 3)"
+FORMAT.JUSTIFY.8 fail Actual value: ((3 2 29 "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" " xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx") (7 5 47 "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" " xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxx
+FORMAT.{.1 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~{~ ~}"]
+FORMATTER.{.1 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~{~ ~}"]
+FORMAT.{.7 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~1{~ ~}"]
+FORMATTER.{.7 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~1{~ ~}"]
+FORMAT.{.31 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~2{~ ~:}"]
+FORMATTER.{.31 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~2{~ ~:}"]
+FORMAT.:{.2 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~:{~ ~}"]
+FORMATTER.:{.2 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~:{~ ~}"]
+FORMAT.@{.1 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~@{~ ~}"]
+FORMATTER.@{.1 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~@{~ ~}"]
+FORMAT.:@{.1 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~:@{~ ~}"]
+FORMATTER.:@{.1 fail Actual value: #<SIMPLE-ERROR> [FORMAT: no more arguments for "~:@{~ ~}"]
+FORMAT.:^.:{.2 fail Actual value: "(1)"
+FORMATTER.:^.:{.2 fail Actual value: "(1)"
+FORMAT.:^.:{.3 fail Actual value: "1234"
+FORMATTER.:^.:{.3 fail Actual value: "1234"
+FORMAT.:^.:@{.2 fail Actual value: "(1)"
+FORMATTER.:^.:@{.2 fail Actual value: #<SIMPLE-ERROR> [Tail is ((2) (3)), length should be 0]
+FORMAT.:^.:@{.3 fail Actual value: "1234"
+FORMATTER.:^.:@{.3 fail Actual value: "1234"
+FORMAT.^.@?.1 fail Actual value: "1Y2"
+FORMATTER.^.@?.1 fail Actual value: #<SIMPLE-ERROR> [Tail is (3 4), length should be 1]
+FORMAT.^.(.1 fail Actual value: ""
+FORMATTER.^.(.1 fail Actual value: ""
+FORMAT.^.:(.1 fail Actual value: ""
+FORMATTER.^.:(.1 fail Actual value: ""
+FORMAT.^.@(.1 fail Actual value: ""
+FORMATTER.^.@(.1 fail Actual value: ""
+FORMAT.^.@:(.1 fail Actual value: ""
+FORMATTER.^.@:(.1 fail Actual value: ""
