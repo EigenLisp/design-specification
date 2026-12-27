@@ -130,3 +130,11 @@ Decided 2026-12-26. The class precedence list of `class` is `class`, `standard-o
 ## 2.15 Standard Generic Functions
 
 Decided 2026-12-26. Each function that the standard names a standard generic function is a generic function of the class `standard-generic-function`, to which methods can be added. Those that Core defined as ordinary functions (`add-method`, `allocate-instance`, `class-name`, `find-method`, `function-keywords`, `make-instance`, `method-qualifiers` and `remove-method`) become generic functions whose methods, specialized on the classes that the standard names for their parameters, call the ordinary functions.
+
+## 2.16 Names of Control Characters
+
+Decided 2026-12-27. Every non-graphic character has a name ([CLHS, CHAR-NAME](https://www.lispworks.com/documentation/HyperSpec/Body/f_char_n.htm)). The non-graphic characters of Core are the control characters of Unicode, U+0000 to U+001F and U+007F to U+009F, which have no Unicode name; each of them has formal name aliases, of which at least one is an abbreviation (verified 2026-12-27, Unicode `NameAliases.txt`). `char-name` gives the standard or semi-standard name of a character where it has one ([CLHS 13.1.7](https://www.lispworks.com/documentation/HyperSpec/Body/13_ag.htm)), the names `Nul` and `Escape` that Core gave U+0000 and U+001B before, and otherwise the first abbreviation of its aliases, capitalized as the standard names are: `Soh` for U+0001, `Csi` for U+009B. The reader accepts every one of these names, the other abbreviations, and the names `U` followed by hexadecimal digits of a code.
+
+## 2.17 Ordinary Functions and Generic Functions
+
+Decided 2026-12-27. `ensure-generic-function`, and so `defgeneric` and `defmethod`, signal an error when the name is that of an ordinary function, a macro or a special operator ([CLHS, ENSURE-GENERIC-FUNCTION](https://www.lispworks.com/documentation/HyperSpec/Body/f_ensure.htm)), including the functions of the standard that Core defines as ordinary functions. Earlier Core made such a function the primary method of a new generic function of the same name. The standard generic functions are generic functions in the image (decision 2.15, to which `(setf class-name)` is added), and the conversion remains only while Core is built.
