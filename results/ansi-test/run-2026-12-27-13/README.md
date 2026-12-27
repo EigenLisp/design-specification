@@ -11,7 +11,7 @@ The thirteenth complete run of the test suite ansi-test on EigenLisp Core. It fo
 
 ## Method
 
-The method is that of the [tenth run](../run-2026-12-26-10/README.md#method): one process ran the chapter *printer*, and another the other chapters. For about seven minutes of the run, a full build of Core shared the processor with them.
+The method is that of the [tenth run](../run-2026-12-26-10/README.md#method): one process ran the chapter *printer*, and another the other chapters. No other process shared the processor with them.
 
 ## Results
 
