@@ -1,0 +1,3 @@
+MAP.48 fail Actual value: #<TYPE-ERROR> [The value (1 2 3 4 5) is not of type (OR (VECTOR T 10) (VECTOR T 5)).]
+NREVERSE-VECTOR.5 fail Actual values: #(5 4 3 2 1) NIL
+NREVERSE-VECTOR.6 fail Actual values: #(5 4 3 2 1) NIL
