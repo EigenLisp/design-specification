@@ -1,0 +1,5 @@
+WARN.14 fail Actual values: NIL NIL
+CONDITION-6-SLOTS.5 fail Actual value: NIL
+CONDITION-7-SLOTS.4 fail Actual value: NIL
+MAKE-CONDITION.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
+MAKE-CONDITION.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]
