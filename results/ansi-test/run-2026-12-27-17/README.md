@@ -48,4 +48,4 @@ The method is that of the [tenth run](../run-2026-12-26-10/README.md#method): on
 ## Observations
 
 1. **Printer.** *printer* passed 2404, from 2375.
-2. **Tests that stopped.** Ten tests stopped for time that did not stop in the sixteenth run, two in *arrays*, three in *numbers* and five in *printer*. Of the ten that stopped in the sixteenth run and not here, nine pass. The tenth, `PRINT.CONS.RANDOM.1`, a test of random conses printed and read back, fails; it failed in the eleventh, twelfth, fourteenth and fifteenth runs as well, and stopped in the thirteenth and sixteenth. No other test failed that passed in the sixteenth run.
+2. **Tests that stopped.** Ten tests stopped for time that did not stop in the sixteenth run, two in *arrays*, three in *numbers* and five in *printer*. Of the ten that stopped in the sixteenth run and not here, nine pass. The tenth, `PRINT.CONS.RANDOM.1`, a test of random conses printed and read back, fails; it failed in the eleventh to fourteenth runs as well, and stopped in the fifteenth and sixteenth. No other test failed that passed in the sixteenth run.
