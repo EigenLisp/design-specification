@@ -1,0 +1,21 @@
+PRINT.SHORT-FLOAT.RANDOM stopped
+PRINT.LONG-FLOAT.2 stopped
+PRINT.SYMBOL.RANDOM.2 stopped
+PRINT.CONS.RANDOM.1 stopped
+PRINT.BIT-VECTOR.RANDOM stopped
+PRINT.VECTOR.RANDOM.4 stopped
+PRINT.ARRAY.2.21 fail Actual value: (((0 2) #2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 24) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* NIL) (*PRINT-LEVEL* 6) (*PRINT-LENGT
+PRINT.ARRAY.2.22 fail Actual value: ((#2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 31) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* T) (*PRINT-GENSYM* NIL) (*PRINT-LEVEL* 16) (*PRINT-LENGTH* 34
+PRINT.ARRAY.2.23 fail Actual value: ((#2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 25) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 39) (*PRINT-LENGTH* 47) (
+PPRINT-LOGICAL-BLOCK.17 fail Actual value: "((8) (8))"
+PRINT-UNREADABLE-OBJECT.2 fail Actual value: ((NIL (NIL) (NIL) "#<NULL>" "#<NULL X>") (0 (NIL) (NIL) "#<FIXNUM>" "#<FIXNUM X>") (#\ (NIL) (NIL) "#<CHARACTER>" "#<CHARACTER X>") ("^@" (NIL) (NIL) "#<STRING>" "#<STRING X>") ((A B) (NIL) (NIL) "#<CONS>" "#<CONS X>") (#<ARITH
+WRITE-TO-STRING.1 stopped
+FORMAT.R.39 stopped
+FORMAT.B.13 stopped
+FORMAT.F.3 stopped
+FORMAT.F.38 stopped
+FORMAT.F.44 stopped
+FORMAT.E.1 stopped
+FORMAT.E.2 stopped
+FORMAT.E.26 stopped
+FORMAT.JUSTIFY.8 fail Actual value: ((3 2 29 "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" " xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx") (7 5 47 "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" " xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxx

@@ -1,0 +1,2 @@
+BIT-IOR.RANDOM.1 stopped
+BIT-XOR.RANDOM.1 stopped

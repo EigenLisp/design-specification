@@ -1,0 +1,1 @@
+MAP.48 fail Actual value: #<TYPE-ERROR> [The value (1 2 3 4 5) is not of type (OR (VECTOR T 10) (VECTOR T 5)).]
