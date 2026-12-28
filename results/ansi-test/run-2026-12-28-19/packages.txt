@@ -1,0 +1,5 @@
+EXPORT.5 fail Actual value: T
+UNINTERN.8 fail Actual value: NIL
+DO-ALL-SYMBOLS.6 fail Actual value: :BAD
+DO-ALL-SYMBOLS.9 fail Actual value: NIL
+DO-ALL-SYMBOLS.12 fail Actual value: :BAD1

@@ -1,0 +1,2 @@
+BUTLAST.5 fail Actual value: #<TYPE-ERROR> [The value (A B C . D) is not of type LIST.]
+GET-PROPERTIES.ERROR.4 fail Actual values: NIL ((TYPEP '(X . Y) 'LIST) "==> true")
