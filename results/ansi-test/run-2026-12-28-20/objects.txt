@@ -1,0 +1,12 @@
+DEFCLASS.FORWARD-REF.1 fail Actual value: #<SIMPLE-ERROR> [No class named #:G62494]
+DEFCLASS.FORWARD-REF.2 fail Actual value: #<SIMPLE-ERROR> [No class named #:G62496]
+DEFCLASS.FORWARD-REF.3 fail Actual value: #<SIMPLE-ERROR> [No class named #:G62499]
+DEFCLASS.FORWARD-REF.4 fail Actual value: #<SIMPLE-ERROR> [No class named #:G62506]
+MAKE-LOAD-FORM.ORDER.8 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+MAKE-LOAD-FORM.ORDER.13 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+MAKE-LOAD-FORM.ORDER.14 fail Actual value: #<SIMPLE-ERROR> [Unknown operation 19 in a compiled file.]
+CALL-NEXT-METHOD.ERROR.1 fail Actual value: NIL
+CALL-NEXT-METHOD.ERROR.2 fail Actual value: :BAD
+DEFINE-METHOD-COMBINATION-LONG.11.2 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+DEFINE-METHOD-COMBINATION-LONG.11.3 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]
+DEFINE-METHOD-COMBINATION-LONG.11.4 fail Actual value: #<UNBOUND-VARIABLE> [The variable X1 is unbound.]

@@ -1,0 +1,3 @@
+SYMBOL-FUNCTION.ERROR.5 fail Actual value: NIL
+GET.6 fail Actual values: 1 NIL
+GET.ORDER.4 fail Actual values: T 1 2 NIL 2 T
