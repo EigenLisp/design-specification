@@ -1,0 +1,5 @@
+DEFMACRO.4 fail Actual value: :BAD
+SYMBOL-MACROLET.ERROR.1 fail Actual values: NIL 20
+SYMBOL-MACROLET.ERROR.2 fail Actual values: NIL A
+SYMBOL-MACROLET.ERROR.3 fail Actual values: NIL 19
+MACRO-FUNCTION.7 fail Actual value: #<UNDEFINED-FUNCTION> [The function NIL is undefined.]

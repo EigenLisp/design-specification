@@ -1,0 +1,1 @@
+COMPILE-FILE.16 fail Actual values: T (#P"/tmp/core-run2/build/ansi-scratch/sandbox/compile-file-test-file-5.lsp" #P"/tmp/core-run2/build/ansi-scratch/sandbox/compile-file-test-file-5.lsp")

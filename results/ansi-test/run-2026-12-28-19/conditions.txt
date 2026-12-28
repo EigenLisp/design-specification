@@ -1,0 +1,3 @@
+WARN.14 fail Actual values: NIL NIL
+MAKE-CONDITION.3 fail Actual value: #<UNDEFINED-FUNCTION> [The function C is undefined.]
+MAKE-CONDITION.4 fail Actual value: #<UNDEFINED-FUNCTION> [The function C is undefined.]

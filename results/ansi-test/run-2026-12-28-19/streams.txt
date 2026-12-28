@@ -1,0 +1,2 @@
+READ-SEQUENCE.ERROR.7 fail Actual values: NIL ((TYPEP '(A . B) 'LIST) "==> true")
+WRITE-SEQUENCE.ERROR.3 fail Actual values: NIL ((TYPEP '(#\a . #\b) 'LIST) "==> true")
