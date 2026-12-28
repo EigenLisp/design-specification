@@ -1,0 +1,1 @@
+DEFTYPE.15 fail Actual values: T (NIL T T NIL NIL) (NIL T T T NIL)
