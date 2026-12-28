@@ -1,0 +1,36 @@
+PRINT.SHORT-FLOAT.RANDOM stopped
+PRINT.LONG-FLOAT.2 stopped
+PRINT.SYMBOL.RANDOM.2 stopped
+PRINT.SYMBOL.RANDOM.3 fail Actual value: ((EIGENLISP-SYSTEM::%DOT "EIGENLISP-SYSTEM::%DOT" :READER-ERROR (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 3) (*PRINT-RADIX* T) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* T) (*PRINT-GENSYM* NIL) (*PR
+PRINT.SYMBOL.RANDOM.4 fail Actual value: ((EIGENLISP-SYSTEM::%DOT "eigenlisp-system::%dot" :READER-ERROR (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 21) (*PRINT-RADIX* NIL) (*PRINT-CASE* :DOWNCASE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* NIL)
+PRINT.CONS.RANDOM.1 stopped
+PRINT.BIT-VECTOR.RANDOM stopped
+PRINT.VECTOR.RANDOM.4 stopped
+PRINT.ARRAY.0.8 fail Actual value: ((#0A1 "#0A#o1" #0A1 (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 8) (*PRINT-RADIX* T) (*PRINT-CASE* :UPCASE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 20) (*PRINT-LENGTH* 6) (*PRINT-LIN
+PRINT.ARRAY.2.21 fail Actual value: (((0 2) #2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 24) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* NIL) (*PRINT-LEVEL* 6) (*PRINT-LENGT
+PRINT.ARRAY.2.22 fail Actual value: ((#2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* NIL) (*PRINT-BASE* 31) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* T) (*PRINT-GENSYM* NIL) (*PRINT-LEVEL* 16) (*PRINT-LENGTH* 34
+PRINT.ARRAY.2.23 fail Actual value: ((#2A() "#2A()" #2A() (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 25) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* NIL) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 39) (*PRINT-LENGTH* 47) (
+PRINT.ARRAY.2.24 fail Actual value: ((#2A((1 1 1 1) (1 1 1 1) (1 1 1 1)) "#2A((#17r1 #17r1 #17r1 #17r1) (#17r1 #17r1 #17r1 #17r1) (#17r1 #17r1 #17r1 #17r1))" #2A((1 1 1 1) (1 1 1 1) (1 1 1 1)) (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 17) (*PRINT-RADI
+PRINT.PATHNAME.1 fail Actual value: ((#P".txt" "#P\".txt\"" #P".txt" (*PRINT-READABLY* T) (*PRINT-ARRAY* T) (*PRINT-BASE* 23) (*PRINT-RADIX* NIL) (*PRINT-CASE* :CAPITALIZE) (*PRINT-CIRCLE* T) (*PRINT-ESCAPE* NIL) (*PRINT-GENSYM* T) (*PRINT-LEVEL* 16) (*PRINT-LEN
+PPRINT-LOGICAL-BLOCK.17 fail Actual value: "((8) (8))"
+PRINT-UNREADABLE-OBJECT.2 fail Actual value: ((NIL (NIL) (NIL) "#<NULL>" "#<NULL X>") (0 (NIL) (NIL) "#<FIXNUM>" "#<FIXNUM X>") (#\ (NIL) (NIL) "#<CHARACTER>" "#<CHARACTER X>") ("^@" (NIL) (NIL) "#<STRING>" "#<STRING X>") ((A B) (NIL) (NIL) "#<CONS>" "#<CONS X>") (#<ARITH
+WRITE-TO-STRING.1 stopped
+PRINT-LENGTH.11 fail Actual value: ("#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)" "#S(PRINT-LENGTH-STRUCT :FOO 17)")
+FORMAT.R.21 stopped
+FORMAT.B.30 stopped
+FORMAT.F.38 stopped
+FORMAT.F.44 stopped
+FORMAT.E.1 stopped
+FORMAT.E.2 stopped
+FORMAT.E.26 stopped
+FORMAT.JUSTIFY.8 fail Actual value: ((3 2 29 "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" " xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx") (7 5 47 "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" " xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxx
+FORMAT.:^.:{.2 fail Actual value: "(1)"
+FORMATTER.:^.:{.2 fail Actual value: "(1)"
+FORMAT.:^.:{.3 fail Actual value: "1234"
+FORMATTER.:^.:{.3 fail Actual value: "1234"
+FORMAT.:^.:@{.2 fail Actual value: "(1)"
+FORMATTER.:^.:@{.2 fail Actual value: #<SIMPLE-ERROR> [Tail is ((2) (3)), length should be 0]
+FORMAT.:^.:@{.3 fail Actual value: "1234"
+FORMATTER.:^.:@{.3 fail Actual value: "1234"
+FORMAT.^.@?.1 fail Actual value: "1Y2"
+FORMATTER.^.@?.1 fail Actual value: #<SIMPLE-ERROR> [Tail is (3 4), length should be 1]
