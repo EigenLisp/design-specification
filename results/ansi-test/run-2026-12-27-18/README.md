@@ -48,6 +48,6 @@ The method is that of the [tenth run](../run-2026-12-26-10/README.md#method): on
 ## Observations
 
 1. **Printer.** *printer* passed 2410, from 2404. `PRINT-UNREADABLE-OBJECT.3` and `.4`, which print the identity of objects, and `PRINT.SYMBOL.RANDOM.1` pass.
-2. **`PRINT-UNREADABLE-OBJECT.2`** fails: it expects a space after the type even when the body writes nothing, as in `#<CONS >`. The standard words the output that way, SBCL 2.2.9 and ECL 21.2.1 print it, and Clozure CL 1.13 and CLISP 2.49.93 do not (verified 2026-12-27); Core does not, pending a decision.
+2. **`PRINT-UNREADABLE-OBJECT.2`** fails: it expects a space after the type even when the body writes nothing, as in `#<CONS >`. The standard words the output that way, SBCL 2.2.9 and ECL 21.2.1 print it, and Clozure CL 1.13 and CLISP 2.49.93 do not (verified 2026-12-27); Core does not, by plan decision 2.18, item 3, decided after this run.
 3. **`PRINT.SYMBOL.RANDOM.3` and `.4`** fail on the symbol `EIGENLISP-SYSTEM::%DOT`, which the reader of Core took for the dot of a dotted list when read by name. Commit `c38a986`, after this run, makes the dot of the reader a fresh object.
 4. **Tests that stopped.** Six tests stopped for time that did not stop in the seventeenth run, three in *numbers* and three in *printer*. The seven that stopped in the seventeenth run and not here all pass. No test failed that passed in the seventeenth run.
