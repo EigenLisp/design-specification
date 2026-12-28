@@ -78,6 +78,14 @@ An instance, reached through an *instance pointer*, also begins with a header, w
 4. `%eq` does not follow forwarding objects. Core keeps the identity of an instance by never letting its replacement escape: every reference that Lisp code holds is to the forwarding object, until a collection replaces them all.
 5. A replacement is never itself a forwarding object: forwarding an object that already forwards changes its replacement.
 
+### 3.6 Weak Pointers
+
+**Adopted 2026-12-27** (see [Decisions](../plan/02-decisions.md), 2.18). A *weak pointer* refers to an object without keeping it alive.
+
+1. A weak pointer is an object with the widetag #xFF. Its header declares no boxed slot and one word after the header, which holds the referent; the garbage collector does not scan that word.
+2. After a collection has copied every live object, the collector updates each weak pointer that survived: when its referent was copied, the weak pointer holds the referent's new location; when the referent is a forwarding object (section 3.5), the weak pointer refers to its replacement, under the same rule; otherwise the weak pointer holds the unbound marker, and is *broken*.
+3. `%make-weak-pointer` makes a weak pointer to an object, and `%weak-pointer-value` returns its referent and true, or `nil` and false when it is broken (section 7.5). In the proof of concept, Core defines both over `%allocate-object`, `%object-ref` and `%object-set`, which read and write the word of a weak pointer as they do a boxed slot.
+
 ## 4. Memory
 
 **Proposed.** The memory of the VLM is divided into the following areas.
