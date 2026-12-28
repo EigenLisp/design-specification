@@ -188,6 +188,20 @@ Operations that meet none of these criteria are defined in EigenLisp Core. Super
 
 Bignums, ratios, complex numbers and generic arithmetic are defined in EigenLisp Core in terms of these primitives.
 
+**Note on floating-point exceptions (adopted 2026-12-28;** see [Decisions](../plan/02-decisions.md), 2.20**).** The operations on double floats (addition, subtraction, multiplication, division and square root) test each result and trap when it shows an exception whose trap is enabled:
+
+| Exception | Trap code | Result | Operands |
+|---|---:|---|---|
+| overflow | 15 | an infinity | finite, and a divisor not zero |
+| underflow | 16 | a zero | a product of factors not zero, or a quotient of a dividend not zero by a finite divisor |
+| division by zero | 17 | an infinity | a finite dividend not zero, and a divisor of zero |
+| invalid operation | 18 | a NaN | none a NaN |
+
+1. The trap enables are a word of the VLM, outside the heap and the image. A set bit masks an exception: 1 overflow, 2 underflow, 4 division by zero, 8 invalid operation. The word is zero when the VLM starts, so that every trap is enabled.
+2. `%float-trap-mask` returns the word as a fixnum, and `%set-float-trap-mask` sets it.
+3. The object of the trap is the first operand. A trap that the handler resolves with a value returns that value as the result of the operation.
+4. The tests use the bits of the result and of the operands, which every target provides, and not the exception flags of the processor, which differ between targets and which the proof of concept does not read.
+
 ### 7.4 Functions and Control
 
 | Primitive | Description |
