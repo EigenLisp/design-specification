@@ -145,7 +145,7 @@ Decided 2026-12-27. With `:identity` true, `print-unreadable-object` writes a re
 
 1. **Weak objects.** The serial numbers are kept in a table whose keys are held weakly, so that the table keeps no object alive. The VLM provides weak pointers (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 3.6), and Core builds on them tables of EQ keys held weakly, for its own use; the standard defines no such tables.
 2. **Form.** The identity is written as `{` and the serial number in decimal and `}`, as in `#<STANDARD-OBJECT {42}>`.
-3. **Spacing.** A space separates the parts that are written: the type, the output of the body and the identity. No space is written after the type when the body writes nothing, as in `#<CONS>` and `#<CONS {42}>`, as Clozure CL 1.13 and CLISP 2.49.93 print. The standard describes the type as followed by a space and the identity as preceded by one, which ECL 21.2.1 prints literally (`#<cons >`, `#<cons  {42}>`) and ansi-test expects in `PRINT-UNREADABLE-OBJECT.2` (verified 2026-12-27); Core departs from that wording here, and that test is an expected failure.
+3. **Spacing.** A space separates the type from the output of the body, and a space precedes the identity; no space is written after the type when the body writes nothing, as in `#<CONS>` and `#<CONS {42}>`, as Clozure CL 1.13 prints. The standard describes the type as followed by a space and the identity as preceded by one, which ECL 21.2.1 prints literally (`#<cons >`, `#<cons  {42}>`) and ansi-test expects in `PRINT-UNREADABLE-OBJECT.2` (verified 2026-12-27); Core departs from that wording here, and that test is an expected failure.
 
 ## 2.19 Printing Symbols Readably
 
