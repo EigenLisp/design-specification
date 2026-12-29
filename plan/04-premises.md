@@ -49,7 +49,7 @@ The following premises were checked on 2026-11-30 unless another date is given.
 
 ## 4.8 WebAssembly as a Target
 
-**Status.** The features are verified: WebAssembly 3.0 became the current standard in September 2025, adding garbage collection, tail calls, native exception handling and 64-bit memory. WebAssembly is a typed stack machine with structured control flow, unlike the register architectures, so native code on WebAssembly means generated WebAssembly modules. Unverified: whether standalone (WASI) runtimes permit a running module to compile and load new modules without assistance from the host. A module cannot inspect its own call stack, which affects the scanning of garbage-collection roots.
+**Status.** The features are verified: WebAssembly 3.0, completed in September 2025, adds garbage collection, tail calls, native exception handling and 64-bit memory. The W3C publishes it as a Candidate Recommendation Draft, not as a Recommendation (see 4.11). WebAssembly is a typed stack machine with structured control flow, unlike the register architectures, so native code on WebAssembly means generated WebAssembly modules. Unverified: whether standalone (WASI) runtimes permit a running module to compile and load new modules without assistance from the host. A module cannot inspect its own call stack, which affects the scanning of garbage-collection roots.
 
 **Consequence.** The Metamachine models a stack machine with structured control flow. Phase 0 decides between WebAssembly garbage collection and an EigenLisp-managed heap in linear memory with a shadow stack.
 
