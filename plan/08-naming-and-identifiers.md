@@ -18,8 +18,9 @@ Each component carries the prefix "EigenLisp".
 | EigenLisp Libraries | 4 | `eigl-<library>` | not yet created |
 | EigenLisp GPU | 5 | `eigl-gpu` | not yet created |
 | EigenLisp Validation | 6 | `eigl-validation` | not yet created |
+| EigenLisp Open Standards | 8 | `eigl-<library>` | not yet created |
 
-The repository names were chosen on 2026-12-22. Package and system names keep the prefixes above regardless of the name of the repository that contains them.
+The repository names were chosen on 2026-12-22. Package and system names keep the prefixes above regardless of the name of the repository that contains them. The name of EigenLisp Open Standards was chosen on 2026-12-29. Its prefix is proposed: it applies the rule of [Decisions](02-decisions.md), 2.7, in the form used for EigenLisp Libraries. If it is adopted, no library of one of the two takes the name of a library of the other.
 
 ## 8.3 Other Identifiers
 

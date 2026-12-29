@@ -4,6 +4,8 @@
 
 Linear algebra, fast Fourier transforms, special functions, solvers for ordinary and partial differential equations, random-number generation and statistics, interval arithmetic, and units of measurement.
 
+Scientific debugging: a test framework in which each test is an experiment, with seeded trials, verdicts drawn from their evidence, hypotheses recorded as data, delta debugging and statistical fault localization. It is based on [cl-falsify](https://github.com/thephoeron/cl-falsify), by the orchestrator, under the MIT License and in Quicklisp. Added 2026-12-29.
+
 ## Conformance
 
 The libraries are written as conforming code. Fast paths are conditional on `#+eigenlisp` and on a small portability layer.

@@ -1,6 +1,6 @@
 # EigenLisp Project Plan
 
-Version 55, 2026-12-29.
+Version 56, 2026-12-29.
 
 This directory contains the project plan of EigenLisp. Each section of the plan is a separate document.
 
@@ -20,6 +20,7 @@ This directory contains the project plan of EigenLisp. Each section of the plan 
    - [Phase 5: EigenLisp GPU](phases/5-gpu.md)
    - [Phase 6: EigenLisp Validation](phases/6-validation.md)
    - [Phase 7: Quantum Extensions](phases/7-quantum-extensions.md)
+   - [Phase 8: EigenLisp Open Standards](phases/8-open-standards.md)
 7. [Dependencies](07-dependencies.md)
 8. [Naming and Identifiers](08-naming-and-identifiers.md)
 9. [Embedded Architectures Under Review](09-embedded-architectures.md)

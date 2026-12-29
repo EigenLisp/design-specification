@@ -16,6 +16,8 @@ Device code is written in a typed, restricted subset of Common Lisp. Portable Co
 | AMD | AMD GPUs | HIP | hipRTC, AMD's run-time compilation library |
 | WebGPU | browsers (WebAssembly target) | WGSL | the browser's WebGPU implementation |
 
+WebGPU and WGSL are specified by the W3C, and remain part of this phase (see [Phase 8](8-open-standards.md), *Targets of Other Phases*).
+
 The compilers named in the last column are expected to provide run-time compilation as stated; this is to be confirmed for each backend (unverified).
 
 On iOS, kernels compiled ahead of time and packaged in the application are used where run-time compilation of GPU source is not available (to be confirmed).
