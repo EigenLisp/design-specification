@@ -51,7 +51,7 @@ The same machine and Core, with the routines of the call path inline: Metamachin
 
 Bytecode is 18% to 23% faster than in the previous measurement. Native code, which already made its calls inline (virtual-lisp-machine #11), is unchanged within the variation of the machine.
 
-Profile of `bit-ior` with bytecode only: 8.5 billion instructions, down from 10.3 billion. The instructions `call`, `return-single` and `tail-call` take 32% of the time, `allocate-locals` 9.6% and `check-arguments` 6.9%. The accesses to locals and arguments, `symbol-function` and `push-constant` take another 28%, mostly in decoding and dispatch.
+Profile of `bit-ior` with bytecode only: 8.5 billion instructions, down from 10.3 billion. The instructions `call`, `return-single` and `tail-call` take 32% of the time, `allocate-locals` 9.6% and `check-arguments` 6.9%. The accesses to locals and arguments, `symbol-function` and `push-constant` take another 28%.
 
 ### Earlier native timings
 
