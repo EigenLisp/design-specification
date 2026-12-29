@@ -40,6 +40,7 @@ These optimizations serve the performance goal (see [Project Goals](../01-projec
 - lowering to SIMD instructions, together with loop vectorization and unrolling
 - array non-aliasing: an EigenLisp declaration that arrays do not overlap, together with an analysis that proves non-aliasing where it can. The standard permits implementations to define their own declaration identifiers (CLHS 3.3.1).
 - elimination of bounds checks under `(safety 0)`, or wherever the compiler can prove the bounds
+- an intermediate representation in static single-assignment (SSA) form, on which the optimizations of this list are performed. Added 2026-12-29.
 
 ## Ecosystem Support
 
