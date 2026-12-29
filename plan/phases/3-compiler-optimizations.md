@@ -2,7 +2,7 @@
 
 ## Status
 
-Added 2026-12-29. This document plans the optimizing compiler of EigenLisp Core, which serves the performance goal (see [Project Goals](../01-project-goals.md), 1.2) and the optimizations listed in [Phase 3](3-core.md), *Optimizations for Scientific Code*. The work proceeds while Core is completed (see [Decisions](../02-decisions.md), 2.9, item 5), and each optimization is added as measurement shows that it improves the code produced from user code (decision 2.23). The architecture of section 1 is decided; the questions of section 6 are open (see [Open Decisions](../11-open-decisions.md), item 12).
+Added 2026-12-29. This document plans the optimizing compiler of EigenLisp Core, which serves the performance goal (see [Project Goals](../01-project-goals.md), 1.2) and the optimizations listed in [Phase 3](3-core.md), *Optimizations for Scientific Code*. The work proceeds while Core is completed (see [Decisions](../02-decisions.md), 2.9, item 5), and each optimization is added as measurement shows that it improves the code produced from user code (decision 2.23). The architecture of section 1 is decided, and the representations of its first step are specified in the [draft of the intermediate representations](../../specification/compiler-ir-v0.md).
 
 ## 1. Architecture
 
@@ -12,6 +12,8 @@ Decided 2026-12-29.
 2. **SSA from source.** The SSA form is built from the source, through the high-level representation, and not from bytecode, so that it keeps the types, the declarations and the structure that bytecode does not record. The alternative, rejected, was to build it by lifting the bytecode of the current compiler, which would have been quicker to begin but would have lost that information.
 3. **Back ends.** The bytecode back end remains, for every host and for the FASL format (decision 2.22, item 5). The native back end allocates registers and encodes instructions by the encoders that the Metamachine generates from the instruction-set descriptions of the targets (decision 2.22, item 4), in place of the copied templates of the first stages of decision 2.22, item 6, which remain for code that the optimizing compiler does not translate.
 4. **Semantics to respect.** The intermediate representations respect special variables and their bindings, non-local exits and `unwind-protect`, multiple values, the redefinition of functions, and the points at which the collector can run.
+5. **Redefinition and inlining.** The compiler assumes the definition or the type of a global function only where the standard permits: a function of the package `COMMON-LISP`, which a conforming program may not define, undefine or bind as a function ([CLHS 11.1.2.1.2](https://www.lispworks.com/documentation/HyperSpec/Body/11_abab.htm), item 2); under `compile-file`, a function defined in the same file and not declared `notinline`; a function declared `inline`, whose definition must be the same at run time ([CLHS 3.2.2.3](https://www.lispworks.com/documentation/HyperSpec/Body/03_bbc.htm)); and the type that an `ftype` declaration gives. Every other call goes through the function cell of its name, so that a redefinition takes effect, and no compiled code needs to be invalidated when a function is redefined.
+6. **Both back ends.** The optimizations of section 3 are performed on the SSA form, before either back end, so that bytecode receives them as native code does, except register allocation and the lowering to SIMD instructions (section 3, items 3 and 6), which concern the registers and instructions of a target.
 
 ## 2. Foundations
 
@@ -44,8 +46,3 @@ In the order of their expected gain on numerical code. Each is a pass that can b
 3. the optimizations of section 3, in order, each measured.
 
 Targets other than x86-64 come in through their instruction-set descriptions in the Metamachine.
-
-## 6. Open Questions
-
-1. **Redefinition and inlining.** How code that inlines a function, or relies on its inferred type, is invalidated or recompiled when the function is redefined, and which functions may be inlined at all. The standard lets a compiler assume that a call within a file of a function defined in the same file refers to that definition, unless the function is declared `notinline`, and requires a function declared `inline` to have the same definition at run time as in the compilation environment ([CLHS 3.2.2.3](https://www.lispworks.com/documentation/HyperSpec/Body/03_bbc.htm)).
-2. **Bytecode.** Whether the bytecode back end also receives the optimizations of section 3, item 2.
