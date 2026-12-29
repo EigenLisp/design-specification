@@ -45,3 +45,6 @@
     - **Characters.** How the libraries behave on an implementation whose characters do not cover Unicode. The standard requires only that `char-code-limit` be at least 96 ([CLHS, CHAR-CODE-LIMIT](https://www.lispworks.com/documentation/HyperSpec/Body/v_char_c.htm)), while every XML processor must read UTF-8 and UTF-16 ([XML 1.0, 4.3.3](https://www.w3.org/TR/xml/#charencoding)).
     - **Testing.** The testing strategy for each standard, from the survey of its test suite (see [Phase 8](phases/8-open-standards.md), *Research and Design*, steps 4 and 5).
     - **Performance.** The benchmarks by which the optimization of the libraries is measured. The performance goal concerns numerical code (see [Project Goals](01-project-goals.md), 1.2).
+12. **Compiler optimizations** (see [Compiler Optimizations](phases/3-compiler-optimizations.md), section 6).
+    - **Redefinition and inlining.** How code that inlines a function, or relies on its inferred type, is invalidated or recompiled when the function is redefined, and which functions may be inlined.
+    - **Bytecode.** Whether the bytecode back end also receives the simple optimizations of the SSA form.

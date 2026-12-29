@@ -42,6 +42,8 @@ These optimizations serve the performance goal (see [Project Goals](../01-projec
 - elimination of bounds checks under `(safety 0)`, or wherever the compiler can prove the bounds
 - an intermediate representation in static single-assignment (SSA) form, on which the optimizations of this list are performed. Added 2026-12-29.
 
+The architecture of the optimizing compiler, the order of the work and the measurement of each optimization are planned in [Compiler Optimizations](3-compiler-optimizations.md).
+
 ## Ecosystem Support
 
 ASDF, UIOP and Quicklisp are the final item of Phase 3. Added 2026-12-18.

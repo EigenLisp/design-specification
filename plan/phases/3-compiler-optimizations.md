@@ -1,0 +1,51 @@
+# Phase 3: Compiler Optimizations
+
+## Status
+
+Added 2026-12-29. This document plans the optimizing compiler of EigenLisp Core, which serves the performance goal (see [Project Goals](../01-project-goals.md), 1.2) and the optimizations listed in [Phase 3](3-core.md), *Optimizations for Scientific Code*. The work proceeds while Core is completed (see [Decisions](../02-decisions.md), 2.9, item 5), and each optimization is added as measurement shows that it improves the code produced from user code (decision 2.23). The architecture of section 1 is decided; the questions of section 6 are open (see [Open Decisions](../11-open-decisions.md), item 12).
+
+## 1. Architecture
+
+Decided 2026-12-29.
+
+1. **Pipeline.** The compiler translates source code, after macroexpansion, into a high-level intermediate representation that keeps the forms of the program with their lexical environments and declarations. It translates that representation into an intermediate representation in static single-assignment (SSA) form: a control-flow graph of basic blocks, whose values are typed. The optimizations of section 3 are performed on the SSA form, from which two back ends produce code.
+2. **SSA from source.** The SSA form is built from the source, through the high-level representation, and not from bytecode, so that it keeps the types, the declarations and the structure that bytecode does not record. The alternative, rejected, was to build it by lifting the bytecode of the current compiler, which would have been quicker to begin but would have lost that information.
+3. **Back ends.** The bytecode back end remains, for every host and for the FASL format (decision 2.22, item 5). The native back end allocates registers and encodes instructions by the encoders that the Metamachine generates from the instruction-set descriptions of the targets (decision 2.22, item 4), in place of the copied templates of the first stages of decision 2.22, item 6, which remain for code that the optimizing compiler does not translate.
+4. **Semantics to respect.** The intermediate representations respect special variables and their bindings, non-local exits and `unwind-protect`, multiple values, the redefinition of functions, and the points at which the collector can run.
+
+## 2. Foundations
+
+1. **SSA construction.** The SSA form is built during translation, by the algorithm of M. Braun, S. Buchwald, S. Hack, R. Leißa, C. Mallon and A. Zwinkau, "Simple and Efficient Construction of Static Single Assignment Form", *Compiler Construction (CC 2013)*, LNCS 7791, pp. 102–122, Springer, 2013 (https://doi.org/10.1007/978-3-642-37051-9_6), which translates an abstract syntax tree or bytecode directly into SSA form, without a prior analysis. Verified 2026-12-29.
+2. **Dominance and the control-flow graph**, with the analyses that the optimizations need, such as liveness.
+3. **Maps of the registers.** At each point at which the collector can run, the native back end records which registers and slots of the frame hold tagged values, so that native code may keep values in registers across such points. This ends the deferral of decision 2.22, item 3.
+4. **Checking.** A checker of the SSA form, a printer of both representations, and differential testing of the optimizing compiler against the current compiler and the interpreter on the same programs (see [Phase 6](6-validation.md), *Correctness of Generated Code*).
+
+## 3. Optimizations
+
+In the order of their expected gain on numerical code. Each is a pass that can be turned off, so that its effect is measured on its own.
+
+1. **Type inference and unboxed numbers.** Types are inferred from declarations and through the SSA form; double floats and fixnums are kept unboxed, inside loops too, and boxed only where they escape.
+2. **Inlining and the simple optimizations.** Inlining of primitives, of local functions and of functions declared `inline`; constant folding, copy propagation, dead-code elimination, and global value numbering.
+3. **Register allocation.** Linear scan on SSA form, as described by C. Wimmer and M. Franz, "Linear Scan Register Allocation on SSA Form", *Proceedings of the International Symposium on Code Generation and Optimization (CGO 2010)*, pp. 170–179 (https://doi.org/10.1145/1772954.1772979), in which the deconstruction of SSA form is part of the allocator's resolution phase. Verified 2026-12-29.
+4. **Specialized arrays.** Inline access to the elements of specialized arrays, and elimination of bounds checks where the compiler proves the bounds, or under `(safety 0)`.
+5. **Aliasing.** An analysis of aliasing, and the EigenLisp declaration that arrays do not overlap (see [Phase 3](3-core.md), *Optimizations for Scientific Code*).
+6. **Loops.** Hoisting of invariant code, strength reduction and unrolling; then vectorization and lowering to the SIMD instructions of each target.
+7. **Escape analysis.** Boxed numbers and closures that do not escape are allocated in the frame, not in the heap.
+
+## 4. Measurement
+
+1. **Each optimization** is measured before and after, natively and with bytecode only, by the benchmarks of Core ([results/benchmarks](../../results/benchmarks/README.md)), under decision 2.23.
+2. **Numerical kernels.** The benchmarks gain kernels on which the performance goal is judged: a dot product, the multiplication of matrices, a stencil and a fast Fourier transform, beside the current workloads, and, in time, the benchmarks against Fortran (see [Phase 6](6-validation.md), *Performance*).
+
+## 5. Order of the Work
+
+1. the high-level representation and the SSA form, with the checker and the printer, producing bytecode that the existing tests verify;
+2. the native back end with the maps of the registers, at first with a simple allocation;
+3. the optimizations of section 3, in order, each measured.
+
+Targets other than x86-64 come in through their instruction-set descriptions in the Metamachine.
+
+## 6. Open Questions
+
+1. **Redefinition and inlining.** How code that inlines a function, or relies on its inferred type, is invalidated or recompiled when the function is redefined, and which functions may be inlined at all. The standard lets a compiler assume that a call within a file of a function defined in the same file refers to that definition, unless the function is declared `notinline`, and requires a function declared `inline` to have the same definition at run time as in the compilation environment ([CLHS 3.2.2.3](https://www.lispworks.com/documentation/HyperSpec/Body/03_bbc.htm)).
+2. **Bytecode.** Whether the bytecode back end also receives the optimizations of section 3, item 2.
