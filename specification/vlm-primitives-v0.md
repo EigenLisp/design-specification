@@ -105,6 +105,8 @@ An instance, reached through an *instance pointer*, also begins with a header, w
 2. **Proposed.** Code in the code space is never writable and executable at the same time, on every host (see section 7.9).
 3. On the delivery-only platforms, and in processes where dynamic code is blocked (for example by Windows Arbitrary Code Guard), the code space is empty and every function loaded at run time is executed as bytecode.
 
+**Adopted 2026-12-29** ([Decisions](../plan/02-decisions.md), 2.22). The code space is not moved by the collector. Each installed range is owned by a code object in dynamic space, and is freed after a collection in which its code object did not survive. Native code refers to objects of dynamic space only through its code object and its frame.
+
 ## 5. Stacks, Calling Convention and Values
 
 ### 5.1 Stacks
@@ -125,6 +127,8 @@ An instance, reached through an *instance pointer*, also begins with a header, w
 2. The callee parses its own lambda list: it checks the number of arguments, supplies defaults for optional parameters, and builds rest lists and keyword parameters. Primitives for parsing lambda lists are provided (section 7.4). CLISP and ECL both parse lambda lists in the callee ([CLISP research](../research/02-vm-kernel-designs/clisp-and-clasp-bytecode.md), finding 4; [ECL research](../research/02-vm-kernel-designs/ecl.md), finding 6).
 3. A tail call reuses the caller's frame. Tail calls are required of the VLM, not left to the compiler's discretion, so that the WebAssembly target, whose tail calls are general, and the native targets behave alike.
 4. `call-arguments-limit` and `lambda-parameters-limit` are at least 50, as the standard requires ([`call-arguments-limit`](https://www.lispworks.com/documentation/HyperSpec/Body/v_call_a.htm)); their exact values are bounded by the size of the object stack.
+
+**Adopted 2026-12-29** ([Decisions](../plan/02-decisions.md), 2.22). A caller calls a native function and a function of bytecode in the same way. Calls between native functions are direct; a call from one kind to the other passes through the VLM, and tail calls remain proper between the two kinds. A native frame has the layout of a frame of bytecode on the object stack, and its return address is on the host stack. At every call and every allocation, native code keeps each live tagged value in a slot of its frame.
 
 ### 5.3 Values
 
