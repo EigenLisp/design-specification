@@ -24,6 +24,18 @@ Benchmarks are run against SBCL, LispWorks, and baselines in C, Fortran and CUDA
 
 Each benchmark in the agreed set for the performance goal (see [Project Goals](../01-project-goals.md)) is written with the same algorithm in EigenLisp and in Fortran. The Fortran program is built with every baseline compiler and its options, under strict IEEE 754 semantics. Continuous integration records the ratio *r* (EigenLisp run time divided by the best Fortran run time) and classifies each benchmark as competing, outperforming or missing. Results under relaxed mathematics are reported separately. Published benchmark results, such as the tables of Polyhedron, are often obtained with fast-math options and are therefore not comparable; the project runs the suites itself under both settings.
 
+### Representative Benchmark Suite
+
+Added 2026-12-29. Beside the numerical benchmarks, a suite measures Common Lisp as the community uses it, as a fair baseline for every actively maintained implementation, after the manner of benchmarks of random circuits for quantum computers, which no one device is tuned for.
+
+1. **Content.** The suite is a sample of top-level forms, drawn at random from a fixed seed, that covers the whole of the standard: every function, macro and special operator of the package `COMMON-LISP` occurs at least once, except those whose effect is interactive or depends on the environment (such as `ed`, `inspect`, `dribble` and `break`), which are listed with the suite. Beyond that floor, each feature occurs in proportion to how much the community uses it.
+2. **Measure of use.** The frequency of use of each operator is measured on a corpus of community code, the projects of a dated Quicklisp dist being the first candidate.
+3. **Conformance.** Every form is conforming code that terminates, so that every conforming implementation runs the whole suite. The results of each form are compared across implementations, so the suite also serves as a differential test of conformance.
+4. **Reporting.** Times are reported for each form and in total, weighted by frequency of use, for each implementation and version, under the same optimization settings, with EigenLisp both native and in bytecode.
+5. **Reproducibility.** The corpus, the measured frequencies, the seed, the generator and the generated suite are published, so that anyone can regenerate the suite and repeat the measurement.
+
+The open questions are recorded in [Open Decisions](../11-open-decisions.md), item 10.
+
 ## Hardware
 
 Testing covers every instruction-set architecture and platform, including the iOS and Android builds compiled ahead of time; Android is tested on devices or emulators with 16 KB pages. The Raspberry Pi 5 serves for Linux on AArch64, and the Raspberry Pi Pico 2 for both Cortex-M33 and RV32.
