@@ -34,7 +34,7 @@ The floating-point environment; SIMD; threads and futures; the foreign-function 
 5. AArch64 macOS
 6. AArch64 Android
 7. AArch64 iOS
-8. WebAssembly
+8. WebAssembly (specified by the W3C; see [Phase 8](8-open-standards.md), *Targets of Other Phases*)
 
 The embedded targets, Cortex-M33 and RV32 on the Raspberry Pi Pico 2 (MCU profile), follow the desktop platforms; their order is an open decision.
 

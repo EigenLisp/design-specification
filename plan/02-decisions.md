@@ -182,3 +182,14 @@ Decided 2026-12-29. EigenLisp Core compiles to native code on the hosts that per
 ## 2.23 Where Complexity Is Added
 
 Decided 2026-12-29. Machinery and complexity are added to the compiler, the VLM and the Metamachine when they improve the code produced from user code, including native code and the kernel's own generated code that user code runs through. The compiler and the generators are optimized for their own sake only when their size or their cost has become excessive. Measurement, such as profiling under callgrind, shows which of the two a proposed change serves.
+
+## 2.24 Open Standards Libraries
+
+Decided 2026-12-29. The plan includes libraries that implement open standards, as EigenLisp Open Standards ([Phase 8](phases/8-open-standards.md)).
+
+1. **Place.** The phase follows the standard libraries (Phase 4) in the plan and depends on them. It is numbered 8, so that no existing phase is renumbered.
+2. **Purpose.** The phase complements the mission of the project and is not restricted to it: some of the standards support scientific computing directly, and others make it more accessible. The mission is unchanged (see [Project Goals](01-project-goals.md), 1.1).
+3. **Scope.** The scope is largely the finished standards of the W3C and the Living Standards of the WHATWG. Standards of other bodies are included where interoperability calls for them: a standard is included when a library for a standard of the W3C or the WHATWG needs it, or when it supports scientific computing or widens access to it. Among these, fully open standards are preferred to those whose text is sold or whose use requires a paid license. A standard that is not fully open is deferred, not excluded (see [Premises](04-premises.md), 4.12, and [Phase 8](phases/8-open-standards.md), *Criteria for Other Bodies*). The division into libraries and the order of the work are open (see [Open Decisions](11-open-decisions.md), item 11).
+4. **Rules.** The rules of Phase 4 for conforming code, portability and optimization apply: the libraries run on any conforming implementation, and are heavily optimized for EigenLisp Core only.
+5. **Testing.** The libraries are tested against the official test suites of the standards, where these exist. The error bounds of Phase 4 apply to floating-point results only.
+6. **Existing targets.** WebAssembly, and WebGPU with its shading language WGSL, remain in the phases that depend on them (Phases 1, 2 and 5), and are cross-referenced.

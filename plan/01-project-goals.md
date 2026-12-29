@@ -4,7 +4,7 @@
 
 EigenLisp is Common Lisp for scientific computing. The mission is achieved when the standard libraries on the roadmap are complete.
 
-The libraries in question are EigenLisp Libraries (Phase 4) and EigenLisp GPU (Phase 5). The quantum standard libraries of Phase 7 become part of the mission only when Phase 7 has been reviewed and adopted.
+The libraries in question are EigenLisp Libraries (Phase 4) and EigenLisp GPU (Phase 5). The quantum standard libraries of Phase 7 become part of the mission only when Phase 7 has been reviewed and adopted. The libraries of EigenLisp Open Standards ([Phase 8](phases/8-open-standards.md)) complement the mission; their completion is not a condition of it.
 
 A library is complete when it passes its acceptance tests on EigenLisp Core (Phase 3). The mission therefore also requires the completion of Phases 0 through 3 (Research, Metamachine, VLM and Core).
 

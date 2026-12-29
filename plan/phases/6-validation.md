@@ -50,7 +50,7 @@ The test suite of ASDF, and a Quicklisp test that installs Quicklisp and loads a
 
 ## Libraries
 
-Acceptance tests run on EigenLisp Core, and portability is checked from a single host with cl-feature-matrix (`assert-portable` in continuous integration), for both Phase 4 and Phase 5. Results are checked at run time against MPFR, within each implementation's calibrated bounds and recorded differences.
+Acceptance tests run on EigenLisp Core, and portability is checked from a single host with cl-feature-matrix (`assert-portable` in continuous integration), for Phases 4, 5 and 8. Numerical results are checked at run time against MPFR, within each implementation's calibrated bounds and recorded differences. The libraries of Phase 8 are tested against the official test suites of the standards that they implement (see [Phase 8](8-open-standards.md), *Testing*).
 
 ## Reproducibility of the Bootstrap
 
