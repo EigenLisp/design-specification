@@ -68,6 +68,8 @@ An instance, reached through an *instance pointer*, also begins with a header, w
 3. **Characters.** **Proposed.** A character is immediate, with its code in the high bits of the word: 21 bits are required for every Unicode code point.
 4. **Floats.** **Proposed.** On 64-bit hosts a single float is immediate, in the high 32 bits of the word; a double float is boxed. On 32-bit hosts both are boxed.
 
+**Adopted 2026-12-29** ([Decisions](../plan/02-decisions.md), 2.22). A code object holds, after its header, three boxed slots: its constants, its length in octets, and the address of its native code in the code space, or 0 when it has none; its bytecode follows. The address is aligned to 16 octets, so that it reads as a fixnum and the collector leaves it unchanged. An image does not keep native code: the loader sets the third slot of every code object to 0.
+
 ### 3.5 Forwarding Objects
 
 **Adopted 2026-12-25** (see [Decisions](../plan/02-decisions.md), 2.11). An instance can be replaced by another while keeping its identity, as `change-class` and the updating of instances after a class is redefined require ([CLHS 7.2](https://www.lispworks.com/documentation/HyperSpec/Body/07_b.htm), [4.3.6](https://www.lispworks.com/documentation/HyperSpec/Body/04_cf.htm)). The primitive `%forward-object` (section 7.2) turns an instance into a *forwarding object*, the invisible pointer of the Lisp Machines:
@@ -311,6 +313,14 @@ The local time zone is defined in EigenLisp Core (adopted 2026-12-25; see [Decis
 5. invalidates the instruction cache for the range;
 6. on Windows with Control Flow Guard, registers only the entry points of the code as valid call targets;
 7. returns the installed code object, or signals that native code is unavailable, in which case the caller uses the bytecode.
+
+**Adopted 2026-12-29** ([Decisions](../plan/02-decisions.md), 2.22). In the proof of concept:
+
+1. **Instruction.** `install-code` takes a code object, an octet vector of native code and a simple vector of relocations, or `nil`, and returns the code object, with the address of its native code in its third slot, or `nil` when the code cannot be installed: when the host gives no code space, the space or its table is full, the pages cannot be protected, or a displacement does not fit. The caller then uses the bytecode.
+2. **Relocations.** A relocation is four fixnums: its kind, the position of its field in the code, the index of an entry of the *linkage table* and the position of the end of its instruction. Kind 0 stores the address of the entry in 64 bits; kind 1 stores, in 32 bits, the address less that of the end of the instruction. The linkage table holds the addresses of the routines and data of the kernel, in the order that the Metamachine gives them.
+3. **Space.** The code space is 64 MiB, reserved at startup just after the data of the kernel, so that native code reaches the kernel with displacements of 32 bits where the host honours the address requested. A table of 16,384 entries records its ranges; it holds their code objects weakly, and after each collection the range of a code object that did not survive is freed and reused.
+4. **Protection.** A range is made writable to install code, and then executable: on Linux with `mprotect`, and on Windows with `VirtualProtect`, followed by `FlushInstructionCache`. Steps 2 and 6 above, for macOS and Control Flow Guard, are not yet implemented.
+5. **Calls.** `call-native` calls the native code of a code object as a routine of the kernel without arguments, and returns the value it returns. It serves the tests and the first stage of the backend, until the calls of decision 2.22, item 2, replace it.
 
 **Rationale.** These steps follow the code-loading research ([macOS](../research/04-code-loading/macos-hardened-runtime.md), relevance 2 to 4; [Windows](../research/04-code-loading/windows.md), relevance 2 to 4). Confining every write to the code space to one primitive also keeps open the use of macOS JIT allow-lists, under which all writes to the JIT region go through a fixed set of callbacks.
 
