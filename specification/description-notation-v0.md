@@ -1,6 +1,6 @@
 # EigenLisp Metamachine: Provisional Notation for Descriptions
 
-Draft 0, 2026-12-22.
+Draft 0, 2026-12-22; revised 2026-12-29.
 
 ## 1. Status and Conventions
 
@@ -21,7 +21,7 @@ The notation combines three precedents surveyed in Phase 0:
 ## 3. Descriptions as Data
 
 1. **Proposed.** A description is a file of S-expressions. It is read by the Common Lisp reader with `*read-eval*` bound to false, into a package reserved for descriptions, and is processed by ordinary functions. A description defines no macros and evaluates no code.
-2. **Proposed.** Every form of a description is a list whose first element names its kind: `description`, `type`, `affix`, `storage`, `field`, `data`, `rule`, `alternatives`, `routine`, or, in a target description, `register`, `convention` and `template`.
+2. **Proposed.** Every form of a description is a list whose first element names its kind: `description`, `type`, `affix`, `storage`, `field`, `data`, `rule`, `alternatives`, `routine`, or, in a target description, `register`, `convention` and `template`, or, in an instruction-set description, `register`, `affix` and `encoding`.
 3. Names are symbols, compared by name.
 
 ## 4. Finiteness
@@ -110,6 +110,15 @@ Static data of the kernel: constant octets, or space reserved and filled with ze
 
 This rule stands for five rules, `add-fixnum` to `xor-fixnum`. In `:image`, the expression `(position ?op binary-operation)` is evaluated during expansion; it is the only computation permitted there, and yields the index of a value in its domain.
 
+**Proposed** (2026-12-29). The values of an affix may be lists of equal length, which a `:for` clause binds to a list of variables, element by element:
+
+```lisp
+(affix shift (("shlq" 4) ("shrq" 5) ("sarq" 7)))
+(encoding ?mnemonic (count r64) :for (((?mnemonic ?extension) shift)) :image (...))
+```
+
+This stands for one form for each value of the affix, with `?mnemonic` and `?extension` replaced by its elements. No computation is performed on the elements.
+
 ### 5.8 Alternatives
 
 An alternatives form corresponds to an OR-rule of nML:
@@ -160,7 +169,26 @@ Escapes to code in another language, such as CGEN's `c-code`, are not provided: 
 3. **Pattern templates** map patterns of semantic expressions to target instructions. A variable of a pattern binds a subexpression, which is computed into a temporary first, or an integer, subject to the constraints of `:where`. `:result` names the variable whose register holds the result. The first template whose pattern matches is used.
 4. **Named templates** give the target's instructions for the operations of the translation itself: moves, constants, labels, branches, frames, calls, system calls, calls of functions of the host (`:host-frame`, `:host-argument`, `:host-call`), and the advance and dispatch of the interpreter.
 
-## 8. Generated Products
+## 8. Instruction-Set Descriptions
+
+**Proposed** (2026-12-29; see [Decisions](../plan/02-decisions.md), 2.22, item 4). A description of kind `:instruction-set` gives the registers of a native instruction set and the encodings of its instructions, from which the Metamachine generates an encoder. The forms below are those of x86-64, in the syntax of the GNU assembler; the instruction set of x86-64 is described in `targets/x86-64.description` of the repository [metamachine](https://github.com/EigenLisp/metamachine).
+
+```lisp
+(register rsi 6 :r32 esi :r16 si :r8 sil)
+(register xmm3 3 :class xmm)
+(encoding "movq" (m r64) :image ((rex :w 1 :reg 1 :rm 0) #x8B (modrm :reg 1 :rm 0)))
+(encoding "jmp" (rel8) :image (#xEB (relative 8 0)))
+```
+
+1. **Registers** give the number of each register, which an encoding places in a field, and the names of its parts.
+2. **Encodings** give a mnemonic, the classes of the operands in the order of the syntax, and the elements of the image. The classes are registers of a width (`r64`, `r32`, `r16`, `r8`, `xmm`), an operand in memory (`m`), immediates (`imm8`, `imm32`, `imm64`, `count`, `one`), labels reached by displacements of 8 or 32 bits (`rel8`, `rel32`), and the name of a single register.
+3. **Elements** are octets; `(rex :w w :reg i :rm j)`, a prefix REX, emitted only when it is needed; `(modrm :reg i :rm j)` or `(modrm :extension n :rm j)`, the octet ModRM with its SIB and displacement; `(opcode+register octet i)`; `(immediate bits i)`; and `(relative bits i)`, the displacement from the end of the instruction to a label. An element refers to an operand by its position in the syntax, from 0.
+4. **Selection.** The first encoding of a mnemonic whose classes admit the operands is used, so that shorter forms are listed first. A jump to a label takes a displacement of 8 bits when the label is within reach; the assembler lengthens the others until no displacement changes. A displacement to a label that the program does not define is of 32 bits, and is returned as a relocation.
+5. **Finiteness.** Every class and every element is fixed by the description, and an encoding is expanded only by the affixes of section 5.7, so an instruction-set description expands to a finite set of encodings.
+
+The encoder is tested against the GNU assembler: on samples of the operands of every class for every encoding, and on the section `.text` of the kernels of x86-64 Linux and x86-64 Windows, which it assembles to the same octets.
+
+## 9. Generated Products
 
 From a machine description and a target description, the Metamachine generates:
 
@@ -168,9 +196,11 @@ From a machine description and a target description, the Metamachine generates:
 2. the kernel: an interpreter of the machine's instructions, with its routines, in the target's assembly language, with threaded dispatch (each instruction ends by dispatching the next);
 3. a table of the instructions, for documentation and tests.
 
-## 9. Open Questions
+From an instruction-set description (section 8), the Metamachine generates an encoder of native instructions and an assembler of native programs built on it, as Common Lisp functions.
+
+## 10. Open Questions
 
 1. Whether `:image` admits computations beyond `position` (section 5.7).
-2. Representation of encodings that are not a concatenation of fields.
+2. Representation of encodings that are not a concatenation of fields. For x86-64, answered by the elements of encodings in instruction-set descriptions (section 8); for other instruction sets, open.
 3. Whether instruction selection by templates suffices for targets other than x86-64, or a more general selector is required (Phase 1).
 4. Floating-point modes beyond `f64`.
