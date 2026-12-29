@@ -55,7 +55,8 @@ The rules of [Phase 4](4-libraries.md) apply: the libraries are written as confo
 3. **Standards without a suite.** The project writes the tests, each of which names the requirement that it tests.
 4. **Implementations.** The suites run on EigenLisp Core and on the other implementations on which the result-comparison tests of Phase 4 run (see Phase 4, *Static and Run-Time Checks*).
 5. **Numerical results.** Where a standard requires floating-point results, and neither the standard nor its suite states a tolerance, the bounds of Phase 4 apply (*Reproducible Results*). They do not apply to other results.
-6. **Statements of conformance.** A statement that a library conforms to a standard names the version or date of the standard, the revision of the suite and the list of expected failures. It is made by the project, not by the body that publishes the standard.
+6. **Framework.** The suites are run, and the project's own tests are written, with the library for scientific debugging of [Phase 4](4-libraries.md) (*Scope*). A test that may not be changed is run unchanged, through an adapter written with that library.
+7. **Statements of conformance.** A statement that a library conforms to a standard names the version or date of the standard, the revision of the suite and the list of expected failures. It is made by the project, not by the body that publishes the standard.
 
 ## Licenses
 
@@ -81,7 +82,8 @@ Development is preceded by the following steps, whose results are recorded in th
 2. a survey of the standards of other bodies, and of formats maintained by single projects: those on which the catalogued standards depend, and those in use in scientific computing, each with its status, its terms and its assessment under the criteria above
 3. a survey of the existing Common Lisp libraries that implement any of these standards, with their licenses
 4. a survey of the official test suites, with their licenses
-5. design alternatives, from which the open decisions of this phase are made
+5. a testing strategy for each standard: how its suite is run outside a browser, how tests that may not be changed are run unchanged, and which tests the project writes itself, all with the library for scientific debugging (see *Testing*)
+6. design alternatives, from which the open decisions of this phase are made
 
 ## Schedule
 

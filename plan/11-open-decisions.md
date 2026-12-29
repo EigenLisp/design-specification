@@ -43,4 +43,5 @@
     - **Division and order.** The division into libraries, the order of the work, and the representations that the libraries share, such as those of a document and of an RDF graph.
     - **Prefix.** Whether the libraries take the prefix `eigl-<library>`, as those of Phase 4 do (see [Naming and Identifiers](08-naming-and-identifiers.md), 8.2).
     - **Characters.** How the libraries behave on an implementation whose characters do not cover Unicode. The standard requires only that `char-code-limit` be at least 96 ([CLHS, CHAR-CODE-LIMIT](https://www.lispworks.com/documentation/HyperSpec/Body/v_char_c.htm)), while every XML processor must read UTF-8 and UTF-16 ([XML 1.0, 4.3.3](https://www.w3.org/TR/xml/#charencoding)).
+    - **Testing.** The testing strategy for each standard, from the survey of its test suite (see [Phase 8](phases/8-open-standards.md), *Research and Design*, steps 4 and 5).
     - **Performance.** The benchmarks by which the optimization of the libraries is measured. The performance goal concerns numerical code (see [Project Goals](01-project-goals.md), 1.2).
