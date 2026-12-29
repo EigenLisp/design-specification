@@ -44,7 +44,7 @@ Before this record, three of the workloads were timed natively in single runs, b
 
 | Stage | `bit-ior` | `bignum-abs` | `format-f` |
 |---|---|---|---|
-| Bytecode, before native code | 4.72 | 3.23 | 4.52 |
+| Bytecode, the comparison figure of stage 4 (its configuration was not recorded) | 4.72 | 3.23 | 4.52 |
 | Native code by the kernel's entry (VLM #10) | 4.35 | 2.74 | 3.98 |
 | Direct native calls (VLM #11) | 3.96 | 2.50 | 3.68 |
 | Leaner generated code (Metamachine #8) | 2.59 | 1.52 | 2.32 |
