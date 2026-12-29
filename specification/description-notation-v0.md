@@ -21,7 +21,7 @@ The notation combines three precedents surveyed in Phase 0:
 ## 3. Descriptions as Data
 
 1. **Proposed.** A description is a file of S-expressions. It is read by the Common Lisp reader with `*read-eval*` bound to false, into a package reserved for descriptions, and is processed by ordinary functions. A description defines no macros and evaluates no code.
-2. **Proposed.** Every form of a description is a list whose first element names its kind: `description`, `type`, `affix`, `storage`, `field`, `data`, `rule`, `alternatives`, `routine`, or, in a target description, `register`, `convention` and `template`, or, in an instruction-set description, `register`, `affix` and `encoding`.
+2. **Proposed.** Every form of a description is a list whose first element names its kind: `description`, `type`, `affix`, `storage`, `field`, `data`, `rule`, `alternatives`, `routine`, `entry`, `native`, or, in a target description, `register`, `convention` and `template`, or, in an instruction-set description, `register`, `affix` and `encoding`.
 3. Names are symbols, compared by name.
 
 ## 4. Finiteness
@@ -129,6 +129,26 @@ An alternatives form corresponds to an OR-rule of nML:
 (alternatives instruction (push-constant (?op fixnum) ...))
 ```
 
+### 5.10 Entries
+
+**Proposed** (2026-12-29). An entry is a part of the kernel without a frame of its own, which shares the frame of the interpreter, as the actions of instructions do, and which native code calls with `(call-entry name)`. Its action ends by transferring control:
+
+```lisp
+(entry native-call
+  :action (seq ... (jump-address entry)))
+```
+
+### 5.11 Native Code
+
+**Proposed** (2026-12-29). A rule may give `:native`, its action in native code, when its `:action` reads or sets the program counter or dispatches; otherwise its action serves in native code too. In native code, the operands of an instruction are *holes*, fields that the translation of bytecode fills; `(next)` and `(dispatch)` continue with the native code of the next instruction; `(jump offset)` reaches the native code of the instruction that the operand reaches; `(position)` is the position of the instruction in its bytecode, and `(jump-target)` the address of the native code that its jump reaches. A form `native` gives what the program counter stands for in native code, and rewrites applied to the expressions of actions there:
+
+```lisp
+(native :program-counter (add w64 (call code-bytes function) (position))
+        :rewrite (((call trap ?code ?object ?length) (seq ...))))
+```
+
+The Metamachine encodes the native code of each instruction with its holes, for the translation of bytecode into native code (VLM draft 0, 5.4).
+
 ### 5.9 Routines
 
 **Proposed.** A routine is a named semantic expression with parameters, used for the parts of a kernel that are not instructions (allocation, garbage collection, system calls):
@@ -151,6 +171,7 @@ Routines may call routines; the call graph of routines is not required to be acy
 5. **Control of the interpreter.** `(next)` continues with the next instruction; `(jump offset)` continues at an offset relative to the end of the current instruction; `(dispatch)` executes the instruction at the program counter; `(trap name value ...)` calls a named routine of the kernel. The action of an instruction that does not end in `(next)`, `(jump ...)` or `(dispatch)` is followed by `(next)`.
 6. **System.** `(system-call number argument ...)` performs a call of the host operating system and yields its result. `(system-call-block number block)` does the same with a number that is a value, and with the arguments that the host passes in registers taken from consecutive words at the address `block`. `(host-call name argument ...)` calls the function `name` of the host's system libraries, a string, through the host's calling convention, and yields its result; the arguments are evaluated one at a time into an area of the machine stack, so a call may take more arguments than the target has scratch registers. A description of kind `:layer` holds forms added to a machine description, such as the routines of an operating-system layer.
 7. **Native code.** **Proposed** (2026-12-29). `(call-address address)` calls the native code at `address`, made while the kernel runs, as a routine without arguments is called, and yields its result. Targets give it the named template `:call-address`.
+8. **The host stack.** **Proposed** (2026-12-29). `(host-stack)` yields the host stack pointer; `(set-host-stack value)` sets it; `(host-return)` returns through the host stack; `(jump-address address)` continues at an address; `(call-entry name)` calls an entry (section 5.10); and `(interpret)` dispatches the instruction at the program counter, in native code as well. The targets give the named templates `:host-stack`, `:set-host-stack`, `:host-return` and `:jump-address`.
 
 Escapes to code in another language, such as CGEN's `c-code`, are not provided: every semantic expression must be translatable to every target.
 
