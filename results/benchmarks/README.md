@@ -38,6 +38,21 @@ Native code is still made by copying the interpreter's code for each instruction
 
 Profile of `bit-ior` with bytecode only, 10.3 billion instructions under callgrind: the call path takes about half the time (`enter-function` 9.6%, `return-from-function` 9.4%, the instruction `call` 8.9%, `allocate-locals` 8.0%, `code-bytes` 6.5%, `check-arguments` 5.7%, `move-to-caller-frame` 2.7%, `native-entry` 2.3%). The accesses to locals and arguments take another 15%.
 
+### 2026-12-29, inline call path
+
+The same machine and Core, with the routines of the call path inline: Metamachine `0c56255` (metamachine #9) and VLM `a85d94f` (virtual-lisp-machine #12).
+
+| Workload | Native | Bytecode | Ratio |
+|---|---|---|---|
+| `bit-ior` | 2.73 | 3.13 | 1.15 |
+| `bignum-abs` | 1.84 | 2.30 | 1.25 |
+| `format-f` | 2.51 | 2.94 | 1.17 |
+| `calls` | 0.31 | 0.34 | 1.10 |
+
+Bytecode is 18% to 23% faster than in the previous measurement. Native code, which already made its calls inline (virtual-lisp-machine #11), is unchanged within the variation of the machine.
+
+Profile of `bit-ior` with bytecode only: 8.5 billion instructions, down from 10.3 billion. The instructions `call`, `return-single` and `tail-call` take 32% of the time, `allocate-locals` 9.6% and `check-arguments` 6.9%. The accesses to locals and arguments, `symbol-function` and `push-constant` take another 28%, mostly in decoding and dispatch.
+
 ### Earlier native timings
 
 Before this record, three of the workloads were timed natively in single runs, by an earlier form of the program, as the stages of the backend were built. The figures show the effect of each stage; they are not comparable to the table above, which takes the least of three runs.
