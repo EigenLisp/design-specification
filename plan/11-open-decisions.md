@@ -30,3 +30,8 @@
    - **Hardware.** The machines on which the ratio is measured.
 8. **Conduct reporting contact.** Deferred until the first maintainer other than the lead is accepted into the maintainer body (see [Decisions](02-decisions.md), 2.6).
 9. **Alternatives to finite-state transducers** as the fixed class of the metamachine, should that class prove insufficient (see [Phase 1](phases/1-metamachine.md)).
+10. **Representative benchmark suite** (see [Phase 6](phases/6-validation.md), *Representative Benchmark Suite*).
+   - **Sampled or generated forms.** Forms taken from the corpus are realistic, but depend on their libraries and may not terminate alone. Forms generated from the measured frequencies are self-contained, but are realistic only as far as the generator makes them so.
+   - **Static or dynamic frequency.** How often an operator occurs in source code is not how often it runs. Counts made by running the test suites of the corpus, under an implementation that can count calls, measure the second.
+   - **Level of counting.** Whether uses are counted in the source as written, or after macroexpansion, which counts the special operators and functions that the macros of the community expand into.
+   - **Implementations.** Which implementations count as actively maintained, and on which hosts they are measured. Candidates are SBCL, Clozure CL, ECL, ABCL, Clasp, CLISP, LispWorks and Allegro CL; whether each is actively maintained is unverified. The licenses of LispWorks and Allegro CL may restrict the publication of benchmark results (unverified).
