@@ -45,7 +45,7 @@ These optimizations serve the performance goal (see [Project Goals](../01-projec
 
 ASDF, UIOP and Quicklisp are the final item of Phase 3. Added 2026-12-18.
 
-Work begins when EigenLisp Core passes the community ansi-test suite. *Passes* means that no unexpected failure occurs relative to a recorded and reviewed list of expected failures; no implementation is known to pass every test of ansi-test.
+Work begins when EigenLisp Core passes the community ansi-test suite. *Passes* means that no unexpected failure occurs relative to a recorded and reviewed list of expected failures; no implementation is known to pass every test of ansi-test. The list is kept in the results of ansi-test ([expected failures](../../results/ansi-test/expected-failures.md)).
 
 1. **UIOP.** UIOP (version 3.3.5, checked 2026-12-18) signals an error on any implementation whose feature it does not recognize. Branches for `#+eigenlisp` are added wherever UIOP contains implementation-specific code, and are contributed to the ASDF project (gitlab.common-lisp.net/asdf/asdf).
 2. **ASDF.** ASDF 3, which includes UIOP, is distributed as a module loaded by `(require "asdf")`. Compiled output uses the file type `efasl`. The test suite of ASDF passes.
