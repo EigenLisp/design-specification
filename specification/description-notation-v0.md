@@ -83,6 +83,8 @@ Static data of the kernel: constant octets, or space reserved and filled with ze
 (data heap :reserve 1048576)
 ```
 
+**Proposed** (2026-12-29). An item of the kind `:linkage`, `(data links :linkage t)`, holds the *linkage table* of the kernel: the address of each routine, except the routine `start`, then of each other item of data, one word each, so that native code made while the kernel runs reaches the kernel through it.
+
 ### 5.6 Rules
 
 **Proposed.** A rule corresponds to an AND-rule of nML. It has a name, parameters, and the attributes `:syntax`, `:image` and `:action`:
@@ -148,6 +150,7 @@ Routines may call routines; the call graph of routines is not required to be acy
 4. **Operations.** `(add mode a b)`, `sub`, `mul`, `and`, `or`, `xor`, `not`; shifts `shl`, `shr` (logical), `sar` (arithmetic); `div-s`, `rem-s`, `div-u`, `rem-u`; comparisons `eq`, `ne`, `lt-s`, `le-s`, `lt-u`, `le-u`, yielding `w64` 0 or 1; conversions `(sext mode from-mode value)`, `(zext mode from-mode value)`, `(trunc mode value)`; `(add-overflow-p mode a b)` and its counterparts for `sub` and `mul`.
 5. **Control of the interpreter.** `(next)` continues with the next instruction; `(jump offset)` continues at an offset relative to the end of the current instruction; `(dispatch)` executes the instruction at the program counter; `(trap name value ...)` calls a named routine of the kernel. The action of an instruction that does not end in `(next)`, `(jump ...)` or `(dispatch)` is followed by `(next)`.
 6. **System.** `(system-call number argument ...)` performs a call of the host operating system and yields its result. `(system-call-block number block)` does the same with a number that is a value, and with the arguments that the host passes in registers taken from consecutive words at the address `block`. `(host-call name argument ...)` calls the function `name` of the host's system libraries, a string, through the host's calling convention, and yields its result; the arguments are evaluated one at a time into an area of the machine stack, so a call may take more arguments than the target has scratch registers. A description of kind `:layer` holds forms added to a machine description, such as the routines of an operating-system layer.
+7. **Native code.** **Proposed** (2026-12-29). `(call-address address)` calls the native code at `address`, made while the kernel runs, as a routine without arguments is called, and yields its result. Targets give it the named template `:call-address`.
 
 Escapes to code in another language, such as CGEN's `c-code`, are not provided: every semantic expression must be translatable to every target.
 
