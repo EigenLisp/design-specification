@@ -1,6 +1,6 @@
 # EigenLisp Project Plan
 
-Version 57, 2026-12-29.
+Version 58, 2026-12-29.
 
 This directory contains the project plan of EigenLisp. Each section of the plan is a separate document.
 
@@ -16,6 +16,7 @@ This directory contains the project plan of EigenLisp. Each section of the plan 
    - [Phase 1: EigenLisp Metamachine](phases/1-metamachine.md)
    - [Phase 2: EigenLisp VLM](phases/2-vlm.md)
    - [Phase 3: EigenLisp Core](phases/3-core.md)
+     - [Compiler Optimizations](phases/3-compiler-optimizations.md)
    - [Phase 4: EigenLisp Libraries](phases/4-libraries.md)
    - [Phase 5: EigenLisp GPU](phases/5-gpu.md)
    - [Phase 6: EigenLisp Validation](phases/6-validation.md)
