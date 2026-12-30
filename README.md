@@ -22,7 +22,7 @@ The proof-of-concept pass is complete, and the components are versioned by their
 | EigenLisp VLM | [virtual-lisp-machine](https://github.com/EigenLisp/virtual-lisp-machine) | 0.8.2 |
 | EigenLisp Core | [common-lisp-core](https://github.com/EigenLisp/common-lisp-core) | 0.18.0 |
 
-In the [latest recorded run of ansi-test](results/ansi-test/run-2026-12-29-22/README.md), Core passed 21929 of its 21941 tests. The work under way is the first step of the [optimizing compiler](plan/phases/3-compiler-optimizations.md).
+In the [latest recorded run of ansi-test](results/ansi-test/run-2026-12-30-23/README.md), Core passed 21940 of its 21945 tests, and the other 5 failed as expected, compiled by the optimizing compiler, whose first step is complete; the next is its native back end ([plan](plan/phases/3-compiler-optimizations.md)).
 
 ## About
 

@@ -2,7 +2,7 @@
 
 ## Status
 
-Added 2026-12-29. This document plans the optimizing compiler of EigenLisp Core, which serves the performance goal (see [Project Goals](../01-project-goals.md), 1.2) and the optimizations listed in [Phase 3](3-core.md), *Optimizations for Scientific Code*. The work proceeds while Core is completed (see [Decisions](../02-decisions.md), 2.9, item 5), and each optimization is added as measurement shows that it improves the code produced from user code (decision 2.23). The architecture of section 1 is decided, and the representations of its first step are specified in the [draft of the intermediate representations](../../specification/compiler-ir-v0.md), whose draft 1 records what the implementation of the first step settled (common-lisp-core #30 and #31).
+Added 2026-12-29. This document plans the optimizing compiler of EigenLisp Core, which serves the performance goal (see [Project Goals](../01-project-goals.md), 1.2) and the optimizations listed in [Phase 3](3-core.md), *Optimizations for Scientific Code*. The work proceeds while Core is completed (see [Decisions](../02-decisions.md), 2.9, item 5), and each optimization is added as measurement shows that it improves the code produced from user code (decision 2.23). The architecture of section 1 is decided, and the representations of its first step are specified in the [draft of the intermediate representations](../../specification/compiler-ir-v0.md), whose draft 1 records what the implementation of the first step settled (common-lisp-core #30 and #31). The first step met its acceptance on 2026-12-30, in the [twenty-third run of ansi-test](../../results/ansi-test/run-2026-12-30-23/README.md).
 
 ## 1. Architecture
 

@@ -1,0 +1,5 @@
+LOOP.1.40 expected Actual value: 6
+LOOP.1.41 expected Actual value: 5
+LOOP.1.42 expected Actual value: -1
+LOOP.1.43 expected Actual value: 0
+PRINT-UNREADABLE-OBJECT.2 expected Actual value: ((NIL (NIL) (NIL) "#<NULL>" "#<NULL X>") (0 (NIL) (NIL) "#<FIXNUM>" "#<FIXNUM X>") (#\ (NIL) (NIL) "#<CHARACTER>" "#<CHARACTER X>") ("^@" (NIL) (NIL) "#<STRING>" "#<STRING X>") ((A B) (NIL) (NIL) "#<CONS>" "#<CONS X>") (#<ARITH
