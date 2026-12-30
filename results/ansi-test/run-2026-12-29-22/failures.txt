@@ -1,0 +1,18 @@
+## iteration
+LOOP.1.40 fail Actual value: 6
+LOOP.1.41 fail Actual value: 5
+LOOP.1.42 fail Actual value: -1
+LOOP.1.43 fail Actual value: 0
+## numbers
+ABS.5 stopped exceeded the time limit of 600 seconds
+## printer
+PRINT-UNREADABLE-OBJECT.2 fail Actual value: ((NIL (NIL) (NIL) "#<NULL>" "#<NULL X>") (0 (NIL) (NIL) "#<FIXNUM>" "#<FIXNUM X>") (#\ (NIL) (NIL) "#<CHARACTER>" "#<CHARACTER X>") ("^@" (NIL) (NIL) "#<STRING>" "#<STRING X>") ((A B) (NIL) (NIL) "#<CONS>" "#<CONS X>") (#<ARITH
+FORMAT.F.44 stopped exceeded the time limit of 600 seconds
+FORMAT.E.26 stopped exceeded the time limit of 600 seconds
+## reader
+not-loaded reader/readtable-case.lsp (SYMBOL-MACROLET |...|) The variable LOOKUP-TABLE is unbound.
+## streams
+INPUT-STREAM-P.4 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/runner/work/common-lisp-core/common-lisp-core/common-lisp-core/build/ansi-scratch/sandbox/scratch/foo.txt" failed: No such file or directory (error 2).]
+OUTPUT-STREAM-P.4 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/runner/work/common-lisp-core/common-lisp-core/common-lisp-core/build/ansi-scratch/sandbox/scratch/foo.txt" failed: No such file or directory (error 2).]
+OPEN-STREAM-P.3 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/runner/work/common-lisp-core/common-lisp-core/common-lisp-core/build/ansi-scratch/sandbox/scratch/foo.txt" failed: No such file or directory (error 2).]
+OPEN-STREAM-P.5 fail Actual value: #<EIGENLISP-SYSTEM::OPERATING-SYSTEM-ERROR> [Opening "/home/runner/work/common-lisp-core/common-lisp-core/common-lisp-core/build/ansi-scratch/sandbox/scratch/foo.txt" failed: No such file or directory (error 2).]
