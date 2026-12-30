@@ -99,6 +99,18 @@ The same machine and the same Metamachine and VLM. Relative to the compiler of t
 
 A, as prototyped and as first committed, was wrong: it made a value of `global-function` again at each use, so that a function read by `function` before its name was redefined became the new definition at its later uses. Core's tests did not catch it. In `289c4a5`, the propagation of constants is a pass on the SSA form, which every back end receives, and covers `constant` only (compiler-ir-v0, section 3.5); B remains in the bytecode back end, as its assignment of storage. The second image passed the tests of Core (944), among them one of redefinition after `function`. Its differences from the compiler of the boot are within about the variation between runs on this machine, up to 3%; the compiler of the boot was not timed again on the same day. C waits on the decision about the lives of variables ([plan, phase 3, section 2, item 3](../../plan/phases/3-compiler-optimizations.md)).
 
+### 2026-12-30, both compilers on the same day
+
+The same machine, with native code, Metamachine `40dc5b8` and VLM `c14b16e`, whose code is that of `0c56255` and `a85d94f`. Both images are common-lisp-core `486387a` (common-lisp-core #31), version 0.19.0: one built with `EIGL_COMPILER` set to `current`, the other with the optimizing compiler on, as by default. The two were run alternately, five times each, on a machine with nothing else running; the table gives the least of the five runs in seconds, and the spread of the five, from the least to the greatest, as a percentage of the least.
+
+| Image | `bit-ior` | `bignum-abs` | `format-f` | `calls` |
+|---|---|---|---|---|
+| Compiler of the boot | 2.444 (4.5%) | 0.212 (10.1%) | 1.463 (6.6%) | 0.287 (3.6%) |
+| Optimizing compiler | 2.480 (4.7%) | 0.210 (7.4%) | 1.520 (5.6%) | 0.271 (8.2%) |
+| Difference of the least | +1.5% | −0.8% | +3.9% | −5.6% |
+
+The differences between the two compilers are within the spread of the runs of either, so neither is faster on these workloads. Both images are faster than in the tables above, by changes to Core outside the compiler that #31 makes: the division of bignums by Knuth's Algorithm D in place of bit by bit, in `bignum-abs`, about 7.6 times faster than the 1.62 seconds of the morning's figures; and the test of the shortest decimal of a float without reading each candidate back, in `format-f`, about a third faster than the morning's 2.16 seconds. The spreads, of up to 10%, are larger than the differences that single optimizations are expected to make: a comparison of one optimization should time both images on the same day, alternately, more times than five.
+
 ### Earlier native timings
 
 Before this record, three of the workloads were timed natively in single runs, by an earlier form of the program, as the stages of the backend were built. The figures show the effect of each stage; they are not comparable to the table above, which takes the least of three runs.
