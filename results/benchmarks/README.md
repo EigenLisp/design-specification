@@ -66,6 +66,28 @@ The same machine, with native code: Metamachine `0c56255`, VLM `a85d94f`, and co
 
 The first step makes no attempt at speed ([compiler IR, draft 1](../../specification/compiler-ir-v0.md), section 4): every value used more than once has a local of its own, parameters are copied into locals, and constants used more than once are kept in locals instead of being pushed again.
 
+### 2026-12-30, prototypes of the bytecode back end
+
+The same machine, with native code, Metamachine `0c56255` and VLM `a85d94f`. Each image is common-lisp-core at `f7dc73c` (common-lisp-core #31), built with a prototype of the optimizing compiler's bytecode back end that is not part of any repository, with one or more of three changes turned on:
+
+- **A, rematerialization:** a value made by `constant` or `global-function` is made again at each use, instead of being kept in a local;
+- **B, parameters in place:** a required parameter is read from the arguments at each use, instead of being copied into a local at the entry;
+- **C, reuse of locals:** the locals of the frame are given out by the liveness of the values, so that values whose lives do not overlap share a local; a value live into the landing block of a frame keeps its local throughout.
+
+The first row is the compiler of the boot (`EIGL_COMPILER` set to `current`), and the others are relative to it.
+
+| Image | `bit-ior` | `bignum-abs` | `format-f` | `calls` |
+|---|---|---|---|---|
+| Compiler of the boot | 2.43 | 1.62 | 2.16 | 0.276 |
+| Optimizing compiler, as merged | +16% | +13% | +17% | +20% |
+| A | +7% | +5% | +9% | +8% |
+| B | +7% | +6% | +6% | +6% |
+| C | +4% | +7% | +7% | +2% |
+| A and B | +1% | −1% | +2% | 0% |
+| A, B and C | −3% | −3% | −2% | −3% |
+
+Every image passed the tests of Core (941), except that with C, which failed one: `WEAK-POINTERS` expects an object referred to only by a variable that is not used again to survive a collection, and with C the local of that variable is given to another value before the collection. C shortens the lives of objects to the liveness of the variables that refer to them, where the compiler of the boot keeps every variable's local until its function returns. The differences between the images of A and B are within the variation of the machine.
+
 ### Earlier native timings
 
 Before this record, three of the workloads were timed natively in single runs, by an earlier form of the program, as the stages of the backend were built. The figures show the effect of each stage; they are not comparable to the table above, which takes the least of three runs.
