@@ -294,7 +294,7 @@ The GPU backends of Phase 5 use these primitives.
 | sockets | TCP connections, as the Quicklisp client requires |
 | time | real time, run time, and sleep |
 | environment | command-line arguments, environment variables, and the exit of the process |
-| processes | launching a program with arguments, waiting for its exit status, and pipes to its standard input, output and error |
+| processes | launching a program with arguments, waiting for its exit status or asking for it without waiting, ending it, and pipes to its standard input, output and error |
 | interrupts | delivery of host signals and of interrupts between threads to Lisp handlers at safe points |
 | images | saving and loading an image; loading a FASL file |
 
@@ -308,11 +308,11 @@ Streams are defined in EigenLisp Core over the file and socket primitives.
 | directories | `make-directory`, `remove-directory`, `open-directory`, `read-directory`, `close-directory`, `current-directory`, `change-directory` |
 | time | `clock` (real or monotonic, in nanoseconds), `sleep`, `time-zone` |
 | environment | `process-argument-count`, `process-argument`, `environment-count`, `environment-entry`, `host-system`, `name-server`, and `halt` for the exit of the process |
-| processes | `make-pipe`, `spawn` (a program, its arguments and environment, and the descriptors of its standard streams), `wait-process` |
+| processes | `make-pipe`, `spawn` (a program, its arguments and environment, and the descriptors of its standard streams), `wait-process`, `poll-process` (the exit status if the process has exited, and otherwise −11 without waiting), `kill-process` (a process and a signal) |
 | sockets | `socket-connect`, `socket-listen`, `socket-accept`, `socket-local-port` for TCP; `udp-socket`, `send-to` and `receive` for UDP |
 | entropy | `entropy`, which fills a vector of at most 256 octets from the entropy of the operating system |
 
-The layer for Windows calls functions of kernel32, shell32, ws2_32, iphlpapi and bcrypt, and converts strings between UTF-8 and UTF-16. Its descriptors are handles, except that 0, 1 and 2 stand for the standard streams of the process, and a socket is its handle plus one, which the low bit tells from a file. The identifier of a process is a handle of the process. A program that cannot be started is an error of `spawn` on Windows, where on Linux it is a child that exits with status 127.
+The layer for Windows calls functions of kernel32, shell32, ws2_32, iphlpapi and bcrypt, and converts strings between UTF-8 and UTF-16. Its descriptors are handles, except that 0, 1 and 2 stand for the standard streams of the process, and a socket is its handle plus one, which the low bit tells from a file. The identifier of a process is a handle of the process. A program that cannot be started is an error of `spawn` on Windows, where on Linux it is a child that exits with status 127. Windows has no signals: `kill-process` ends the process with the exit code 128 plus the signal, the status with which a process killed by that signal exits on Linux. `poll-process` and `kill-process` were added on 2026-12-30 (virtual-lisp-machine #15), for the system interface of Core (decision 2.26).
 
 The layer for Linux reads entropy with the system call `getrandom`, and the layer for Windows with `BCryptGenRandom`, by the generator the system prefers. Core seeds the random states that `(make-random-state t)` makes from it; the generator of `random` is defined in Core, and is not cryptographic.
 
