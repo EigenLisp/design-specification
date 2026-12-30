@@ -70,7 +70,7 @@ The first step makes no attempt at speed ([compiler IR, draft 1](../../specifica
 
 The same machine, with native code, Metamachine `0c56255` and VLM `a85d94f`. Each image is common-lisp-core at `f7dc73c` (common-lisp-core #31), built with a prototype of the optimizing compiler's bytecode back end that is not part of any repository, with one or more of three changes turned on:
 
-- **A, rematerialization:** a value made by `constant` or `global-function` is made again at each use, instead of being kept in a local;
+- **A, rematerialization:** a value made by `constant` or `global-function` is made again at each use, instead of being kept in a local (wrong for `global-function`, as the next section says);
 - **B, parameters in place:** a required parameter is read from the arguments at each use, instead of being copied into a local at the entry;
 - **C, reuse of locals:** the locals of the frame are given out by the liveness of the values, so that values whose lives do not overlap share a local; a value live into the landing block of a frame keeps its local throughout.
 
@@ -88,15 +88,16 @@ The first row is the compiler of the boot (`EIGL_COMPILER` set to `current`), an
 
 Every image passed the tests of Core (941), except that with C, which failed one: `WEAK-POINTERS` expects an object referred to only by a variable that is not used again to survive a collection, and with C the local of that variable is given to another value before the collection. C shortens the lives of objects to the liveness of the variables that refer to them, where the compiler of the boot keeps every variable's local until its function returns. The differences between the images of A and B are within the variation of the machine.
 
-### 2026-12-30, A and B in the bytecode back end
+### 2026-12-30, constants propagated and parameters in place
 
-The same machine and the same Metamachine and VLM, with common-lisp-core at `4da38a7` (common-lisp-core #31), in which A and B are part of the back end and C is not. Relative to the compiler of the boot in the table above, the least of three runs:
+The same machine and the same Metamachine and VLM. Relative to the compiler of the boot in the table above, the least of three runs:
 
 | Image | `bit-ior` | `bignum-abs` | `format-f` | `calls` |
 |---|---|---|---|---|
-| Optimizing compiler, with A and B | −1% | −3% | 0% | 0% |
+| common-lisp-core `4da38a7`: A and B in the bytecode back end (withdrawn) | −1% | −3% | 0% | 0% |
+| common-lisp-core `289c4a5`: constants propagated on the SSA form, and B | 0% | +1% | +2% | +1% |
 
-These agree with the prototype of A and B, within the variation of the machine. The image passed the tests of Core (941). C waits on the decision about the lives of variables ([plan, phase 3, section 2, item 3](../../plan/phases/3-compiler-optimizations.md)).
+A, as prototyped and as first committed, was wrong: it made a value of `global-function` again at each use, so that a function read by `function` before its name was redefined became the new definition at its later uses. Core's tests did not catch it. In `289c4a5`, the propagation of constants is a pass on the SSA form, which every back end receives, and covers `constant` only (compiler-ir-v0, section 3.5); B remains in the bytecode back end, as its assignment of storage. The second image passed the tests of Core (944), among them one of redefinition after `function`. Its differences from the compiler of the boot are within about the variation between runs on this machine, up to 3%; the compiler of the boot was not timed again on the same day. C waits on the decision about the lives of variables ([plan, phase 3, section 2, item 3](../../plan/phases/3-compiler-optimizations.md)).
 
 ### Earlier native timings
 
