@@ -4,7 +4,7 @@ This directory records the speed of EigenLisp Core on its benchmark workloads, w
 
 ## Workloads
 
-The workloads are in [`bench/workloads.lisp`](https://github.com/EigenLisp/common-lisp-core/blob/native-code/bench/workloads.lisp) of common-lisp-core (on the branch `native-code` until it is merged):
+The workloads are in [`bench/workloads.lisp`](https://github.com/EigenLisp/common-lisp-core/blob/main/bench/workloads.lisp) of common-lisp-core:
 
 | Workload | Work |
 |---|---|
@@ -52,6 +52,19 @@ The same machine and Core, with the routines of the call path inline: Metamachin
 Bytecode is 18% to 23% faster than in the previous measurement. Native code, which already made its calls inline (virtual-lisp-machine #11), is unchanged within the variation of the machine.
 
 Profile of `bit-ior` with bytecode only: 8.5 billion instructions, down from 10.3 billion. The instructions `call`, `return-single` and `tail-call` take 32% of the time, `allocate-locals` 9.6% and `check-arguments` 6.9%. The accesses to locals and arguments, `symbol-function` and `push-constant` take another 28%.
+
+### 2026-12-30, optimizing compiler
+
+The same machine, with native code: Metamachine `0c56255`, VLM `a85d94f`, and common-lisp-core at `2e94b6f` (common-lisp-core #31, before its fixes), built twice: once with the optimizing compiler of the first step of [phase 3](../../plan/phases/3-compiler-optimizations.md), which compiles Core again and the workloads, and once with `EIGL_COMPILER` set to `current`, the compiler of the boot.
+
+| Workload | Optimizing | Current | Change |
+|---|---|---|---|
+| `bit-ior` | 3.10 | 2.67 | +16% |
+| `bignum-abs` | 1.98 | 1.76 | +12% |
+| `format-f` | 2.79 | 2.34 | +19% |
+| `calls` | 0.374 | 0.309 | +21% |
+
+The first step makes no attempt at speed ([compiler IR, draft 1](../../specification/compiler-ir-v0.md), section 4): every value used more than once has a local of its own, parameters are copied into locals, and constants used more than once are kept in locals instead of being pushed again.
 
 ### Earlier native timings
 
