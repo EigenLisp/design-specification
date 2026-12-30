@@ -88,6 +88,16 @@ The first row is the compiler of the boot (`EIGL_COMPILER` set to `current`), an
 
 Every image passed the tests of Core (941), except that with C, which failed one: `WEAK-POINTERS` expects an object referred to only by a variable that is not used again to survive a collection, and with C the local of that variable is given to another value before the collection. C shortens the lives of objects to the liveness of the variables that refer to them, where the compiler of the boot keeps every variable's local until its function returns. The differences between the images of A and B are within the variation of the machine.
 
+### 2026-12-30, A and B in the bytecode back end
+
+The same machine and the same Metamachine and VLM, with common-lisp-core at `4da38a7` (common-lisp-core #31), in which A and B are part of the back end and C is not. Relative to the compiler of the boot in the table above, the least of three runs:
+
+| Image | `bit-ior` | `bignum-abs` | `format-f` | `calls` |
+|---|---|---|---|---|
+| Optimizing compiler, with A and B | −1% | −3% | 0% | 0% |
+
+These agree with the prototype of A and B, within the variation of the machine. The image passed the tests of Core (941). C waits on the decision about the lives of variables ([plan, phase 3, section 2, item 3](../../plan/phases/3-compiler-optimizations.md)).
+
 ### Earlier native timings
 
 Before this record, three of the workloads were timed natively in single runs, by an earlier form of the program, as the stages of the backend were built. The figures show the effect of each stage; they are not comparable to the table above, which takes the least of three runs.
