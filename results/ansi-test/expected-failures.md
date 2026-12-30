@@ -2,13 +2,13 @@
 
 This list records the tests of ansi-test that EigenLisp Core is expected to fail, with the reason for each. Phase 3 of the plan begins when Core passes ansi-test, that is, when no failure occurs that is not on this list ([Phase 3](../../plan/phases/3-core.md)).
 
-The list applies to ansi-test at commit `941290a6151b1c0e5ede819739fe5f46d4b3d6b6` (2026-11-06). A test is added to the list only by review, and each entry names the reading of the standard or the decision of the plan that the failure follows from.
+The list applies to ansi-test at commit `941290a6151b1c0e5ede819739fe5f46d4b3d6b6` (2026-11-06). A test is added to the list only by review, and each entry names the reading of the standard or the decision of the plan that the failure follows from. This list is authoritative ([Decisions](../../plan/02-decisions.md), 2.9, item 2); the file [`test/ansi-test/expected-failures.sexp`](https://github.com/EigenLisp/common-lisp-core/blob/main/test/ansi-test/expected-failures.sexp) of common-lisp-core names the same tests, for Core's harness, which counts their failures apart from the others.
 
 ## The list
 
 | test | chapter | reason |
 |---|---|---|
-| `LOOP.1.40` | iteration | Note `:loop-iteration-values-in-finally` (below). |
+| `LOOP.1.40` | iteration | Note `:loop-iteration-values-in-finally` (below); plan decision 2.25. |
 | `LOOP.1.41` | iteration | Note `:loop-iteration-values-in-finally`. |
 | `LOOP.1.42` | iteration | Note `:loop-iteration-values-in-finally`. |
 | `LOOP.1.43` | iteration | Note `:loop-iteration-values-in-finally`. |
