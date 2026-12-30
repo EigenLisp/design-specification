@@ -121,3 +121,35 @@ Before this record, three of the workloads were timed natively in single runs, b
 | Native code by the kernel's entry (VLM #10) | 4.35 | 2.74 | 3.98 |
 | Direct native calls (VLM #11) | 3.96 | 2.50 | 3.68 |
 | Leaner generated code (Metamachine #8) | 2.59 | 1.52 | 2.32 |
+
+## Numerical Kernels
+
+The numerical kernels on which the performance goal is judged (plan, [phase 3, compiler optimizations](../../plan/phases/3-compiler-optimizations.md), section 4, item 2) are in [`bench/kernels.lisp`](https://github.com/EigenLisp/common-lisp-core/blob/main/bench/kernels.lisp) of common-lisp-core. They are portable Common Lisp, with type declarations, and run unchanged on other implementations:
+
+| Kernel | Work of one call | Check |
+|---|---|---|
+| `dot` | the dot product of two vectors of 100,000 doubles | equal to the same sum computed in integers, which every partial sum represents exactly |
+| `matrix` | the product of two matrices of order 30, by the triple loop in the order i, k, j | each row sum of the product equal to the same sum computed in integers |
+| `stencil` | 10 Jacobi sweeps of the five-point stencil of the Laplace equation on a grid of 50 by 50 points | the sum of the grid equal to that SBCL 2.2.9 computes, which IEEE 754 makes the same on every implementation, since the sweeps are additions and divisions by 4 in a fixed order; and the interior moved toward the solution |
+| `fft` | a radix-2 fast Fourier transform of 4,096 complex values, forward and back | back to the input within 10⁻⁶, and the transform of a unit impulse 1 at every frequency |
+
+### Method
+
+1. Build Core as for the workloads. For the compiler of the boot, set the environment variable `EIGL_COMPILER` to `current`; for bytecode only, `EIGL_CODE` to `bytecode`.
+2. Run `build/eigenlisp build/core.image < bench/kernels.lisp`, or, on another implementation, load the file, as with `sbcl --script bench/kernels.lisp`. Each kernel is set up once; its call is repeated until it has run for half a second, and the time of one call is the time divided by the number of calls; the least of three such measurements is printed, in seconds. Each kernel then checks its result, and signals an error when it is wrong.
+3. For a comparison, run the implementations or images alternately, more than five times each, on a machine with nothing else running, and report the least time and the spread.
+
+### 2026-12-30
+
+An Intel Xeon processor at 2.10 GHz, with two processors available, x86-64 Linux, with Metamachine `fd9476c` and VLM `fd378ef`. Core is common-lisp-core `70b83b0`, version 0.19.0, with the kernels of `e52bfcb` (common-lisp-core #32), in four images: each compiler, natively and with bytecode only. SBCL is version 2.2.9 of Debian's package. The five were run alternately, eight times each. Time of one call, the least of the eight runs, with the spread of the eight as a percentage of the least:
+
+| Implementation | `dot` | `matrix` | `stencil` | `fft` |
+|---|---|---|---|---|
+| SBCL 2.2.9 | 70.8 µs (6.0%) | 64.2 µs (1.1%) | 101 µs (0.7%) | 529 µs (0.5%) |
+| Core, optimizing compiler, native | 0.803 s (2.2%) | 1.615 s (1.3%) | 2.170 s (2.9%) | 3.253 s (4.0%) |
+| Core, compiler of the boot, native | 0.823 s (3.3%) | 1.618 s (1.1%) | 2.172 s (1.0%) | 3.298 s (1.8%) |
+| Core, optimizing compiler, bytecode | 0.861 s (3.4%) | 1.728 s (2.3%) | 2.323 s (3.2%) | 3.618 s (0.7%) |
+| Core, compiler of the boot, bytecode | 0.871 s (2.9%) | 1.750 s (1.3%) | 2.344 s (5.6%) | 3.632 s (11.5%) |
+| Core native, optimizing, over SBCL | 11,300 | 25,200 | 21,500 | 6,100 |
+
+Every implementation computed every kernel correctly. Core takes from 6,100 to 25,200 times as long as SBCL. Its native code is only 7 to 11% faster than its bytecode, and its two compilers differ by at most 3%, within or close to the spread of the runs. This suggests, without having been profiled, that the time is spent in the functions of Core that the kernels call, and not in the code of the kernels themselves: Core has no specialized arrays of doubles, so `(make-array n :element-type 'double-float)` makes a simple vector of boxed doubles; every arithmetic operation on doubles is a call of a generic function that allocates its result; and the declarations of the kernels are not yet used. These are the subjects of the optimizations of type inference and unboxed numbers, and of specialized arrays (plan, phase 3, compiler optimizations, section 3, items 1 and 4). The two kernels on two-dimensional arrays are the slowest relative to SBCL: an addition and a multiplication in `matrix` take about 60 µs, against about 8 µs in `dot`.

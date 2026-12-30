@@ -39,7 +39,7 @@ In the order of their expected gain on numerical code. Each is a pass that can b
 ## 4. Measurement
 
 1. **Each optimization** is measured before and after, natively and with bytecode only, by the benchmarks of Core ([results/benchmarks](../../results/benchmarks/README.md)), under decision 2.23.
-2. **Numerical kernels.** The benchmarks gain kernels on which the performance goal is judged: a dot product, the multiplication of matrices, a stencil and a fast Fourier transform, beside the current workloads, and, in time, the benchmarks against Fortran (see [Phase 6](6-validation.md), *Performance*).
+2. **Numerical kernels.** The benchmarks gain kernels on which the performance goal is judged: a dot product, the multiplication of matrices, a stencil and a fast Fourier transform, beside the current workloads, and, in time, the benchmarks against Fortran (see [Phase 6](6-validation.md), *Performance*). The four kernels were added on 2026-12-30 (common-lisp-core #32), with SBCL as the reference until the baselines in Fortran are decided ([Open Decisions](../11-open-decisions.md), item 7); their first measurement is in [results/benchmarks](../../results/benchmarks/README.md).
 
 ## 5. Order of the Work
 
