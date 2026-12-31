@@ -9,7 +9,7 @@ This repository contains the design, specification, planning and build documents
 | [`plan`](plan/README.md) | The project plan: its goals, decisions, assumptions, premises, platform matrix, phases, dependencies and open decisions |
 | [`specification`](specification) | The specifications, in drafts: the [notation of descriptions](specification/description-notation-v0.md) that the Metamachine reads, the [primitives of the VLM](specification/vlm-primitives-v0.md), the [intermediate representations of the compiler](specification/compiler-ir-v0.md), and the [glossary](specification/glossary.md) |
 | [`research`](research/README.md) | The research on which the plan's decisions rest |
-| [`results`](results) | The records of measurements: the runs of [ansi-test](results/ansi-test) on Core, and the [benchmarks](results/benchmarks/README.md) |
+| [`results`](results) | The records of measurements: the runs of [ansi-test](results/ansi-test) on Core, the [benchmarks](results/benchmarks/README.md), and the [Metamachine on Core](results/metamachine-on-core/2026-12-31/README.md) |
 | [`governance`](governance/README.md) | The rules of the project: roles, decision-making, contributions, conduct and security |
 
 ## Status
@@ -19,10 +19,12 @@ The proof-of-concept pass is complete, and the components are versioned by their
 | Component | Repository | Version |
 |---|---|---|
 | EigenLisp Metamachine | [metamachine](https://github.com/EigenLisp/metamachine) | 0.8.0 |
-| EigenLisp VLM | [virtual-lisp-machine](https://github.com/EigenLisp/virtual-lisp-machine) | 0.8.2 |
-| EigenLisp Core | [common-lisp-core](https://github.com/EigenLisp/common-lisp-core) | 0.18.0 |
+| EigenLisp VLM | [virtual-lisp-machine](https://github.com/EigenLisp/virtual-lisp-machine) | 0.10.0 |
+| EigenLisp Core | [common-lisp-core](https://github.com/EigenLisp/common-lisp-core) | 0.21.0 |
 
 In the [latest recorded run of ansi-test](results/ansi-test/run-2026-12-30-23/README.md), Core passed 21940 of its 21945 tests, and the other 5 failed as expected, compiled by the optimizing compiler, whose first step is complete; the next is its native back end ([plan](plan/phases/3-compiler-optimizations.md)).
+
+Core loads the Metamachine through ASDF, from the project's [fork of ASDF](https://github.com/EigenLisp/asdf), passes its tests, and [generates the kernel of the VLM for x86-64 Linux identical to the one generated on SBCL](results/metamachine-on-core/2026-12-31/README.md).
 
 ## About
 
