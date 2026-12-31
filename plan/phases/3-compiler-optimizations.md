@@ -44,7 +44,7 @@ In the order of their expected gain on numerical code. Each is a pass that can b
 ## 5. Order of the Work
 
 1. the high-level representation and the SSA form, with the checker and the printer, producing bytecode that the existing tests verify;
-2. the native back end with the maps of the registers, at first with a simple allocation; its design begins once the Metamachine, whose encoders it uses, runs on Core (decision 2.9, item 4);
+2. the native back end with the maps of the registers, at first with a simple allocation; its design begins once the Metamachine, whose encoders it uses, runs on Core (decision 2.9, item 4), and is drafted in the [native back end, draft 0](../../specification/native-backend-v0.md), for review;
 3. the optimizations of section 3, in order, each measured.
 
 Targets other than x86-64 come in through their instruction-set descriptions in the Metamachine.

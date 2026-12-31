@@ -1,6 +1,6 @@
 # EigenLisp Project Plan
 
-Version 69, 2026-12-31.
+Version 70, 2026-12-31.
 
 This directory contains the project plan of EigenLisp. Each section of the plan is a separate document.
 
