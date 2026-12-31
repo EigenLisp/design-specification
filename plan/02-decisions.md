@@ -209,3 +209,16 @@ Decided 2026-12-30.
 3. **Order.** UIOP and ASDF are ported to Core before Core is complete, so that the Metamachine can be loaded into Core through ASDF (decision 2.9, item 4). Quicklisp remains the final item of Phase 3 (see [Phase 3](phases/3-core.md), *Ecosystem Support*).
 4. **Fork.** The port is made in a fork of the ASDF repository, which also contains UIOP, in the repository `asdf` of the organization (decision 2.4, item 3), on a branch from the release 3.3.7. Proposing the port upstream is deferred.
 5. **Distribution.** Core includes the file `asdf.lisp` built from the fork, as the module loaded by `(require "asdf")`, and records the commit of the fork from which it was built.
+
+## 2.27 Dynamic Space
+
+Decided 2026-12-31. The dynamic space of the VLM grows as a program needs, up to the limit that the host imposes and, when the user sets one, up to a cap. Until now it was two semispaces of 64 MiB each, reserved in the data of the kernel.
+
+1. **Memory from the host.** The semispaces of the dynamic space are memory that the kernel obtains from the host at run time, through the layer of each operating system (`mmap` on Linux, `VirtualAlloc` on Windows), and returns to it when a space is no longer used.
+2. **Growth.** The space into which a collection copies is allocated at that collection. When the objects that survive a collection fill more than half of the space, the next to-space is twice the size, or the cap of item 4 when that is smaller; when a request cannot be met even after a collection, the VLM collects again at once into a space large enough for it. The dynamic space does not shrink.
+3. **The host's limit.** The host decides how much memory a process may have, for example through the limits of `setrlimit` and of cgroups on Linux, or the commit limit and job objects on Windows. When the host refuses memory, the dynamic space grows no further, whatever the cap; the error that reports an exhausted heap is signaled only then, or at the cap.
+4. **Cap.** The runtime option `--dynamic-space-size` sets the largest size of one semispace. Without it, no cap applies but the host's limit. The host's limit wins: a cap larger than the memory the host grants does not obtain more memory. During a collection, the two semispaces may together use twice the cap.
+5. **Runtime options.** The options of the kernel precede the name of the image on its command line. The kernel removes the options that it reads from the arguments that a program receives, so that `eigl:command-line-arguments` does not show them.
+6. **Starting size.** The dynamic space starts at 64 MiB, or larger when the image does not fit, so that small programs stay small.
+
+See the [VLM draft 0](../specification/vlm-primitives-v0.md), 4.2.

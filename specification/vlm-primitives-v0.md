@@ -109,6 +109,17 @@ An instance, reached through an *instance pointer*, also begins with a header, w
 
 **Adopted 2026-12-29** ([Decisions](../plan/02-decisions.md), 2.22). The code space is not moved by the collector. Each installed range is owned by a code object in dynamic space, and is freed after a collection in which its code object did not survive. Native code refers to objects of dynamic space only through its code object and its frame.
 
+### 4.2 Dynamic Space
+
+**Adopted 2026-12-31** ([Decisions](../plan/02-decisions.md), 2.27).
+
+1. **Semispaces.** The dynamic space is collected by copying, between two semispaces that the kernel obtains from the host at run time: on Linux by `mmap`, on Windows by `VirtualAlloc`. A semispace that is no longer used is returned to the host.
+2. **Growth.** A collection allocates the space into which it copies. When the objects that survive a collection occupy more than half of the space, the next to-space is twice the size, or the cap of item 4 when that is smaller. When an allocation cannot be satisfied after a collection, the VLM collects again at once into a space large enough to satisfy it. The dynamic space does not shrink.
+3. **Exhaustion.** The heap is exhausted when the host refuses the memory for a larger space, or when the space that an allocation needs would exceed the cap of item 4; the VLM then signals the trap that reports an exhausted heap. The host's own limits, such as those of `setrlimit` and of cgroups on Linux, or the commit limit and job objects on Windows, therefore bound the dynamic space.
+4. **Cap.** The runtime option `--dynamic-space-size` *size* sets the largest size of one semispace. *Size* is a decimal number of mebibytes, or a decimal number followed by `MiB` or `GiB`. Without the option, no cap applies other than the host's limit. **The host's limit wins:** a cap larger than the memory that the host grants obtains no more memory than the host grants, and the heap is exhausted at the host's limit. During a collection, both semispaces are in use, so the dynamic space may occupy up to twice the cap.
+5. **Starting size.** The dynamic space starts at 64 MiB, or at the smallest size of the form 64 MiB times a power of two into which the image fits with half of the space free.
+6. **Runtime options.** The options of the kernel precede the name of the image on its command line, and end at the first argument that is not one of them. The kernel removes them from the arguments that it gives to the program.
+
 ## 5. Stacks, Calling Convention and Values
 
 ### 5.1 Stacks
@@ -350,7 +361,7 @@ The local time zone is defined in EigenLisp Core (adopted 2026-12-25; see [Decis
 1. **Saving.** One primitive, `%save-image`, collects garbage and writes the heap, the slots of `nil` and `t`, the globals, and a function to call on starting. It is called with no special bindings in effect; the stacks are not saved, and the function begins afresh.
 2. **Relocation.** Pointers are saved as they were, with the addresses of the heap, `nil` and `t` at the time of saving. On loading, the loader walks the heap object by object, as the collector does, and relocates each pointer, so raw data is never taken for a pointer. An image therefore does not depend on the addresses at which a kernel places its memory.
 3. **Compatibility.** An image records a version of its format and a key of the kernel that saved it: a hash of the description from which the kernel was generated. A kernel starts only from images with its own key and a version it reads.
-4. **Delivery.** In the proof of concept, an image is a separate file, named by the first argument of the kernel; without an argument, the kernel starts from its seed. In the full version, the image is appended to the executable of the kernel, so that a program is delivered as one file.
+4. **Delivery.** In the proof of concept, an image is a separate file, named by the first argument of the kernel after its runtime options (section 4.2, item 6); without such an argument, the kernel starts from its seed. In the full version, the image is appended to the executable of the kernel, so that a program is delivered as one file.
 
 The format of the proof of concept is documented in the VLM description of the [virtual-lisp-machine](https://github.com/EigenLisp/virtual-lisp-machine) repository.
 
