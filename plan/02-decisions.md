@@ -36,7 +36,7 @@
 ## 2.4 Repositories
 
 1. **Organization.** The project's repositories belong to the GitHub organization `EigenLisp` (https://github.com/EigenLisp).
-2. **Object format.** Every repository of the project uses the SHA-256 object format. Git 2.30 or later is required to work with these repositories, and Git 2.41 or later to clone one while it is empty. GitHub provides SHA-256 repositories as a public preview, available since 2026-12-03.
+2. **Object format.** Every repository of the project uses the SHA-256 object format. Git 2.30 or later is required to work with these repositories, and Git 2.41 or later to clone one while it is empty. GitHub provides SHA-256 repositories as a public preview, available since 2026-12-03. Exception: a fork of a third-party repository keeps the object format of its upstream, so that commits can be exchanged with it. Decided 2026-12-30.
 3. **Repositories.**
 
    | Repository | Contents |
@@ -46,6 +46,7 @@
    | `metamachine` | Source code of the EigenLisp Metamachine |
    | `virtual-lisp-machine` | Source code of the EigenLisp VLM |
    | `common-lisp-core` | Source code of EigenLisp Core |
+   | `asdf` | Fork of ASDF, which includes UIOP, with the support for EigenLisp (decision 2.26, item 4); SHA-1, by the exception of item 2. Not yet created (2026-12-30). |
 
 4. **Location of documents.** Every design, specification, planning and build document resides in the `design-specification` repository. A component repository contains only source code and its API documentation, together with its `LICENSE` file, its continuous-integration configuration, a README that identifies the component, states its license and refers to the `design-specification` repository, and a `CHANGELOG.md` that records its versions (item 7). The changelog was added on 2026-12-29; its absence before then was an oversight.
 5. **Community health files.** Contribution guidelines and issue and pull-request templates reside in the `.github` repository, from which GitHub applies them to every repository of the organization that lacks its own. A `LICENSE` file is not applied in this way, so each repository contains its own.
@@ -89,7 +90,7 @@ Decided 2026-12-22, when the proof-of-concept pass succeeded. Phases 1 to 3 are 
 1. **Core.** EigenLisp Core is completed to the whole of ANSI Common Lisp, chapter by chapter, with tests for each section of the standard it implements.
 2. **Conformance.** Core is tested against the standard and against the community ansi-test suite. Full conformance to ansi-test is the goal. Where a test of ansi-test disagrees with the standard, Core follows the standard, and the disagreement is recorded with the test results. A test whose failure follows from a decision of this plan, because Core takes a reading of the standard other than the test's, or because the test rests on an assumption that the standard does not settle or on wording that contradicts the standard elsewhere, is listed with its reason in the [list of expected failures](../results/ansi-test/expected-failures.md), which is authoritative. The file `test/ansi-test/expected-failures.sexp` of common-lisp-core names the same tests, in the format of ansi-test's own lists of expected failures, for Core's harness, which counts such failures apart from the others and reports a listed test that passes. The harness disables no note of ansi-test.
 3. **System primitives.** For the work below, the VLM provides the launching of processes and TCP sockets (see the [VLM draft 0](../specification/vlm-primitives-v0.md), 7.8). Each group of system primitives is a set of instructions of its own; the instructions call the routines of an operating-system layer, described separately for each host, so that the same instructions run on Linux and on Windows.
-4. **Metamachine.** When Core is complete, the EigenLisp Metamachine is loaded into Core and generates the VLM kernel of every target architecture, each from a description of the target. Core assembles and links each kernel by launching the host's assembler and linker. The kernel for x86-64 Linux generated on Core must be identical to the one generated on SBCL.
+4. **Metamachine.** As soon as Core loads systems through ASDF, the EigenLisp Metamachine is loaded into Core and generates the VLM kernel of every target architecture, each from a description of the target. Core assembles and links each kernel by launching the host's assembler and linker. The kernel for x86-64 Linux generated on Core must be identical to the one generated on SBCL. Amended 2026-12-30; the Metamachine was to be loaded when Core was complete. Loading it earlier requires ASDF and UIOP on Core first (decision 2.26).
 5. **Optimization.** Optimization passes are added to the compiler while Core is completed, by the plan of [Compiler Optimizations](phases/3-compiler-optimizations.md), each as measurement shows that it improves the code produced from user code (decision 2.23). Amended 2026-12-29; the passes were to be added after Core was complete.
 6. **Defects.** Defects found in any of the three components along the way are corrected in the component's own repository.
 
@@ -198,3 +199,13 @@ Decided 2026-12-29. The plan includes libraries that implement open standards, a
 ## 2.25 Iteration Variables in the Epilogue of LOOP
 
 Decided 2026-12-30. In the epilogue of `loop`, the variable of a for-as-arithmetic subclause keeps the value that failed the test of termination, so that `(loop for x from 1 to 5 finally (return x))` returns 6, as SBCL 2.2.9 does (verified 2026-12-30). The standard does not settle the value ([CLHS 6.1.2.1.1](https://www.lispworks.com/documentation/HyperSpec/Body/06_abaa.htm)); the tests of ansi-test that assume another, and the reasoning, are recorded in the [list of expected failures](../results/ansi-test/expected-failures.md), under the note `:loop-iteration-values-in-finally`.
+
+## 2.26 System Interface and ASDF
+
+Decided 2026-12-30.
+
+1. **Interface.** Core exports from the package `EIGL` a documented interface to the host system, so that libraries ported to Core call it rather than the internal functions of Core, whose names begin with `%`. It provides environment variables and the command-line arguments; native namestrings; the kind of a file, the deletion of a directory and the current directory; the launching of programs, with the structure `process`, its exit code, whether it is alive, waiting for it and ending it; and the standard streams of the process. The interface was added in common-lisp-core #34; its functions are documented in their docstrings.
+2. **Environment.** The kernel does not link the C library, so a change made through `(setf getenv)` is kept in Core, passed to the programs that Core launches, and not kept in a saved image, which starts with the environment of the process that runs it.
+3. **Order.** UIOP and ASDF are ported to Core before Core is complete, so that the Metamachine can be loaded into Core through ASDF (decision 2.9, item 4). Quicklisp remains the final item of Phase 3 (see [Phase 3](phases/3-core.md), *Ecosystem Support*).
+4. **Fork.** The port is made in a fork of the ASDF repository, which also contains UIOP, in the repository `asdf` of the organization (decision 2.4, item 3), on a branch from the release 3.3.7. Proposing the port upstream is deferred.
+5. **Distribution.** Core includes the file `asdf.lisp` built from the fork, as the module loaded by `(require "asdf")`, and records the commit of the fork from which it was built.

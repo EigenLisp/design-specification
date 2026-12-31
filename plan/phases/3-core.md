@@ -46,15 +46,15 @@ The architecture of the optimizing compiler, the order of the work and the measu
 
 ## Ecosystem Support
 
-ASDF, UIOP and Quicklisp are the final item of Phase 3. Added 2026-12-18.
+ASDF, UIOP and Quicklisp are the final item of Phase 3. Added 2026-12-18. Amended 2026-12-30: UIOP and ASDF are ported earlier, so that the Metamachine can be loaded into Core ([Decisions](../02-decisions.md), 2.26, item 3); Quicklisp remains the final item.
 
-Work begins when EigenLisp Core passes the community ansi-test suite. *Passes* means that no unexpected failure occurs relative to a recorded and reviewed list of expected failures; no implementation is known to pass every test of ansi-test. The list is kept in the results of ansi-test ([expected failures](../../results/ansi-test/expected-failures.md)).
+Work on Quicklisp begins when EigenLisp Core passes the community ansi-test suite. *Passes* means that no unexpected failure occurs relative to a recorded and reviewed list of expected failures; no implementation is known to pass every test of ansi-test. The list is kept in the results of ansi-test ([expected failures](../../results/ansi-test/expected-failures.md)).
 
-1. **UIOP.** UIOP (version 3.3.5, checked 2026-12-18) signals an error on any implementation whose feature it does not recognize. Branches for `#+eigenlisp` are added wherever UIOP contains implementation-specific code, and are contributed to the ASDF project (gitlab.common-lisp.net/asdf/asdf).
+1. **UIOP.** UIOP (version 3.3.5, checked 2026-12-18; the latest release is 3.3.7, checked 2026-12-30) signals an error on any implementation whose feature it does not recognize. Branches for `#+eigenlisp` are added wherever UIOP contains implementation-specific code, and call the system interface of Core (decision 2.26, item 1). They are made in the project's fork of ASDF (decision 2.26, item 4); their contribution to the ASDF project (gitlab.common-lisp.net/asdf/asdf) is deferred.
 2. **ASDF.** ASDF 3, which includes UIOP, is distributed as a module loaded by `(require "asdf")`. Compiled output uses the file type `efasl`. The test suite of ASDF passes.
 3. **Quicklisp.** The implementation layer of the Quicklisp client, including its networking, which uses the sockets primitive of Phase 2, is ported and contributed upstream. Installing Quicklisp and loading a representative set of systems succeeds. Ultralisp, which is served as a Quicklisp dist, is expected to require no further work (unverified).
 4. **Platforms.** Full support is provided on the desktop platforms (Linux, Windows and macOS). For iOS and Android, ASDF and Quicklisp run on the desktop host that builds the delivered code; ASDF provides no support for cross-compilation, for which reason ASDF 3 does not support mocl. For WebAssembly in browsers, see [Open Decisions](../11-open-decisions.md), item 6. The MCU profile is not supported.
 
 ## Deliverables
 
-Support for EigenLisp in the upstream ASDF, UIOP and the Quicklisp client; the libraries of Phase 4 load on Core through ASDF.
+Support for EigenLisp in ASDF and UIOP, in the project's fork and later upstream, and in the upstream Quicklisp client; the libraries of Phase 4 load on Core through ASDF.
