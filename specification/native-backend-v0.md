@@ -42,6 +42,21 @@ The back end works within [decision 2.22](../plan/02-decisions.md) and the [VLM 
 
 The alternative, rejected, was to keep calling the Metamachine at compile time and to make it fast on Core. Its cost lies in work that a generator does once: the expansion of templates, the rendering and parsing of text, and the interpretation of encodings. The native back end will make the Metamachine faster on Core as it makes any program faster, but not by the three orders of magnitude needed.
 
+### 3.2 The Generated Lowering of the Primitives
+
+**Proposed** (2027-01-01). A primitive of the SSA form is lowered from the actions of the instructions of the VLM that the bytecode back end emits for it (section 3, item 1), so that its native code and its bytecode have one definition. For the reason of section 3.1, those actions are not read when Core compiles: the build lowers each of them once, into machine operations over virtual operands, and writes them beside the selector.
+
+1. **Operands.** The values that an action pops or reads from the object stack are its inputs; the values it pushes are its outputs, in order. Nested expressions become machine operations of section 3.1 on fresh virtual operands, and `let` binds a virtual operand.
+2. **Control.** `if` becomes `branch-zero` and `jump` between labels local to the action; `(next)` ends it.
+3. **Traps.** `(seq (call trap code object length) (dispatch))`, with which an action traps, becomes a call of `native-trap` with the code and the object (section 5, item 2). In both, the value of the handler is the result of the instruction, so the call's value becomes the action's output.
+4. **Allocation.** `(call allocate size)` becomes the inline allocation of section 5, item 5, with a call of `native-allocate` when it does not fit.
+5. **Data of the kernel.** `(address name)` becomes a machine operation that loads the address of an item of the kernel's data through a relocation against the linkage table (VLM draft 0, section 7.9, item 2).
+6. **Calls of routines.** A call of another routine of the kernel becomes a machine operation that calls it through the linkage table. It is a collector point only if the routine can allocate or trap; at such a call no value is in a register (section 4, item 4).
+7. **What is not lowered.** An action that reads or sets the program counter, the frame or the function register, or that loops, is not lowered, and a function that uses its instruction falls back to templates (section 7), which are reported (section 8, item 5).
+8. **Use.** Core lowers an SSA instruction to the machine operations of the actions of its instructions in order, joining the outputs of one to the inputs of the next as the stack of the bytecode would, and giving its SSA operands and result to the first inputs and the last output.
+
+The lowering of the actions is a function of the Metamachine, since it reads the description notation; the VLM's build writes its output for the instructions of the VLM, as it writes the native templates today (virtual-lisp-machine, `write-native-table`).
+
 ## 4. Registers and Frames
 
 1. **Fixed registers.** On x86-64, the VLM's storage is assigned to the registers of the target's convention `:storage-registers` in order (metamachine, `src/lowering.lisp`, `make-emitter`): RBX holds the program counter of the interpreter, R12 the pointer of the object stack, R13 the frame and R14 the function; R15 is unused. RAX, RCX and RDX are the scratch registers of one template, and RSP is the host stack (metamachine, `targets/x86-64-linux.description`).
@@ -112,6 +127,6 @@ Each question is given with the answer that this draft proposes.
 
 ## 10. Work in Other Components
 
-1. **Metamachine.** The lowering takes operands placed by the allocator and reports the registers that each operation may change (section 3, *Changes to the Metamachine*; metamachine 0.9.0, `lower-placed`, done). The convention `:allocatable` and the templates `:save-native` and `:restore-native` of each target (section 5, item 2; metamachine 0.11.0, done). The generator of the selector and the encoders (section 3.1).
-2. **VLM.** Done. The entries `native-allocate` and `native-trap` and the chain of save records (section 5, item 2), the reading of the maps by the collector (section 5, items 3 and 4) and the dropping of save records by non-local exits (section 5, item 7), in virtual-lisp-machine 0.14.0; the sixth slot of code objects and the fourth operand of `install-code` (section 5, item 4), in 0.13.0; the runtime option that collects at every allocation (section 8, item 2), in 0.12.0; and the check of section 4, item 2.
+1. **Metamachine.** The lowering takes operands placed by the allocator and reports the registers that each operation may change (section 3, *Changes to the Metamachine*; metamachine 0.9.0, `lower-placed`, done). The convention `:allocatable` and the templates `:save-native` and `:restore-native` of each target (section 5, item 2; metamachine 0.11.0, done). The generator of the selector and the encoders (section 3.1). The lowering of the actions of a machine into machine operations (section 3.2).
+2. **VLM.** Done: the entries `native-allocate` and `native-trap` and the chain of save records (section 5, item 2), the reading of the maps by the collector (section 5, items 3 and 4) and the dropping of save records by non-local exits (section 5, item 7), in virtual-lisp-machine 0.14.0; the sixth slot of code objects and the fourth operand of `install-code` (section 5, item 4), in 0.13.0; the runtime option that collects at every allocation (section 8, item 2), in 0.12.0; and the check of section 4, item 2. To do: the writing of the lowered actions of its instructions (section 3.2).
 3. **Core.** The back end itself, in the files after `35-ssa-bytecode.lisp`, and the switch that chooses between it and the templates, as `eigl:*optimizing-compiler*` chooses between the two compilers.
