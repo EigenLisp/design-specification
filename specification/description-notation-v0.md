@@ -189,7 +189,7 @@ Escapes to code in another language, such as CGEN's `c-code`, are not provided: 
 ```
 
 1. **Registers** name the target's registers and the names of their parts.
-2. **Conventions** assign registers to the machine's storage and to temporaries, and give the registers of results and of calls of the operating system. The conventions `:assembler`, `:linker` and `:libraries` give the commands that assemble and link the kernel, by default the GNU assembler and linker of the host, and `:executable-suffix` ends the name of the executable, such as `.exe` for Windows.
+2. **Conventions** assign registers to the machine's storage and to temporaries, and give the registers of results and of calls of the operating system. The conventions `:assembler`, `:linker` and `:libraries` give the commands that assemble and link the kernel, by default the GNU assembler and linker of the host, `:executable-suffix` ends the name of the executable, such as `.exe` for Windows, and `:assembly-trailer` gives lines of assembler that end the generated kernel, such as the section that marks the stack as not executable on Linux.
 3. **Pattern templates** map patterns of semantic expressions to target instructions. A variable of a pattern binds a subexpression, which is computed into a temporary first, or an integer, subject to the constraints of `:where`. `:result` names the variable whose register holds the result. The first template whose pattern matches is used.
 4. **Named templates** give the target's instructions for the operations of the translation itself: moves, constants, labels, branches, frames, calls, system calls, calls of functions of the host (`:host-frame`, `:host-argument`, `:host-call`), and the advance and dispatch of the interpreter.
 
