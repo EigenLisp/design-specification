@@ -18,9 +18,9 @@ The proof-of-concept pass is complete, and the components are versioned by their
 
 | Component | Repository | Version |
 |---|---|---|
-| EigenLisp Metamachine | [metamachine](https://github.com/EigenLisp/metamachine) | 0.9.0 |
-| EigenLisp VLM | [virtual-lisp-machine](https://github.com/EigenLisp/virtual-lisp-machine) | 0.12.0 |
-| EigenLisp Core | [common-lisp-core](https://github.com/EigenLisp/common-lisp-core) | 0.21.1 |
+| EigenLisp Metamachine | [metamachine](https://github.com/EigenLisp/metamachine) | 0.10.0 |
+| EigenLisp VLM | [virtual-lisp-machine](https://github.com/EigenLisp/virtual-lisp-machine) | 0.13.0 |
+| EigenLisp Core | [common-lisp-core](https://github.com/EigenLisp/common-lisp-core) | 0.21.2 |
 
 In the [latest recorded run of ansi-test](results/ansi-test/run-2026-12-30-23/README.md), Core passed 21940 of its 21945 tests, and the other 5 failed as expected, compiled by the optimizing compiler, whose first step is complete; the next is its native back end ([plan](plan/phases/3-compiler-optimizations.md)).
 
