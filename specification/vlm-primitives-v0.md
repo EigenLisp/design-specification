@@ -119,6 +119,7 @@ An instance, reached through an *instance pointer*, also begins with a header, w
 4. **Cap.** The runtime option `--dynamic-space-size` *size* sets the largest size of one semispace. *Size* is a decimal number of mebibytes, or a decimal number followed by `MiB` or `GiB`. Without the option, no cap applies other than the host's limit. **The host's limit wins:** a cap larger than the memory that the host grants obtains no more memory than the host grants, and the heap is exhausted at the host's limit. During a collection, both semispaces are in use, so the dynamic space may occupy up to twice the cap.
 5. **Starting size.** The dynamic space starts at 64 MiB, or at the smallest size of the form 64 MiB times a power of two into which the image fits with half of the space free.
 6. **Runtime options.** The options of the kernel precede the name of the image on its command line, and end at the first argument that is not one of them. The kernel removes them from the arguments that it gives to the program.
+7. **Collection at every allocation.** The runtime option `--collect-every-allocation` makes every allocation collect the dynamic space before it allocates, so that every collector point of a program is reached by a collection that moves every object ([native back end, draft 0](native-backend-v0.md), section 8, item 2). It is for testing. It adds no cost to an allocation that fits when the option is absent.
 
 ## 5. Stacks, Calling Convention and Values
 
