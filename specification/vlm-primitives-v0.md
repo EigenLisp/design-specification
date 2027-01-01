@@ -194,6 +194,8 @@ An instance, reached through an *instance pointer*, also begins with a header, w
 
 Operations that meet none of these criteria are defined in EigenLisp Core. Superinstructions are not primitives (see the [Glossary](glossary.md)).
 
+**Traps.** **Adopted 2027-01-01** (virtual-lisp-machine 0.14.1). An instruction that traps calls the trap handler, global 0, with the code of the trap and an object, and continues after the instruction with the value that the handler returns in place of its result. So that the value takes the place of the result and nothing else, an instruction pops all its operands before it traps, as on its other paths; it may read them first without popping them, to keep them as roots of the collector while it allocates. An instruction that can trap has exactly one result. Three instructions do not yet meet this rule: `fixnum-truncate` and `double-bits`, which have two results, and `set-float-trap-mask`, which has none; a handler that returns from their traps leaves the stack wrong. Twelve other instructions trapped before popping their operands until 0.14.1.
+
 **Consequence.** Generic arithmetic over the numeric tower, streams, packages, the reader and the printer are defined in EigenLisp Core. Butterfly Common Lisp placed these in the microcode, which accounts for most of its 205 primitives specific to Common Lisp ([Butterfly research](../research/01-butterfly/butterfly-lisp.md), finding 7); the VLM places in its primitives only what criteria 1 to 3 require, together with the arithmetic of section 7.3, which criterion 4 is expected to require.
 
 ### 7.2 Objects
